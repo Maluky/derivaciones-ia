@@ -1,5 +1,7 @@
 # Derivaciones: clasificar y priorizar con IA
 
+**Demo:** [derivaciones-ia.vercel.app](https://derivaciones-ia.vercel.app) (guía de lectura) · [presentación de la solución](https://derivaciones-ia.vercel.app/presentacion.html)
+
 Componente que lee derivaciones de atención primaria en texto libre y propone, para cada una:
 
 - la **especialidad** (Cardiología, Traumatología, Dermatología, Gastroenterología, Salud mental u Otra);
@@ -9,7 +11,7 @@ Componente que lee derivaciones de atención primaria en texto libre y propone, 
 
 Antes de cualquier proceso oculta teléfonos, correos, RUT y nombres. Si el modelo no responde, entrega la regla marcada como respaldo. **Propone; decide una persona.**
 
-**Versión visual:** conviene partir por [`index.html`](index.html), una guía de lectura corta que explica en simple qué trae la presentación y cómo interpretar sus gráficos y cifras. [`presentacion.html`](presentacion.html) cuenta la solución en seis actos: el encargo, los datos desarmados, las decisiones que salen de ellos, la construcción del embudo (con nueve casos recorridos etapa por etapa), los resultados en tres niveles y los errores. Es un solo archivo, se abre en cualquier navegador y no necesita internet.
+**Versión visual:** en línea en [derivaciones-ia.vercel.app](https://derivaciones-ia.vercel.app); conviene partir por [`index.html`](index.html), una guía de lectura corta que explica en simple qué trae la presentación y cómo interpretar sus gráficos y cifras. [`presentacion.html`](presentacion.html) cuenta la solución en seis actos: el encargo, los datos desarmados, las decisiones que salen de ellos, la construcción del embudo (con nueve casos recorridos etapa por etapa), los resultados en tres niveles y los errores. Es un solo archivo, se abre en cualquier navegador y no necesita internet.
 
 Este README sigue el mismo orden: qué se pidió y qué había en los datos (secciones 2 y 3), qué se decidió por eso (4), cómo se construyó el embudo (5), cómo resultó en las 40, en las 80 y fuera de muestra (7) y qué falla todavía (8 y 10).
 
