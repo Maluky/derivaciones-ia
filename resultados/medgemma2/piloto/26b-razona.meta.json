@@ -1,0 +1,24 @@
+{
+ "modelo": "unsloth/medgemma-2-26B-A4B-it-GGUF · UD-Q6_K_XL · llama.cpp",
+ "modo": "razona",
+ "tope": 4096,
+ "muestreo": {
+  "temperature": 1.0,
+  "top_k": 64,
+  "top_p": 0.95,
+  "min_p": 0.0
+ },
+ "semilla": 20261701,
+ "paralelo": 4,
+ "prompt_sha256": "7b7e495bd063928c35637e2f9181f4f2aa55b3fb870a8186f08f4f12f8bb021f",
+ "n": 20,
+ "segundos": 62.1,
+ "segundos_por_caso": 3.11,
+ "n_probs": 200,
+ "llamadas": 580,
+ "fuera_top": 28,
+ "tokens_forzados": 740,
+ "tokens_razonamiento": 12254,
+ "cortados": 0,
+ "sin_pensar": 0
+}

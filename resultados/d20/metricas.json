@@ -1,0 +1,563 @@
+{
+ "cv": {
+  "cv": {
+   "d19-xgboost": {
+    "normal": {
+     "costo": 1.55,
+     "urgente_a_regular": 1,
+     "urgentes_perdidos": 3,
+     "revision": 0.195,
+     "exactitud_especialidad": 0.505
+    },
+    "relleno": {
+     "costo": 2.25,
+     "urgente_a_regular": 2,
+     "urgentes_perdidos": 3,
+     "revision": 0.135,
+     "exactitud_especialidad": 0.5
+    }
+   },
+   "o2-logistica": {
+    "normal": {
+     "costo": 1.295,
+     "urgente_a_regular": 1,
+     "urgentes_perdidos": 2,
+     "revision": 0.305,
+     "exactitud_especialidad": 0.525
+    },
+    "relleno": {
+     "costo": 1.295,
+     "urgente_a_regular": 1,
+     "urgentes_perdidos": 2,
+     "revision": 0.305,
+     "exactitud_especialidad": 0.525
+    }
+   },
+   "o2o3-rf": {
+    "normal": {
+     "costo": 0.805,
+     "urgente_a_regular": 0,
+     "urgentes_perdidos": 0,
+     "revision": 0.635,
+     "exactitud_especialidad": 0.635
+    },
+    "relleno": {
+     "costo": 0.805,
+     "urgente_a_regular": 0,
+     "urgentes_perdidos": 0,
+     "revision": 0.635,
+     "exactitud_especialidad": 0.635
+    }
+   },
+   "o2o3-xgboost": {
+    "normal": {
+     "costo": 0.83,
+     "urgente_a_regular": 0,
+     "urgentes_perdidos": 0,
+     "revision": 0.725,
+     "exactitud_especialidad": 0.58
+    },
+    "relleno": {
+     "costo": 0.83,
+     "urgente_a_regular": 0,
+     "urgentes_perdidos": 0,
+     "revision": 0.725,
+     "exactitud_especialidad": 0.58
+    }
+   },
+   "red-atencion": {
+    "normal": {
+     "costo": 1.16,
+     "urgente_a_regular": 0,
+     "urgentes_perdidos": 1,
+     "revision": 0.225,
+     "exactitud_especialidad": 0.69
+    },
+    "relleno": {
+     "costo": 1.28,
+     "urgente_a_regular": 0,
+     "urgentes_perdidos": 3,
+     "revision": 0.19,
+     "exactitud_especialidad": 0.68
+    }
+   }
+  },
+  "elegido_urgencia": "o2o3-rf",
+  "mejor_arbol": "o2o3-rf",
+  "elegido_especialidad": "red-atencion",
+  "proporciones_entrenamiento": [
+   0.2,
+   0.35,
+   0.45
+  ],
+  "proporciones_o1": {
+   "d19-xgboost": [
+    0.3196,
+    0.333,
+    0.3474
+   ],
+   "o2o3-rf": [
+    0.4441,
+    0.3635,
+    0.1924
+   ],
+   "red-atencion": [
+    0.3208,
+    0.2966,
+    0.3827
+   ]
+  },
+  "segundos": 159.5,
+  "vram_gb": 0.95
+ },
+ "gold": {
+  "Solo la regla": {
+   "costo": 0.175,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0.175,
+   "sobre": 0,
+   "esp": 0.975,
+   "errores": [
+    "DER-014 (Regular → Revisión humana)",
+    "DER-018 (Regular → Revisión humana)",
+    "DER-024 (Preferente → Revisión humana)",
+    "DER-085 (Preferente → Revisión humana)",
+    "DER-096 (Preferente → Revisión humana)",
+    "DER-100 (Preferente → Revisión humana)",
+    "DER-106 (Cardiología → Otra)",
+    "DER-114 (Regular → Revisión humana)"
+   ]
+  },
+  "Embudo de D18 (regla + MedGemma 2 E4B razonando)": {
+   "costo": 0,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0,
+   "sobre": 0,
+   "esp": 0.975,
+   "errores": [
+    "DER-106 (Cardiología → Otra)"
+   ]
+  },
+  "O2 + O3 · Random Forest calibrado **(elegido; especialidad: Red de atención (MIL))** · estudiante solo": {
+   "costo": 0.85,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0.75,
+   "sobre": 0.0625,
+   "esp": 0.925,
+   "errores": [
+    "DER-004 (Regular → Revisión humana)",
+    "DER-007 (Preferente → Revisión humana)",
+    "DER-014 (Regular → Revisión humana; Dermatología → Traumatología)",
+    "DER-018 (Regular → Revisión humana)",
+    "DER-021 (Regular → Revisión humana)",
+    "DER-024 (Preferente → Revisión humana)",
+    "DER-028 (Regular → Revisión humana)",
+    "DER-033 (Regular → Revisión humana)",
+    "DER-036 (Preferente → Revisión humana; Otra → Gastroenterología)",
+    "DER-038 (Preferente → Revisión humana)",
+    "DER-042 (Preferente → Revisión humana)",
+    "DER-046 (Preferente → Urgente)",
+    "DER-047 (Regular → Revisión humana)",
+    "DER-052 (Regular → Revisión humana)",
+    "DER-057 (Regular → Revisión humana)",
+    "DER-058 (Regular → Revisión humana)",
+    "DER-059 (Regular → Revisión humana)",
+    "DER-065 (Preferente → Revisión humana)",
+    "DER-074 (Regular → Revisión humana)",
+    "DER-081 (Regular → Revisión humana)",
+    "DER-085 (Preferente → Revisión humana)",
+    "DER-087 (Preferente → Revisión humana)",
+    "DER-096 (Preferente → Revisión humana)",
+    "DER-100 (Preferente → Urgente)",
+    "DER-103 (Preferente → Revisión humana)",
+    "DER-106 (Regular → Revisión humana; Cardiología → Otra)",
+    "DER-109 (Preferente → Revisión humana)",
+    "DER-113 (Regular → Revisión humana)",
+    "DER-114 (Regular → Revisión humana)",
+    "DER-117 (Regular → Revisión humana)",
+    "DER-119 (Regular → Revisión humana)",
+    "DER-120 (Preferente → Revisión humana)"
+   ]
+  },
+  "O2 + O3 · Random Forest calibrado **(elegido; especialidad: Red de atención (MIL))** · embudo, lógica D12": {
+   "costo": 0.25,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0.15,
+   "sobre": 0.0625,
+   "esp": 0.975,
+   "errores": [
+    "DER-014 (Regular → Revisión humana)",
+    "DER-018 (Regular → Revisión humana)",
+    "DER-024 (Preferente → Revisión humana)",
+    "DER-046 (Preferente → Urgente)",
+    "DER-085 (Preferente → Revisión humana)",
+    "DER-096 (Preferente → Revisión humana)",
+    "DER-100 (Preferente → Urgente)",
+    "DER-106 (Cardiología → Otra)",
+    "DER-114 (Regular → Revisión humana)"
+   ]
+  },
+  "O2 + O3 · Random Forest calibrado **(elegido; especialidad: Red de atención (MIL))** · embudo, lógica O4": {
+   "costo": 0.85,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0.75,
+   "sobre": 0.0625,
+   "esp": 0.975,
+   "errores": [
+    "DER-004 (Regular → Revisión humana)",
+    "DER-007 (Preferente → Revisión humana)",
+    "DER-014 (Regular → Revisión humana)",
+    "DER-018 (Regular → Revisión humana)",
+    "DER-021 (Regular → Revisión humana)",
+    "DER-024 (Preferente → Revisión humana)",
+    "DER-028 (Regular → Revisión humana)",
+    "DER-033 (Regular → Revisión humana)",
+    "DER-036 (Preferente → Revisión humana)",
+    "DER-038 (Preferente → Revisión humana)",
+    "DER-042 (Preferente → Revisión humana)",
+    "DER-046 (Preferente → Urgente)",
+    "DER-047 (Regular → Revisión humana)",
+    "DER-052 (Regular → Revisión humana)",
+    "DER-057 (Regular → Revisión humana)",
+    "DER-058 (Regular → Revisión humana)",
+    "DER-059 (Regular → Revisión humana)",
+    "DER-065 (Preferente → Revisión humana)",
+    "DER-074 (Regular → Revisión humana)",
+    "DER-081 (Regular → Revisión humana)",
+    "DER-085 (Preferente → Revisión humana)",
+    "DER-087 (Preferente → Revisión humana)",
+    "DER-096 (Preferente → Revisión humana)",
+    "DER-100 (Preferente → Urgente)",
+    "DER-103 (Preferente → Revisión humana)",
+    "DER-106 (Regular → Revisión humana; Cardiología → Otra)",
+    "DER-109 (Preferente → Revisión humana)",
+    "DER-113 (Regular → Revisión humana)",
+    "DER-114 (Regular → Revisión humana)",
+    "DER-117 (Regular → Revisión humana)",
+    "DER-119 (Regular → Revisión humana)",
+    "DER-120 (Preferente → Revisión humana)"
+   ]
+  },
+  "O2 + O3 · Random Forest calibrado **(elegido; especialidad: Red de atención (MIL))** · embudo, lógica O4, sin O1 (sensibilidad, no pre-registrado)": {
+   "costo": 0.825,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0.775,
+   "sobre": 0.03125,
+   "esp": 0.975,
+   "errores": [
+    "DER-004 (Regular → Revisión humana)",
+    "DER-007 (Preferente → Revisión humana)",
+    "DER-014 (Regular → Revisión humana)",
+    "DER-018 (Regular → Revisión humana)",
+    "DER-021 (Regular → Revisión humana)",
+    "DER-024 (Preferente → Revisión humana)",
+    "DER-028 (Regular → Revisión humana)",
+    "DER-033 (Regular → Revisión humana)",
+    "DER-036 (Preferente → Revisión humana)",
+    "DER-038 (Preferente → Revisión humana)",
+    "DER-042 (Preferente → Revisión humana)",
+    "DER-046 (Preferente → Revisión humana)",
+    "DER-047 (Regular → Revisión humana)",
+    "DER-052 (Regular → Revisión humana)",
+    "DER-057 (Regular → Revisión humana)",
+    "DER-058 (Regular → Revisión humana)",
+    "DER-059 (Regular → Revisión humana)",
+    "DER-065 (Preferente → Revisión humana)",
+    "DER-074 (Regular → Revisión humana)",
+    "DER-081 (Regular → Revisión humana)",
+    "DER-085 (Preferente → Revisión humana)",
+    "DER-087 (Preferente → Revisión humana)",
+    "DER-096 (Preferente → Revisión humana)",
+    "DER-100 (Preferente → Urgente)",
+    "DER-103 (Preferente → Revisión humana)",
+    "DER-106 (Regular → Revisión humana; Cardiología → Otra)",
+    "DER-109 (Preferente → Revisión humana)",
+    "DER-113 (Regular → Revisión humana)",
+    "DER-114 (Regular → Revisión humana)",
+    "DER-117 (Regular → Revisión humana)",
+    "DER-119 (Regular → Revisión humana)",
+    "DER-120 (Preferente → Revisión humana)"
+   ]
+  },
+  "Red de atención (MIL) · estudiante solo": {
+   "costo": 0.425,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0.125,
+   "sobre": 0.125,
+   "esp": 0.925,
+   "errores": [
+    "DER-014 (Dermatología → Traumatología)",
+    "DER-024 (Preferente → Urgente)",
+    "DER-036 (Preferente → Urgente; Otra → Gastroenterología)",
+    "DER-038 (Preferente → Revisión humana)",
+    "DER-042 (Preferente → Revisión humana)",
+    "DER-046 (Preferente → Revisión humana)",
+    "DER-058 (Regular → Preferente)",
+    "DER-074 (Regular → Preferente)",
+    "DER-081 (Regular → Preferente)",
+    "DER-096 (Preferente → Revisión humana)",
+    "DER-100 (Preferente → Urgente)",
+    "DER-103 (Preferente → Revisión humana)",
+    "DER-106 (Cardiología → Otra)",
+    "DER-119 (Regular → Urgente)"
+   ]
+  },
+  "Red de atención (MIL) · embudo, lógica D12": {
+   "costo": 0.325,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0.025,
+   "sobre": 0.125,
+   "esp": 0.975,
+   "errores": [
+    "DER-024 (Preferente → Urgente)",
+    "DER-036 (Preferente → Urgente)",
+    "DER-058 (Regular → Preferente)",
+    "DER-074 (Regular → Preferente)",
+    "DER-081 (Regular → Preferente)",
+    "DER-096 (Preferente → Revisión humana)",
+    "DER-100 (Preferente → Urgente)",
+    "DER-106 (Cardiología → Otra)",
+    "DER-119 (Regular → Urgente)"
+   ]
+  },
+  "Red de atención (MIL) · embudo, lógica O4": {
+   "costo": 0.425,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0.125,
+   "sobre": 0.125,
+   "esp": 0.975,
+   "errores": [
+    "DER-024 (Preferente → Urgente)",
+    "DER-036 (Preferente → Urgente)",
+    "DER-038 (Preferente → Revisión humana)",
+    "DER-042 (Preferente → Revisión humana)",
+    "DER-046 (Preferente → Revisión humana)",
+    "DER-058 (Regular → Preferente)",
+    "DER-074 (Regular → Preferente)",
+    "DER-081 (Regular → Preferente)",
+    "DER-096 (Preferente → Revisión humana)",
+    "DER-100 (Preferente → Urgente)",
+    "DER-103 (Preferente → Revisión humana)",
+    "DER-106 (Cardiología → Otra)",
+    "DER-119 (Regular → Urgente)"
+   ]
+  },
+  "Características de D19 · XGBoost · estudiante solo": {
+   "costo": 0.525,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0.2,
+   "sobre": 0.125,
+   "esp": 0.65,
+   "errores": [
+    "DER-004 (Regular → Revisión humana)",
+    "DER-006 (Gastroenterología → Cardiología)",
+    "DER-007 (Gastroenterología → Salud mental)",
+    "DER-014 (Regular → Revisión humana; Dermatología → Gastroenterología)",
+    "DER-018 (Regular → Revisión humana; Otra → Dermatología)",
+    "DER-021 (Regular → Preferente; Salud mental → Dermatología)",
+    "DER-024 (Preferente → Urgente)",
+    "DER-028 (Regular → Preferente)",
+    "DER-036 (Preferente → Revisión humana; Otra → Gastroenterología)",
+    "DER-038 (Preferente → Urgente)",
+    "DER-046 (Preferente → Urgente)",
+    "DER-052 (Regular → Revisión humana; Otra → Cardiología)",
+    "DER-057 (Cardiología → Gastroenterología)",
+    "DER-058 (Regular → Preferente; Gastroenterología → Traumatología)",
+    "DER-059 (Regular → Preferente)",
+    "DER-081 (Regular → Preferente)",
+    "DER-085 (Salud mental → Gastroenterología)",
+    "DER-087 (Gastroenterología → Traumatología)",
+    "DER-096 (Preferente → Revisión humana)",
+    "DER-100 (Preferente → Urgente)",
+    "DER-103 (Salud mental → Traumatología)",
+    "DER-106 (Cardiología → Gastroenterología)",
+    "DER-114 (Regular → Revisión humana; Otra → Dermatología)",
+    "DER-119 (Regular → Revisión humana)"
+   ]
+  },
+  "Características de D19 · XGBoost · embudo, lógica D12": {
+   "costo": 0.425,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0.1,
+   "sobre": 0.125,
+   "esp": 0.975,
+   "errores": [
+    "DER-014 (Regular → Revisión humana)",
+    "DER-018 (Regular → Revisión humana)",
+    "DER-021 (Regular → Preferente)",
+    "DER-024 (Preferente → Urgente)",
+    "DER-028 (Regular → Preferente)",
+    "DER-038 (Preferente → Urgente)",
+    "DER-046 (Preferente → Urgente)",
+    "DER-058 (Regular → Preferente)",
+    "DER-059 (Regular → Preferente)",
+    "DER-081 (Regular → Preferente)",
+    "DER-096 (Preferente → Revisión humana)",
+    "DER-100 (Preferente → Urgente)",
+    "DER-106 (Cardiología → Gastroenterología)",
+    "DER-114 (Regular → Revisión humana)"
+   ]
+  },
+  "Características de D19 · XGBoost · embudo, lógica O4": {
+   "costo": 0.525,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0.2,
+   "sobre": 0.125,
+   "esp": 0.975,
+   "errores": [
+    "DER-004 (Regular → Revisión humana)",
+    "DER-014 (Regular → Revisión humana)",
+    "DER-018 (Regular → Revisión humana)",
+    "DER-021 (Regular → Preferente)",
+    "DER-024 (Preferente → Urgente)",
+    "DER-028 (Regular → Preferente)",
+    "DER-036 (Preferente → Revisión humana)",
+    "DER-038 (Preferente → Urgente)",
+    "DER-046 (Preferente → Urgente)",
+    "DER-052 (Regular → Revisión humana)",
+    "DER-058 (Regular → Preferente)",
+    "DER-059 (Regular → Preferente)",
+    "DER-081 (Regular → Preferente)",
+    "DER-096 (Preferente → Revisión humana)",
+    "DER-100 (Preferente → Urgente)",
+    "DER-106 (Cardiología → Gastroenterología)",
+    "DER-114 (Regular → Revisión humana)",
+    "DER-119 (Regular → Revisión humana)"
+   ]
+  }
+ },
+ "v2": {
+  "Solo la regla": {
+   "costo": 43.5360824742268,
+   "perdidas": 100,
+   "aReg": 80,
+   "nU": 154,
+   "rev": 0.23076923076923078,
+   "sobre": 0,
+   "esp": 0.49038461538461536
+  },
+  "Embudo de D18 (regla + MedGemma 2 E4B razonando)": {
+   "costo": 0.10309278350515463,
+   "perdidas": 1,
+   "aReg": 0,
+   "nU": 154,
+   "rev": 0,
+   "sobre": 0,
+   "esp": 0.8894230769230769
+  },
+  "O2 + O3 · Random Forest calibrado **(elegido; especialidad: Red de atención (MIL))** · estudiante solo": {
+   "costo": 0.29896907216494845,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 154,
+   "rev": 0.27403846153846156,
+   "sobre": 0.05,
+   "esp": 0.9471153846153846
+  },
+  "O2 + O3 · Random Forest calibrado **(elegido; especialidad: Red de atención (MIL))** · embudo, lógica D12": {
+   "costo": 5.572164948453608,
+   "perdidas": 13,
+   "aReg": 10,
+   "nU": 154,
+   "rev": 0.08173076923076923,
+   "sobre": 0.05,
+   "esp": 0.9326923076923077
+  },
+  "O2 + O3 · Random Forest calibrado **(elegido; especialidad: Red de atención (MIL))** · embudo, lógica O4": {
+   "costo": 0.29896907216494845,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 154,
+   "rev": 0.27403846153846156,
+   "sobre": 0.05,
+   "esp": 0.9326923076923077
+  },
+  "O2 + O3 · Random Forest calibrado **(elegido; especialidad: Red de atención (MIL))** · embudo, lógica O4, sin O1 (sensibilidad, no pre-registrado)": {
+   "costo": 0.3556701030927835,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 154,
+   "rev": 0.3317307692307692,
+   "sobre": 0.05,
+   "esp": 0.9038461538461539
+  },
+  "Red de atención (MIL) · estudiante solo": {
+   "costo": 0.14432989690721648,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 154,
+   "rev": 0.07692307692307693,
+   "sobre": 0.1,
+   "esp": 0.9471153846153846
+  },
+  "Red de atención (MIL) · embudo, lógica D12": {
+   "costo": 0.10824742268041238,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 154,
+   "rev": 0.028846153846153848,
+   "sobre": 0.1,
+   "esp": 0.9471153846153846
+  },
+  "Red de atención (MIL) · embudo, lógica O4": {
+   "costo": 0.14432989690721648,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 154,
+   "rev": 0.07692307692307693,
+   "sobre": 0.1,
+   "esp": 0.9471153846153846
+  },
+  "Características de D19 · XGBoost · estudiante solo": {
+   "costo": 3.154639175257732,
+   "perdidas": 13,
+   "aReg": 4,
+   "nU": 154,
+   "rev": 0.052884615384615384,
+   "sobre": 0.05,
+   "esp": 0.6538461538461539
+  },
+  "Características de D19 · XGBoost · embudo, lógica D12": {
+   "costo": 4.768041237113402,
+   "perdidas": 17,
+   "aReg": 7,
+   "nU": 154,
+   "rev": 0.019230769230769232,
+   "sobre": 0.05,
+   "esp": 0.7211538461538461
+  },
+  "Características de D19 · XGBoost · embudo, lógica O4": {
+   "costo": 3.154639175257732,
+   "perdidas": 13,
+   "aReg": 4,
+   "nU": 154,
+   "rev": 0.052884615384615384,
+   "sobre": 0.05,
+   "esp": 0.7211538461538461
+  }
+ }
+}

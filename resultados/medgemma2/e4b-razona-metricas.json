@@ -1,0 +1,366 @@
+{
+ "refM": [
+  {
+   "costo": 0,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0,
+   "sobre": 0,
+   "esp": 0.975,
+   "viola": 0
+  },
+  {
+   "costo": 0.02877697841726619,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 150,
+   "rev": 0.016611295681063124,
+   "sobre": 0.03125,
+   "esp": 0.9865319865319865,
+   "viola": 1
+  },
+  {
+   "costo": 0.41237113402061853,
+   "perdidas": 4,
+   "aReg": 0,
+   "nU": 154,
+   "rev": 0,
+   "sobre": 0,
+   "esp": 0.9423076923076923,
+   "viola": 5
+  }
+ ],
+ "filas": [
+  {
+   "nombre": "MedGemma 2 E4B razonando solo (opción de mayor p)",
+   "u": {
+    "_que_es": "Umbrales del embudo para la etapa de modelo. Asimétricos: basta poca probabilidad para subir a Urgente y se exige mucha para resolver como Regular. v0.2.0 elegidos por F12 (evaluacion/umbrales.ts, resultados/umbrales.md; desviación D6): el gold no discrimina (costo 0 en toda la grilla), decide el desempate pre-registrado (Urgente más bajo) y la cota conformal en los urgentes del set v1; validados sin reajustar en el set v2.",
+    "version": "0.2.0",
+    "urgente": 0.001,
+    "preferente": 0.6,
+    "regular": 0.8,
+    "especialidad_regla": 0.6,
+    "especialidad_modelo": 0.6
+   },
+   "m": [
+    {
+     "costo": 0.25,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.07194244604316546,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.009966777408637873,
+     "sobre": 0,
+     "esp": 0.9259259259259259,
+     "viola": 2
+    },
+    {
+     "costo": 0.10309278350515463,
+     "perdidas": 1,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0,
+     "sobre": 0,
+     "esp": 0.8701923076923077,
+     "viola": 1
+    }
+   ],
+   "ic": [
+    [
+     0,
+     0.75
+    ],
+    [
+     -0.04838709677419355,
+     0.18548387096774194
+    ],
+    [
+     -0.7216494845360825,
+     0
+    ]
+   ],
+   "rev120": 0,
+   "dist120": {},
+   "cumple": false
+  },
+  {
+   "nombre": "Embudo con MedGemma 2 E4B razonando · umbrales v0.2.0 de MedGemma",
+   "u": {
+    "_que_es": "Umbrales del embudo para la etapa de modelo. Asimétricos: basta poca probabilidad para subir a Urgente y se exige mucha para resolver como Regular. v0.2.0 elegidos por F12 (evaluacion/umbrales.ts, resultados/umbrales.md; desviación D6): el gold no discrimina (costo 0 en toda la grilla), decide el desempate pre-registrado (Urgente más bajo) y la cota conformal en los urgentes del set v1; validados sin reajustar en el set v2.",
+    "version": "0.2.0",
+    "urgente": 0.001,
+    "preferente": 0.6,
+    "regular": 0.8,
+    "especialidad_regla": 0.6,
+    "especialidad_modelo": 0.6
+   },
+   "m": [
+    {
+     "costo": 0,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.016611295681063124,
+     "sobre": 0,
+     "esp": 0.9562289562289562,
+     "viola": 1
+    },
+    {
+     "costo": 0.10309278350515463,
+     "perdidas": 1,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0,
+     "sobre": 0,
+     "esp": 0.8894230769230769,
+     "viola": 1
+    }
+   ],
+   "ic": [
+    [
+     0,
+     0
+    ],
+    [
+     -0.08064516129032258,
+     0
+    ],
+    [
+     -0.7216494845360825,
+     0
+    ]
+   ],
+   "rev120": 0,
+   "dist120": {
+    "Regular": 54,
+    "Preferente": 42,
+    "Urgente": 24
+   },
+   "cumple": true
+  },
+  {
+   "nombre": "Embudo con MedGemma 2 E4B razonando · umbrales por el procedimiento de F12 (gold + conformal v1)",
+   "u": {
+    "_que_es": "Umbrales del embudo para la etapa de modelo. Asimétricos: basta poca probabilidad para subir a Urgente y se exige mucha para resolver como Regular. v0.2.0 elegidos por F12 (evaluacion/umbrales.ts, resultados/umbrales.md; desviación D6): el gold no discrimina (costo 0 en toda la grilla), decide el desempate pre-registrado (Urgente más bajo) y la cota conformal en los urgentes del set v1; validados sin reajustar en el set v2.",
+    "version": "0.2.0",
+    "urgente": 0.001,
+    "preferente": 0.6,
+    "regular": 0.8,
+    "especialidad_regla": 0.6,
+    "especialidad_modelo": 0.6
+   },
+   "m": [
+    {
+     "costo": 0,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.016611295681063124,
+     "sobre": 0,
+     "esp": 0.9562289562289562,
+     "viola": 1
+    },
+    {
+     "costo": 0.10309278350515463,
+     "perdidas": 1,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0,
+     "sobre": 0,
+     "esp": 0.8894230769230769,
+     "viola": 1
+    }
+   ],
+   "ic": [
+    [
+     0,
+     0
+    ],
+    [
+     -0.08064516129032258,
+     0
+    ],
+    [
+     -0.7216494845360825,
+     0
+    ]
+   ],
+   "rev120": 0,
+   "dist120": {
+    "Regular": 54,
+    "Preferente": 42,
+    "Urgente": 24
+   },
+   "cumple": true
+  },
+  {
+   "nombre": "Embudo con MedGemma 2 E4B razonando · umbrales elegidos solo con el v1",
+   "u": {
+    "_que_es": "Umbrales del embudo para la etapa de modelo. Asimétricos: basta poca probabilidad para subir a Urgente y se exige mucha para resolver como Regular. v0.2.0 elegidos por F12 (evaluacion/umbrales.ts, resultados/umbrales.md; desviación D6): el gold no discrimina (costo 0 en toda la grilla), decide el desempate pre-registrado (Urgente más bajo) y la cota conformal en los urgentes del set v1; validados sin reajustar en el set v2.",
+    "version": "0.2.0",
+    "urgente": 0.001,
+    "preferente": 0.6,
+    "regular": 0.8,
+    "especialidad_regla": 0.6,
+    "especialidad_modelo": 0.6
+   },
+   "m": [
+    {
+     "costo": 0,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.016611295681063124,
+     "sobre": 0,
+     "esp": 0.9562289562289562,
+     "viola": 1
+    },
+    {
+     "costo": 0.10309278350515463,
+     "perdidas": 1,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0,
+     "sobre": 0,
+     "esp": 0.8894230769230769,
+     "viola": 1
+    }
+   ],
+   "ic": [
+    [
+     0,
+     0
+    ],
+    [
+     -0.08064516129032258,
+     0
+    ],
+    [
+     -0.6185567010309279,
+     0
+    ]
+   ],
+   "rev120": 0,
+   "dist120": {
+    "Regular": 54,
+    "Preferente": 42,
+    "Urgente": 24
+   },
+   "cumple": true
+  }
+ ],
+ "metaQ": [
+  {
+   "modelo": "google/medgemma-2-E4B-it · GGUF BF16 convertido en el equipo (convert_hf_to_gguf.py b13171) · llama.cpp",
+   "modo": "razona",
+   "tope": 4096,
+   "muestreo": {
+    "temperature": 1,
+    "top_k": 64,
+    "top_p": 0.95,
+    "min_p": 0
+   },
+   "semilla": 20261701,
+   "paralelo": 4,
+   "prompt_sha256": "7b7e495bd063928c35637e2f9181f4f2aa55b3fb870a8186f08f4f12f8bb021f",
+   "n": 120,
+   "segundos": 323.3,
+   "segundos_por_caso": 2.69,
+   "n_probs": 200,
+   "llamadas": 3480,
+   "fuera_top": 306,
+   "tokens_forzados": 4440,
+   "tokens_razonamiento": 91590,
+   "cortados": 0,
+   "sin_pensar": 0
+  },
+  {
+   "modelo": "google/medgemma-2-E4B-it · GGUF BF16 convertido en el equipo (convert_hf_to_gguf.py b13171) · llama.cpp",
+   "modo": "razona",
+   "tope": 4096,
+   "muestreo": {
+    "temperature": 1,
+    "top_k": 64,
+    "top_p": 0.95,
+    "min_p": 0
+   },
+   "semilla": 20261701,
+   "paralelo": 4,
+   "prompt_sha256": "7b7e495bd063928c35637e2f9181f4f2aa55b3fb870a8186f08f4f12f8bb021f",
+   "n": 301,
+   "segundos": 778.8,
+   "segundos_por_caso": 2.59,
+   "n_probs": 200,
+   "llamadas": 8729,
+   "fuera_top": 903,
+   "tokens_forzados": 11137,
+   "tokens_razonamiento": 218415,
+   "cortados": 1,
+   "sin_pensar": 0
+  },
+  {
+   "modelo": "google/medgemma-2-E4B-it · GGUF BF16 convertido en el equipo (convert_hf_to_gguf.py b13171) · llama.cpp",
+   "modo": "razona",
+   "tope": 4096,
+   "muestreo": {
+    "temperature": 1,
+    "top_k": 64,
+    "top_p": 0.95,
+    "min_p": 0
+   },
+   "semilla": 20261701,
+   "paralelo": 4,
+   "prompt_sha256": "7b7e495bd063928c35637e2f9181f4f2aa55b3fb870a8186f08f4f12f8bb021f",
+   "n": 208,
+   "segundos": 530.3,
+   "segundos_por_caso": 2.55,
+   "n_probs": 200,
+   "llamadas": 6032,
+   "fuera_top": 625,
+   "tokens_forzados": 7696,
+   "tokens_razonamiento": 145935,
+   "cortados": 0,
+   "sin_pensar": 0
+  }
+ ]
+}

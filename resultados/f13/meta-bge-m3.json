@@ -1,0 +1,9 @@
+{
+ "alias": "bge-m3",
+ "modelo": "BAAI/bge-m3",
+ "dispositivo": "cuda",
+ "prototipos": 152,
+ "chunks_unicos": 3862,
+ "parametros_M": 567.8,
+ "segundos": 5.8
+}

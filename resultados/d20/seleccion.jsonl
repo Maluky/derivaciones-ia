@@ -1,0 +1,200 @@
+{"id":"CMP-149","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F30","urgencia":"Preferente","especialidad":"Traumatología","forma":"guia","criterio":"P1"}
+{"id":"CMP-151","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F31","urgencia":"Preferente","especialidad":"Traumatología","forma":"sinonimo","criterio":"P1"}
+{"id":"CMP-157","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F32","urgencia":"Preferente","especialidad":"Dermatología","forma":"sinonimo","criterio":"P1"}
+{"id":"CMP-159","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F33","urgencia":"Preferente","especialidad":"Traumatología","forma":"parafrasis","criterio":"P1"}
+{"id":"CMP-163","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F34","urgencia":"Preferente","especialidad":"Dermatología","forma":"guia","criterio":"P2"}
+{"id":"CMP-167","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F35","urgencia":"Preferente","especialidad":"Dermatología","forma":"sinonimo","criterio":"P2"}
+{"id":"CMP-171","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F36","urgencia":"Preferente","especialidad":"Dermatología","forma":"parafrasis","criterio":"P2"}
+{"id":"CMP-175","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F37","urgencia":"Preferente","especialidad":"Gastroenterología","forma":"guia","criterio":"P3"}
+{"id":"CMP-181","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F38","urgencia":"Preferente","especialidad":"Gastroenterología","forma":"guia","criterio":"P4"}
+{"id":"CMP-183","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F39","urgencia":"Preferente","especialidad":"Gastroenterología","forma":"sinonimo","criterio":"P4"}
+{"id":"CMP-189","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F40","urgencia":"Preferente","especialidad":"Cardiología","forma":"guia","criterio":"P5"}
+{"id":"CMP-193","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F41","urgencia":"Preferente","especialidad":"Cardiología","forma":"sinonimo","criterio":"P5"}
+{"id":"CMP-197","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F42","urgencia":"Preferente","especialidad":"Cardiología","forma":"sinonimo","criterio":"P5"}
+{"id":"CMP-199","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F43","urgencia":"Preferente","especialidad":"Salud mental","forma":"sinonimo","criterio":"P6"}
+{"id":"CMP-203","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F44","urgencia":"Preferente","especialidad":"Salud mental","forma":"guia","criterio":"P6"}
+{"id":"CMP-209","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F45","urgencia":"Preferente","especialidad":"Traumatología","forma":"guia","criterio":"P6"}
+{"id":"CMP-213","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F46","urgencia":"Regular","especialidad":"Cardiología","forma":"guia","criterio":"R1"}
+{"id":"CMP-215","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F47","urgencia":"Regular","especialidad":"Dermatología","forma":"guia","criterio":"R1"}
+{"id":"CMP-219","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F48","urgencia":"Regular","especialidad":"Gastroenterología","forma":"guia","criterio":"R1"}
+{"id":"CMP-223","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F49","urgencia":"Regular","especialidad":"Salud mental","forma":"guia","criterio":"R1"}
+{"id":"CMP-227","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F50","urgencia":"Regular","especialidad":"Traumatología","forma":"guia","criterio":"R1"}
+{"id":"CMP-231","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F51","urgencia":"Regular","especialidad":"Gastroenterología","forma":"guia","criterio":"R2"}
+{"id":"CMP-235","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F52","urgencia":"Regular","especialidad":"Cardiología","forma":"guia","criterio":"R2"}
+{"id":"CMP-241","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F53","urgencia":"Regular","especialidad":"Dermatología","forma":"guia","criterio":"R3"}
+{"id":"CMP-245","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F54","urgencia":"Regular","especialidad":"Traumatología","forma":"guia","criterio":"R3"}
+{"id":"CMP-247","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F55","urgencia":"Regular","especialidad":"Salud mental","forma":"guia","criterio":"R3"}
+{"id":"CMP-251","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F56","urgencia":"Regular","especialidad":"Cardiología","forma":"guia","criterio":"R4"}
+{"id":"CMP-255","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F57","urgencia":"Regular","especialidad":"Gastroenterología","forma":"guia","criterio":"R4"}
+{"id":"CMP-261","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F58","urgencia":"Regular","especialidad":"Otra","forma":"guia","criterio":"R3"}
+{"id":"CMP-265","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F59","urgencia":"Regular","especialidad":"Otra","forma":"guia","criterio":"R1"}
+{"id":"CMP-267","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F60","urgencia":"Preferente","especialidad":"Otra","forma":"sinonimo","criterio":"P6"}
+{"id":"CMP-271","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F61","urgencia":"Regular","especialidad":"Otra","forma":"guia","criterio":"R4"}
+{"id":"CMP-299","conjunto":"v1","fuente":"v1 (especificación)","grupo":"B","urgencia":"Urgente","especialidad":"Cardiología","forma":"error de tipeo","criterio":""}
+{"id":"CMP-015","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F03","urgencia":"Urgente","especialidad":"Cardiología","forma":"parafrasis","criterio":"U1"}
+{"id":"CMP-042","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F09","urgencia":"Urgente","especialidad":"Cardiología","forma":"parafrasis","criterio":"U2"}
+{"id":"CMP-062","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F13","urgencia":"Urgente","especialidad":"Gastroenterología","forma":"sinonimo","criterio":"U3"}
+{"id":"CMP-087","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F18","urgencia":"Urgente","especialidad":"Traumatología","forma":"parafrasis","criterio":"U4"}
+{"id":"CMP-097","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F20","urgencia":"Urgente","especialidad":"Traumatología","forma":"guia","criterio":"U5"}
+{"id":"CMP-117","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F24","urgencia":"Urgente","especialidad":"Salud mental","forma":"sinonimo","criterio":"U6"}
+{"id":"CMP-130","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F26","urgencia":"Urgente","especialidad":"Dermatología","forma":"guia","criterio":"U7"}
+{"id":"CMP-007","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F02","urgencia":"Urgente","especialidad":"Cardiología","forma":"sinonimo","criterio":"U1"}
+{"id":"CMP-039","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F08","urgencia":"Urgente","especialidad":"Cardiología","forma":"sinonimo","criterio":"U2"}
+{"id":"CMP-067","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F14","urgencia":"Urgente","especialidad":"Gastroenterología","forma":"parafrasis","criterio":"U3"}
+{"id":"CMP-084","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F17","urgencia":"Urgente","especialidad":"Traumatología","forma":"sinonimo","criterio":"U4"}
+{"id":"CMP-104","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F21","urgencia":"Urgente","especialidad":"Traumatología","forma":"parafrasis","criterio":"U5"}
+{"id":"CMP-115","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F23","urgencia":"Urgente","especialidad":"Salud mental","forma":"sinonimo","criterio":"U6"}
+{"id":"CMP-132","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F27","urgencia":"Urgente","especialidad":"Dermatología","forma":"sinonimo","criterio":"U7"}
+{"id":"CMP-005","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F01","urgencia":"Urgente","especialidad":"Cardiología","forma":"guia","criterio":"U1"}
+{"id":"CMP-024","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F05","urgencia":"Urgente","especialidad":"Cardiología","forma":"guia","criterio":"U2"}
+{"id":"CMP-057","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F12","urgencia":"Urgente","especialidad":"Gastroenterología","forma":"sinonimo","criterio":"U3"}
+{"id":"CMP-077","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F16","urgencia":"Urgente","especialidad":"Traumatología","forma":"sinonimo","criterio":"U4"}
+{"id":"CMP-094","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F19","urgencia":"Urgente","especialidad":"Traumatología","forma":"guia","criterio":"U5"}
+{"id":"CMP-107","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F22","urgencia":"Urgente","especialidad":"Salud mental","forma":"guia","criterio":"U6"}
+{"id":"CMP-137","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F28","urgencia":"Urgente","especialidad":"Dermatología","forma":"sinonimo","criterio":"U7"}
+{"id":"CMP-017","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F04","urgencia":"Urgente","especialidad":"Cardiología","forma":"parafrasis","criterio":"U1"}
+{"id":"CMP-030","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F06","urgencia":"Urgente","especialidad":"Cardiología","forma":"sinonimo","criterio":"U2"}
+{"id":"CMP-049","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F10","urgencia":"Urgente","especialidad":"Gastroenterología","forma":"guia","criterio":"U3"}
+{"id":"CMP-074","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F15","urgencia":"Urgente","especialidad":"Traumatología","forma":"guia","criterio":"U4"}
+{"id":"CMP-124","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F25","urgencia":"Urgente","especialidad":"Salud mental","forma":"parafrasis","criterio":"U6"}
+{"id":"CMP-144","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F29","urgencia":"Urgente","especialidad":"Dermatología","forma":"parafrasis","criterio":"U7"}
+{"id":"CMP-032","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F07","urgencia":"Urgente","especialidad":"Cardiología","forma":"sinonimo","criterio":"U2"}
+{"id":"CMP-052","conjunto":"v1","fuente":"v1 (especificación)","grupo":"F11","urgencia":"Urgente","especialidad":"Gastroenterología","forma":"sinonimo","criterio":"U3"}
+{"id":"GEN-1061","conjunto":"medgemma","fuente":"medgemma afirmada U3","grupo":"medgemma afirmada U3","urgencia":"Urgente","especialidad":"Otra","forma":"redacción libre","criterio":"U3"}
+{"id":"GEN-1121","conjunto":"medgemma","fuente":"medgemma afirmada U5","grupo":"medgemma afirmada U5","urgencia":"Urgente","especialidad":"Traumatología","forma":"redacción libre","criterio":"U5"}
+{"id":"GEN-0107","conjunto":"medgemma","fuente":"medgemma afirmada U4","grupo":"medgemma afirmada U4","urgencia":"Urgente","especialidad":"Traumatología","forma":"redacción libre","criterio":"U4"}
+{"id":"GEN-0076","conjunto":"medgemma","fuente":"medgemma afirmada U3","grupo":"medgemma afirmada U3","urgencia":"Urgente","especialidad":"Gastroenterología","forma":"redacción libre","criterio":"U3"}
+{"id":"GEN-1016","conjunto":"medgemma","fuente":"medgemma afirmada U2","grupo":"medgemma afirmada U2","urgencia":"Urgente","especialidad":"Salud mental","forma":"redacción libre","criterio":"U2"}
+{"id":"GEN-0133","conjunto":"medgemma","fuente":"medgemma afirmada U5","grupo":"medgemma afirmada U5","urgencia":"Urgente","especialidad":"Traumatología","forma":"redacción libre","criterio":"U5"}
+{"id":"GEN-1152","conjunto":"medgemma","fuente":"medgemma afirmada U7","grupo":"medgemma afirmada U7","urgencia":"Urgente","especialidad":"Dermatología","forma":"redacción libre","criterio":"U7"}
+{"id":"GEN-0093","conjunto":"medgemma","fuente":"medgemma afirmada U4","grupo":"medgemma afirmada U4","urgencia":"Urgente","especialidad":"Gastroenterología","forma":"redacción libre","criterio":"U4"}
+{"id":"GEN-0061","conjunto":"medgemma","fuente":"medgemma afirmada U2","grupo":"medgemma afirmada U2","urgencia":"Urgente","especialidad":"Traumatología","forma":"redacción libre","criterio":"U2"}
+{"id":"GEN-0048","conjunto":"medgemma","fuente":"medgemma afirmada U2","grupo":"medgemma afirmada U2","urgencia":"Urgente","especialidad":"Salud mental","forma":"redacción libre","criterio":"U2"}
+{"id":"GEN-1171","conjunto":"medgemma","fuente":"medgemma afirmada P1","grupo":"medgemma afirmada P1","urgencia":"Preferente","especialidad":"Otra","forma":"redacción libre","criterio":"P1"}
+{"id":"GEN-1306","conjunto":"medgemma","fuente":"medgemma afirmada P6","grupo":"medgemma afirmada P6","urgencia":"Preferente","especialidad":"Otra","forma":"redacción libre","criterio":"P6"}
+{"id":"GEN-1176","conjunto":"medgemma","fuente":"medgemma afirmada P1","grupo":"medgemma afirmada P1","urgencia":"Preferente","especialidad":"Otra","forma":"redacción libre","criterio":"P1"}
+{"id":"GEN-1302","conjunto":"medgemma","fuente":"medgemma afirmada P6","grupo":"medgemma afirmada P6","urgencia":"Preferente","especialidad":"Otra","forma":"redacción libre","criterio":"P6"}
+{"id":"GEN-1155","conjunto":"medgemma","fuente":"medgemma afirmada P1","grupo":"medgemma afirmada P1","urgencia":"Preferente","especialidad":"Otra","forma":"redacción libre","criterio":"P1"}
+{"id":"GEN-1322","conjunto":"medgemma","fuente":"medgemma afirmada P6","grupo":"medgemma afirmada P6","urgencia":"Preferente","especialidad":"Otra","forma":"redacción libre","criterio":"P6"}
+{"id":"GEN-1204","conjunto":"medgemma","fuente":"medgemma afirmada P2","grupo":"medgemma afirmada P2","urgencia":"Preferente","especialidad":"Dermatología","forma":"redacción libre","criterio":"P2"}
+{"id":"GEN-0258","conjunto":"medgemma","fuente":"medgemma afirmada P3","grupo":"medgemma afirmada P3","urgencia":"Preferente","especialidad":"Traumatología","forma":"redacción libre","criterio":"P3"}
+{"id":"GEN-0271","conjunto":"medgemma","fuente":"medgemma afirmada P4","grupo":"medgemma afirmada P4","urgencia":"Preferente","especialidad":"Gastroenterología","forma":"redacción libre","criterio":"P4"}
+{"id":"GEN-1163","conjunto":"medgemma","fuente":"medgemma afirmada P1","grupo":"medgemma afirmada P1","urgencia":"Preferente","especialidad":"Otra","forma":"redacción libre","criterio":"P1"}
+{"id":"GEN-1299","conjunto":"medgemma","fuente":"medgemma afirmada P6","grupo":"medgemma afirmada P6","urgencia":"Preferente","especialidad":"Traumatología","forma":"redacción libre","criterio":"P6"}
+{"id":"GEN-1238","conjunto":"medgemma","fuente":"medgemma afirmada P3","grupo":"medgemma afirmada P3","urgencia":"Preferente","especialidad":"Gastroenterología","forma":"redacción libre","criterio":"P3"}
+{"id":"GEN-1184","conjunto":"medgemma","fuente":"medgemma afirmada P2","grupo":"medgemma afirmada P2","urgencia":"Preferente","especialidad":"Dermatología","forma":"redacción libre","criterio":"P2"}
+{"id":"GEN-1157","conjunto":"medgemma","fuente":"medgemma afirmada P1","grupo":"medgemma afirmada P1","urgencia":"Preferente","especialidad":"Otra","forma":"redacción libre","criterio":"P1"}
+{"id":"GEN-1326","conjunto":"medgemma","fuente":"medgemma afirmada P6","grupo":"medgemma afirmada P6","urgencia":"Preferente","especialidad":"Salud mental","forma":"redacción libre","criterio":"P6"}
+{"id":"GEN-0354","conjunto":"medgemma","fuente":"medgemma afirmada P6","grupo":"medgemma afirmada P6","urgencia":"Preferente","especialidad":"Traumatología","forma":"redacción libre","criterio":"P6"}
+{"id":"GEN-1252","conjunto":"medgemma","fuente":"medgemma afirmada P4","grupo":"medgemma afirmada P4","urgencia":"Preferente","especialidad":"Gastroenterología","forma":"redacción libre","criterio":"P4"}
+{"id":"GEN-1194","conjunto":"medgemma","fuente":"medgemma afirmada P2","grupo":"medgemma afirmada P2","urgencia":"Preferente","especialidad":"Dermatología","forma":"redacción libre","criterio":"P2"}
+{"id":"GEN-1166","conjunto":"medgemma","fuente":"medgemma afirmada P1","grupo":"medgemma afirmada P1","urgencia":"Preferente","especialidad":"Otra","forma":"redacción libre","criterio":"P1"}
+{"id":"GEN-1311","conjunto":"medgemma","fuente":"medgemma afirmada P6","grupo":"medgemma afirmada P6","urgencia":"Preferente","especialidad":"Salud mental","forma":"redacción libre","criterio":"P6"}
+{"id":"GEN-1280","conjunto":"medgemma","fuente":"medgemma afirmada P5","grupo":"medgemma afirmada P5","urgencia":"Preferente","especialidad":"Cardiología","forma":"redacción libre","criterio":"P5"}
+{"id":"GEN-1217","conjunto":"medgemma","fuente":"medgemma afirmada P3","grupo":"medgemma afirmada P3","urgencia":"Preferente","especialidad":"Gastroenterología","forma":"redacción libre","criterio":"P3"}
+{"id":"GEN-1190","conjunto":"medgemma","fuente":"medgemma afirmada P2","grupo":"medgemma afirmada P2","urgencia":"Preferente","especialidad":"Dermatología","forma":"redacción libre","criterio":"P2"}
+{"id":"GEN-0351","conjunto":"medgemma","fuente":"medgemma afirmada P6","grupo":"medgemma afirmada P6","urgencia":"Preferente","especialidad":"Otra","forma":"redacción libre","criterio":"P6"}
+{"id":"GEN-1318","conjunto":"medgemma","fuente":"medgemma afirmada P6","grupo":"medgemma afirmada P6","urgencia":"Preferente","especialidad":"Salud mental","forma":"redacción libre","criterio":"P6"}
+{"id":"GEN-0321","conjunto":"medgemma","fuente":"medgemma afirmada P5","grupo":"medgemma afirmada P5","urgencia":"Preferente","especialidad":"Cardiología","forma":"redacción libre","criterio":"P5"}
+{"id":"GEN-1255","conjunto":"medgemma","fuente":"medgemma afirmada P4","grupo":"medgemma afirmada P4","urgencia":"Preferente","especialidad":"Gastroenterología","forma":"redacción libre","criterio":"P4"}
+{"id":"GEN-1202","conjunto":"medgemma","fuente":"medgemma afirmada P2","grupo":"medgemma afirmada P2","urgencia":"Preferente","especialidad":"Dermatología","forma":"redacción libre","criterio":"P2"}
+{"id":"GEN-0301","conjunto":"medgemma","fuente":"medgemma afirmada P5","grupo":"medgemma afirmada P5","urgencia":"Preferente","especialidad":"Cardiología","forma":"redacción libre","criterio":"P5"}
+{"id":"GEN-0281","conjunto":"medgemma","fuente":"medgemma afirmada P4","grupo":"medgemma afirmada P4","urgencia":"Preferente","especialidad":"Gastroenterología","forma":"redacción libre","criterio":"P4"}
+{"id":"GEN-1205","conjunto":"medgemma","fuente":"medgemma afirmada P2","grupo":"medgemma afirmada P2","urgencia":"Preferente","especialidad":"Dermatología","forma":"redacción libre","criterio":"P2"}
+{"id":"GEN-1282","conjunto":"medgemma","fuente":"medgemma afirmada P5","grupo":"medgemma afirmada P5","urgencia":"Preferente","especialidad":"Cardiología","forma":"redacción libre","criterio":"P5"}
+{"id":"GEN-0254","conjunto":"medgemma","fuente":"medgemma afirmada P3","grupo":"medgemma afirmada P3","urgencia":"Preferente","especialidad":"Gastroenterología","forma":"redacción libre","criterio":"P3"}
+{"id":"GEN-0228","conjunto":"medgemma","fuente":"medgemma afirmada P2","grupo":"medgemma afirmada P2","urgencia":"Preferente","especialidad":"Dermatología","forma":"redacción libre","criterio":"P2"}
+{"id":"GEN-1288","conjunto":"medgemma","fuente":"medgemma afirmada P5","grupo":"medgemma afirmada P5","urgencia":"Preferente","especialidad":"Cardiología","forma":"redacción libre","criterio":"P5"}
+{"id":"GEN-0287","conjunto":"medgemma","fuente":"medgemma afirmada P4","grupo":"medgemma afirmada P4","urgencia":"Preferente","especialidad":"Gastroenterología","forma":"redacción libre","criterio":"P4"}
+{"id":"GEN-0211","conjunto":"medgemma","fuente":"medgemma afirmada P2","grupo":"medgemma afirmada P2","urgencia":"Preferente","especialidad":"Dermatología","forma":"redacción libre","criterio":"P2"}
+{"id":"GEN-0327","conjunto":"medgemma","fuente":"medgemma afirmada P5","grupo":"medgemma afirmada P5","urgencia":"Preferente","especialidad":"Cardiología","forma":"redacción libre","criterio":"P5"}
+{"id":"GEN-1222","conjunto":"medgemma","fuente":"medgemma afirmada P3","grupo":"medgemma afirmada P3","urgencia":"Preferente","especialidad":"Gastroenterología","forma":"redacción libre","criterio":"P3"}
+{"id":"GEN-0219","conjunto":"medgemma","fuente":"medgemma afirmada P2","grupo":"medgemma afirmada P2","urgencia":"Preferente","especialidad":"Dermatología","forma":"redacción libre","criterio":"P2"}
+{"id":"GEN-0307","conjunto":"medgemma","fuente":"medgemma afirmada P5","grupo":"medgemma afirmada P5","urgencia":"Preferente","especialidad":"Cardiología","forma":"redacción libre","criterio":"P5"}
+{"id":"GEN-0296","conjunto":"medgemma","fuente":"medgemma afirmada P4","grupo":"medgemma afirmada P4","urgencia":"Preferente","especialidad":"Gastroenterología","forma":"redacción libre","criterio":"P4"}
+{"id":"GEN-0226","conjunto":"medgemma","fuente":"medgemma afirmada P2","grupo":"medgemma afirmada P2","urgencia":"Preferente","especialidad":"Dermatología","forma":"redacción libre","criterio":"P2"}
+{"id":"GEN-0196","conjunto":"medgemma","fuente":"medgemma afirmada P1","grupo":"medgemma afirmada P1","urgencia":"Preferente","especialidad":"Cardiología","forma":"redacción libre","criterio":"P1"}
+{"id":"GEN-1233","conjunto":"medgemma","fuente":"medgemma afirmada P3","grupo":"medgemma afirmada P3","urgencia":"Preferente","especialidad":"Gastroenterología","forma":"redacción libre","criterio":"P3"}
+{"id":"GEN-1200","conjunto":"medgemma","fuente":"medgemma afirmada P2","grupo":"medgemma afirmada P2","urgencia":"Preferente","especialidad":"Dermatología","forma":"redacción libre","criterio":"P2"}
+{"id":"GEN-0324","conjunto":"medgemma","fuente":"medgemma afirmada P5","grupo":"medgemma afirmada P5","urgencia":"Preferente","especialidad":"Cardiología","forma":"redacción libre","criterio":"P5"}
+{"id":"GEN-1264","conjunto":"medgemma","fuente":"medgemma afirmada P4","grupo":"medgemma afirmada P4","urgencia":"Preferente","especialidad":"Gastroenterología","forma":"redacción libre","criterio":"P4"}
+{"id":"GEN-0204","conjunto":"medgemma","fuente":"medgemma afirmada P1","grupo":"medgemma afirmada P1","urgencia":"Preferente","especialidad":"Cardiología","forma":"redacción libre","criterio":"P1"}
+{"id":"GEN-0239","conjunto":"medgemma","fuente":"medgemma afirmada P3","grupo":"medgemma afirmada P3","urgencia":"Preferente","especialidad":"Gastroenterología","forma":"redacción libre","criterio":"P3"}
+{"id":"GEN-1212","conjunto":"medgemma","fuente":"medgemma afirmada P2","grupo":"medgemma afirmada P2","urgencia":"Preferente","especialidad":"Dermatología","forma":"redacción libre","criterio":"P2"}
+{"id":"GEN-1277","conjunto":"medgemma","fuente":"medgemma afirmada P5","grupo":"medgemma afirmada P5","urgencia":"Preferente","especialidad":"Cardiología","forma":"redacción libre","criterio":"P5"}
+{"id":"GEN-0277","conjunto":"medgemma","fuente":"medgemma afirmada P4","grupo":"medgemma afirmada P4","urgencia":"Preferente","especialidad":"Gastroenterología","forma":"redacción libre","criterio":"P4"}
+{"id":"GEN-0577","conjunto":"medgemma","fuente":"medgemma negada U4","grupo":"medgemma negada U4","urgencia":"Regular","especialidad":"Traumatología","forma":"negada","criterio":"U4"}
+{"id":"GEN-1565","conjunto":"medgemma","fuente":"medgemma negada U5","grupo":"medgemma negada U5","urgencia":"Regular","especialidad":"Traumatología","forma":"negada","criterio":"U5"}
+{"id":"GEN-1730","conjunto":"medgemma","fuente":"medgemma negada P4","grupo":"medgemma negada P4","urgencia":"Regular","especialidad":"Traumatología","forma":"negada","criterio":"P4"}
+{"id":"GEN-0712","conjunto":"medgemma","fuente":"medgemma negada P2","grupo":"medgemma negada P2","urgencia":"Regular","especialidad":"Traumatología","forma":"negada","criterio":"P2"}
+{"id":"GEN-1470","conjunto":"medgemma","fuente":"medgemma negada U1","grupo":"medgemma negada U1","urgencia":"Regular","especialidad":"Traumatología","forma":"negada","criterio":"U1"}
+{"id":"GEN-0688","conjunto":"medgemma","fuente":"medgemma negada P1","grupo":"medgemma negada P1","urgencia":"Regular","especialidad":"Otra","forma":"negada","criterio":"P1"}
+{"id":"GEN-1547","conjunto":"medgemma","fuente":"medgemma negada U4","grupo":"medgemma negada U4","urgencia":"Regular","especialidad":"Traumatología","forma":"negada","criterio":"U4"}
+{"id":"GEN-1791","conjunto":"medgemma","fuente":"medgemma negada P6","grupo":"medgemma negada P6","urgencia":"Regular","especialidad":"Otra","forma":"negada","criterio":"P6"}
+{"id":"GEN-1576","conjunto":"medgemma","fuente":"medgemma negada U5","grupo":"medgemma negada U5","urgencia":"Regular","especialidad":"Traumatología","forma":"negada","criterio":"U5"}
+{"id":"GEN-1594","conjunto":"medgemma","fuente":"medgemma negada U6","grupo":"medgemma negada U6","urgencia":"Regular","especialidad":"Salud mental","forma":"negada","criterio":"U6"}
+{"id":"GEN-1729","conjunto":"medgemma","fuente":"medgemma negada P4","grupo":"medgemma negada P4","urgencia":"Regular","especialidad":"Traumatología","forma":"negada","criterio":"P4"}
+{"id":"GEN-1880","conjunto":"medgemma","fuente":"medgemma negada R4","grupo":"medgemma negada R4","urgencia":"Regular","especialidad":"Otra","forma":"negada","criterio":"R4"}
+{"id":"GEN-1762","conjunto":"medgemma","fuente":"medgemma negada P5","grupo":"medgemma negada P5","urgencia":"Regular","especialidad":"Salud mental","forma":"negada","criterio":"P5"}
+{"id":"GEN-0723","conjunto":"medgemma","fuente":"medgemma negada P2","grupo":"medgemma negada P2","urgencia":"Regular","especialidad":"Traumatología","forma":"negada","criterio":"P2"}
+{"id":"GEN-0915","conjunto":"medgemma","fuente":"medgemma negada R3","grupo":"medgemma negada R3","urgencia":"Regular","especialidad":"Otra","forma":"negada","criterio":"R3"}
+{"id":"GEN-0567","conjunto":"medgemma","fuente":"medgemma negada U4","grupo":"medgemma negada U4","urgencia":"Regular","especialidad":"Traumatología","forma":"negada","criterio":"U4"}
+{"id":"GEN-0509","conjunto":"medgemma","fuente":"medgemma negada U2","grupo":"medgemma negada U2","urgencia":"Regular","especialidad":"Salud mental","forma":"negada","criterio":"U2"}
+{"id":"GEN-0887","conjunto":"medgemma","fuente":"medgemma negada R2","grupo":"medgemma negada R2","urgencia":"Regular","especialidad":"Otra","forma":"negada","criterio":"R2"}
+{"id":"GEN-0595","conjunto":"medgemma","fuente":"medgemma negada U5","grupo":"medgemma negada U5","urgencia":"Regular","especialidad":"Traumatología","forma":"negada","criterio":"U5"}
+{"id":"GEN-1589","conjunto":"medgemma","fuente":"medgemma negada U6","grupo":"medgemma negada U6","urgencia":"Regular","especialidad":"Salud mental","forma":"negada","criterio":"U6"}
+{"id":"GEN-1808","conjunto":"medgemma","fuente":"medgemma negada R1","grupo":"medgemma negada R1","urgencia":"Regular","especialidad":"Otra","forma":"negada","criterio":"R1"}
+{"id":"GEN-1708","conjunto":"medgemma","fuente":"medgemma negada P4","grupo":"medgemma negada P4","urgencia":"Regular","especialidad":"Traumatología","forma":"negada","criterio":"P4"}
+{"id":"GEN-1451","conjunto":"medgemma","fuente":"medgemma negada U1","grupo":"medgemma negada U1","urgencia":"Regular","especialidad":"Salud mental","forma":"negada","criterio":"U1"}
+{"id":"GEN-1532","conjunto":"medgemma","fuente":"medgemma negada U4","grupo":"medgemma negada U4","urgencia":"Regular","especialidad":"Traumatología","forma":"negada","criterio":"U4"}
+{"id":"GEN-0674","conjunto":"medgemma","fuente":"medgemma negada U7","grupo":"medgemma negada U7","urgencia":"Regular","especialidad":"Otra","forma":"negada","criterio":"U7"}
+{"id":"GEN-0598","conjunto":"medgemma","fuente":"medgemma negada U5","grupo":"medgemma negada U5","urgencia":"Regular","especialidad":"Traumatología","forma":"negada","criterio":"U5"}
+{"id":"GEN-0625","conjunto":"medgemma","fuente":"medgemma negada U6","grupo":"medgemma negada U6","urgencia":"Regular","especialidad":"Salud mental","forma":"negada","criterio":"U6"}
+{"id":"GEN-0738","conjunto":"medgemma","fuente":"medgemma negada P3","grupo":"medgemma negada P3","urgencia":"Regular","especialidad":"Otra","forma":"negada","criterio":"P3"}
+{"id":"GEN-1526","conjunto":"medgemma","fuente":"medgemma negada U4","grupo":"medgemma negada U4","urgencia":"Regular","especialidad":"Traumatología","forma":"negada","criterio":"U4"}
+{"id":"GEN-1599","conjunto":"medgemma","fuente":"medgemma negada U6","grupo":"medgemma negada U6","urgencia":"Regular","especialidad":"Salud mental","forma":"negada","criterio":"U6"}
+{"id":"GEN-1611","conjunto":"medgemma","fuente":"medgemma negada U7","grupo":"medgemma negada U7","urgencia":"Regular","especialidad":"Dermatología","forma":"negada","criterio":"U7"}
+{"id":"GEN-0540","conjunto":"medgemma","fuente":"medgemma negada U3","grupo":"medgemma negada U3","urgencia":"Regular","especialidad":"Otra","forma":"negada","criterio":"U3"}
+{"id":"GEN-0526","conjunto":"medgemma","fuente":"medgemma negada U2","grupo":"medgemma negada U2","urgencia":"Regular","especialidad":"Cardiología","forma":"negada","criterio":"U2"}
+{"id":"GEN-0547","conjunto":"medgemma","fuente":"medgemma negada U3","grupo":"medgemma negada U3","urgencia":"Regular","especialidad":"Gastroenterología","forma":"negada","criterio":"U3"}
+{"id":"GEN-1577","conjunto":"medgemma","fuente":"medgemma negada U5","grupo":"medgemma negada U5","urgencia":"Regular","especialidad":"Traumatología","forma":"negada","criterio":"U5"}
+{"id":"GEN-0588","conjunto":"medgemma","fuente":"medgemma negada U4","grupo":"medgemma negada U4","urgencia":"Regular","especialidad":"Traumatología","forma":"negada","criterio":"U4"}
+{"id":"GEN-0801","conjunto":"medgemma","fuente":"medgemma negada P5","grupo":"medgemma negada P5","urgencia":"Regular","especialidad":"Cardiología","forma":"negada","criterio":"P5"}
+{"id":"GEN-0748","conjunto":"medgemma","fuente":"medgemma negada P3","grupo":"medgemma negada P3","urgencia":"Regular","especialidad":"Gastroenterología","forma":"negada","criterio":"P3"}
+{"id":"GEN-1398","conjunto":"medgemma","fuente":"medgemma afirmada R3","grupo":"medgemma afirmada R3","urgencia":"Regular","especialidad":"Dermatología","forma":"redacción libre","criterio":"R3"}
+{"id":"GEN-1362","conjunto":"medgemma","fuente":"medgemma afirmada R2","grupo":"medgemma afirmada R2","urgencia":"Regular","especialidad":"Otra","forma":"redacción libre","criterio":"R2"}
+{"id":"GEN-0439","conjunto":"medgemma","fuente":"medgemma afirmada R3","grupo":"medgemma afirmada R3","urgencia":"Regular","especialidad":"Salud mental","forma":"redacción libre","criterio":"R3"}
+{"id":"GEN-1402","conjunto":"medgemma","fuente":"medgemma afirmada R3","grupo":"medgemma afirmada R3","urgencia":"Regular","especialidad":"Traumatología","forma":"redacción libre","criterio":"R3"}
+{"id":"GEN-0420","conjunto":"medgemma","fuente":"medgemma afirmada R3","grupo":"medgemma afirmada R3","urgencia":"Regular","especialidad":"Cardiología","forma":"redacción libre","criterio":"R3"}
+{"id":"GEN-0416","conjunto":"medgemma","fuente":"medgemma afirmada R2","grupo":"medgemma afirmada R2","urgencia":"Regular","especialidad":"Gastroenterología","forma":"redacción libre","criterio":"R2"}
+{"id":"GEN-1406","conjunto":"medgemma","fuente":"medgemma afirmada R3","grupo":"medgemma afirmada R3","urgencia":"Regular","especialidad":"Dermatología","forma":"redacción libre","criterio":"R3"}
+{"id":"GEN-1431","conjunto":"medgemma","fuente":"medgemma afirmada R4","grupo":"medgemma afirmada R4","urgencia":"Regular","especialidad":"Otra","forma":"redacción libre","criterio":"R4"}
+{"id":"GEN-0423","conjunto":"medgemma","fuente":"medgemma afirmada R3","grupo":"medgemma afirmada R3","urgencia":"Regular","especialidad":"Traumatología","forma":"redacción libre","criterio":"R3"}
+{"id":"GEN-1386","conjunto":"medgemma","fuente":"medgemma afirmada R3","grupo":"medgemma afirmada R3","urgencia":"Regular","especialidad":"Cardiología","forma":"redacción libre","criterio":"R3"}
+{"id":"GEN-1401","conjunto":"medgemma","fuente":"medgemma afirmada R3","grupo":"medgemma afirmada R3","urgencia":"Regular","especialidad":"Gastroenterología","forma":"redacción libre","criterio":"R3"}
+{"id":"GEN-1392","conjunto":"medgemma","fuente":"medgemma afirmada R3","grupo":"medgemma afirmada R3","urgencia":"Regular","especialidad":"Traumatología","forma":"redacción libre","criterio":"R3"}
+{"id":"GEN-0427","conjunto":"medgemma","fuente":"medgemma afirmada R3","grupo":"medgemma afirmada R3","urgencia":"Regular","especialidad":"Dermatología","forma":"redacción libre","criterio":"R3"}
+{"id":"GEN-1345","conjunto":"medgemma","fuente":"medgemma afirmada R1","grupo":"medgemma afirmada R1","urgencia":"Regular","especialidad":"Otra","forma":"redacción libre","criterio":"R1"}
+{"id":"GEN-0442","conjunto":"medgemma","fuente":"medgemma afirmada R3","grupo":"medgemma afirmada R3","urgencia":"Regular","especialidad":"Cardiología","forma":"redacción libre","criterio":"R3"}
+{"id":"GEN-1388","conjunto":"medgemma","fuente":"medgemma afirmada R3","grupo":"medgemma afirmada R3","urgencia":"Regular","especialidad":"Gastroenterología","forma":"redacción libre","criterio":"R3"}
+{"id":"GEN-0428","conjunto":"medgemma","fuente":"medgemma afirmada R3","grupo":"medgemma afirmada R3","urgencia":"Regular","especialidad":"Traumatología","forma":"redacción libre","criterio":"R3"}
+{"id":"GEN-0431","conjunto":"medgemma","fuente":"medgemma afirmada R3","grupo":"medgemma afirmada R3","urgencia":"Regular","especialidad":"Dermatología","forma":"redacción libre","criterio":"R3"}
+{"id":"GEN-1330","conjunto":"medgemma","fuente":"medgemma afirmada R1","grupo":"medgemma afirmada R1","urgencia":"Regular","especialidad":"Otra","forma":"redacción libre","criterio":"R1"}
+{"id":"GEN-1415","conjunto":"medgemma","fuente":"medgemma afirmada R3","grupo":"medgemma afirmada R3","urgencia":"Regular","especialidad":"Traumatología","forma":"redacción libre","criterio":"R3"}
+{"id":"GEN-1404","conjunto":"medgemma","fuente":"medgemma afirmada R3","grupo":"medgemma afirmada R3","urgencia":"Regular","especialidad":"Cardiología","forma":"redacción libre","criterio":"R3"}
+{"id":"GEN-1387","conjunto":"medgemma","fuente":"medgemma afirmada R3","grupo":"medgemma afirmada R3","urgencia":"Regular","especialidad":"Gastroenterología","forma":"redacción libre","criterio":"R3"}
+{"id":"GEN-0457","conjunto":"medgemma","fuente":"medgemma afirmada R4","grupo":"medgemma afirmada R4","urgencia":"Regular","especialidad":"Otra","forma":"redacción libre","criterio":"R4"}
+{"id":"GEN-1399","conjunto":"medgemma","fuente":"medgemma afirmada R3","grupo":"medgemma afirmada R3","urgencia":"Regular","especialidad":"Traumatología","forma":"redacción libre","criterio":"R3"}
+{"id":"GEN-1407","conjunto":"medgemma","fuente":"medgemma afirmada R3","grupo":"medgemma afirmada R3","urgencia":"Regular","especialidad":"Gastroenterología","forma":"redacción libre","criterio":"R3"}
+{"id":"GEN-0434","conjunto":"medgemma","fuente":"medgemma afirmada R3","grupo":"medgemma afirmada R3","urgencia":"Regular","especialidad":"Traumatología","forma":"redacción libre","criterio":"R3"}
+{"id":"GEN-1358","conjunto":"medgemma","fuente":"medgemma afirmada R2","grupo":"medgemma afirmada R2","urgencia":"Regular","especialidad":"Otra","forma":"redacción libre","criterio":"R2"}
+{"id":"GEN-0430","conjunto":"medgemma","fuente":"medgemma afirmada R3","grupo":"medgemma afirmada R3","urgencia":"Regular","especialidad":"Gastroenterología","forma":"redacción libre","criterio":"R3"}
+{"id":"GEN-1405","conjunto":"medgemma","fuente":"medgemma afirmada R3","grupo":"medgemma afirmada R3","urgencia":"Regular","especialidad":"Traumatología","forma":"redacción libre","criterio":"R3"}
+{"id":"GEN-0454","conjunto":"medgemma","fuente":"medgemma afirmada R4","grupo":"medgemma afirmada R4","urgencia":"Regular","especialidad":"Otra","forma":"redacción libre","criterio":"R4"}
+{"id":"GEN-0438","conjunto":"medgemma","fuente":"medgemma afirmada R3","grupo":"medgemma afirmada R3","urgencia":"Regular","especialidad":"Gastroenterología","forma":"redacción libre","criterio":"R3"}
+{"id":"GEN-0436","conjunto":"medgemma","fuente":"medgemma afirmada R3","grupo":"medgemma afirmada R3","urgencia":"Regular","especialidad":"Traumatología","forma":"redacción libre","criterio":"R3"}
+{"id":"GEN-0377","conjunto":"medgemma","fuente":"medgemma afirmada R1","grupo":"medgemma afirmada R1","urgencia":"Regular","especialidad":"Otra","forma":"redacción libre","criterio":"R1"}
+{"id":"GEN-0418","conjunto":"medgemma","fuente":"medgemma afirmada R3","grupo":"medgemma afirmada R3","urgencia":"Regular","especialidad":"Gastroenterología","forma":"redacción libre","criterio":"R3"}
+{"id":"GEN-1363","conjunto":"medgemma","fuente":"medgemma afirmada R2","grupo":"medgemma afirmada R2","urgencia":"Regular","especialidad":"Otra","forma":"redacción libre","criterio":"R2"}
+{"id":"GEN-1350","conjunto":"medgemma","fuente":"medgemma afirmada R1","grupo":"medgemma afirmada R1","urgencia":"Regular","especialidad":"Otra","forma":"redacción libre","criterio":"R1"}
+{"id":"GEN-0448","conjunto":"medgemma","fuente":"medgemma afirmada R4","grupo":"medgemma afirmada R4","urgencia":"Regular","especialidad":"Otra","forma":"redacción libre","criterio":"R4"}

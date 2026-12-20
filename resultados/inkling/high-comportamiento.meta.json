@@ -1,0 +1,23 @@
+{
+ "modelo": "unsloth/Inkling-2-Mini-GGUF · UD-Q4_K_XL · llama.cpp",
+ "esfuerzo": "high",
+ "tope": 4096,
+ "muestreo": {
+  "temperature": 1.0,
+  "top_k": 0,
+  "top_p": 1.0,
+  "min_p": 0.0
+ },
+ "semilla": 20261501,
+ "paralelo": 4,
+ "prompt_sha256": "7b7e495bd063928c35637e2f9181f4f2aa55b3fb870a8186f08f4f12f8bb021f",
+ "n": 301,
+ "segundos": 945.3,
+ "segundos_por_caso": 3.14,
+ "n_probs": 200,
+ "llamadas": 7224,
+ "fuera_top": 468,
+ "tokens_forzados": 9632,
+ "tokens_razonamiento": 117820,
+ "cortados": 0
+}

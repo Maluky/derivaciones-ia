@@ -1,0 +1,9 @@
+{
+ "alias": "e5-small",
+ "modelo": "intfloat/multilingual-e5-small",
+ "dispositivo": "cuda",
+ "prototipos": 152,
+ "chunks_unicos": 3862,
+ "parametros_M": 117.7,
+ "segundos": 3.3
+}

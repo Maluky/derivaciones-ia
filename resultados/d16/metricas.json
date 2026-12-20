@@ -1,0 +1,769 @@
+{
+ "banco": {
+  "semilla": 20261600,
+  "gold": [
+   "DER-004",
+   "DER-006",
+   "DER-007",
+   "DER-014",
+   "DER-015",
+   "DER-018",
+   "DER-021",
+   "DER-024",
+   "DER-027",
+   "DER-028",
+   "DER-033",
+   "DER-036",
+   "DER-038",
+   "DER-040",
+   "DER-042",
+   "DER-046",
+   "DER-047",
+   "DER-050",
+   "DER-052",
+   "DER-057",
+   "DER-058",
+   "DER-059",
+   "DER-060",
+   "DER-065",
+   "DER-074",
+   "DER-081",
+   "DER-082",
+   "DER-085",
+   "DER-087",
+   "DER-089",
+   "DER-096",
+   "DER-100",
+   "DER-103",
+   "DER-106",
+   "DER-109",
+   "DER-113",
+   "DER-114",
+   "DER-117",
+   "DER-119",
+   "DER-120"
+  ],
+  "v1": [
+   "CMP-002",
+   "CMP-003",
+   "CMP-014",
+   "CMP-039",
+   "CMP-050",
+   "CMP-054",
+   "CMP-058",
+   "CMP-060",
+   "CMP-062",
+   "CMP-067",
+   "CMP-078",
+   "CMP-090",
+   "CMP-092",
+   "CMP-107",
+   "CMP-108",
+   "CMP-117",
+   "CMP-148",
+   "CMP-156",
+   "CMP-163",
+   "CMP-178",
+   "CMP-180",
+   "CMP-181",
+   "CMP-186",
+   "CMP-190",
+   "CMP-191",
+   "CMP-192",
+   "CMP-198",
+   "CMP-200",
+   "CMP-201",
+   "CMP-203",
+   "CMP-206",
+   "CMP-214",
+   "CMP-218",
+   "CMP-219",
+   "CMP-220",
+   "CMP-226",
+   "CMP-229",
+   "CMP-233",
+   "CMP-234",
+   "CMP-235",
+   "CMP-243",
+   "CMP-249",
+   "CMP-257",
+   "CMP-268",
+   "CMP-270",
+   "CMP-274",
+   "CMP-275",
+   "CMP-278",
+   "CMP-295",
+   "CMP-301"
+  ],
+  "v2": [
+   "V2-005",
+   "V2-008",
+   "V2-020",
+   "V2-021",
+   "V2-023",
+   "V2-025",
+   "V2-026",
+   "V2-027",
+   "V2-035",
+   "V2-048",
+   "V2-052",
+   "V2-055",
+   "V2-056",
+   "V2-060",
+   "V2-061",
+   "V2-062",
+   "V2-068",
+   "V2-071",
+   "V2-074",
+   "V2-077",
+   "V2-078",
+   "V2-089",
+   "V2-094",
+   "V2-095",
+   "V2-101",
+   "V2-113",
+   "V2-114",
+   "V2-115",
+   "V2-118",
+   "V2-124",
+   "V2-127",
+   "V2-135",
+   "V2-140",
+   "V2-142",
+   "V2-146",
+   "V2-149",
+   "V2-159",
+   "V2-164",
+   "V2-166",
+   "V2-170",
+   "V2-172",
+   "V2-176",
+   "V2-177",
+   "V2-180",
+   "V2-181",
+   "V2-188",
+   "V2-197",
+   "V2-201",
+   "V2-204",
+   "V2-206"
+  ]
+ },
+ "mejor": "Inkling-2-Mini high",
+ "filas": [
+  {
+   "nombre": "MedGemma 2 E4B (vigente)",
+   "config": "bf16, sin razonar, modo decisión",
+   "u": {
+    "_que_es": "Umbrales del embudo para la etapa de modelo. Asimétricos: basta poca probabilidad para subir a Urgente y se exige mucha para resolver como Regular. v0.2.0 elegidos por F12 (evaluacion/umbrales.ts, resultados/umbrales.md; desviación D6): el gold no discrimina (costo 0 en toda la grilla), decide el desempate pre-registrado (Urgente más bajo) y la cota conformal en los urgentes del set v1; validados sin reajustar en el set v2.",
+    "version": "0.2.0",
+    "urgente": 0.001,
+    "preferente": 0.6,
+    "regular": 0.8,
+    "especialidad_regla": 0.6,
+    "especialidad_modelo": 0.6
+   },
+   "sinP": 0,
+   "invalidas": 0,
+   "embudo": [
+    {
+     "costo": 0.2608695652173913,
+     "perdidas": 1,
+     "aReg": 0,
+     "nU": 51,
+     "rev": 0.01,
+     "sobre": 0.04878048780487805,
+     "esp": 0.95,
+     "viola": 3
+    },
+    {
+     "costo": 0,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    }
+   ],
+   "solo": [
+    {
+     "costo": 1.9565217391304348,
+     "perdidas": 9,
+     "aReg": 0,
+     "nU": 51,
+     "rev": 0,
+     "sobre": 0,
+     "esp": 0.93,
+     "viola": 10
+    },
+    {
+     "costo": 0.75,
+     "perdidas": 1,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0,
+     "sobre": 0,
+     "esp": 0.95,
+     "viola": 0
+    }
+   ],
+   "ic": [
+    null,
+    null
+   ]
+  },
+  {
+   "nombre": "MedGemma 2 E4B razonando",
+   "config": "razonamiento (enable_thinking), GGUF bf16, modo decisión después de razonar (D17)",
+   "u": {
+    "_que_es": "Umbrales del embudo para la etapa de modelo. Asimétricos: basta poca probabilidad para subir a Urgente y se exige mucha para resolver como Regular. v0.2.0 elegidos por F12 (evaluacion/umbrales.ts, resultados/umbrales.md; desviación D6): el gold no discrimina (costo 0 en toda la grilla), decide el desempate pre-registrado (Urgente más bajo) y la cota conformal en los urgentes del set v1; validados sin reajustar en el set v2.",
+    "version": "0.2.0",
+    "urgente": 0.001,
+    "preferente": 0.6,
+    "regular": 0.8,
+    "especialidad_regla": 0.6,
+    "especialidad_modelo": 0.6
+   },
+   "sinP": 0,
+   "invalidas": 0,
+   "embudo": [
+    {
+     "costo": 0.21739130434782608,
+     "perdidas": 1,
+     "aReg": 0,
+     "nU": 51,
+     "rev": 0.01,
+     "sobre": 0,
+     "esp": 0.93,
+     "viola": 2
+    },
+    {
+     "costo": 0,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    }
+   ],
+   "solo": [
+    {
+     "costo": 0.21739130434782608,
+     "perdidas": 1,
+     "aReg": 0,
+     "nU": 51,
+     "rev": 0,
+     "sobre": 0,
+     "esp": 0.91,
+     "viola": 2
+    },
+    {
+     "costo": 0.25,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    }
+   ],
+   "ic": [
+    [
+     -0.04901960784313725,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "nombre": "MedGemma 2 26B-A4B sin razonar",
+   "config": "GGUF UD-Q6_K_XL, sin razonar, modo decisión (D17)",
+   "u": {
+    "_que_es": "Umbrales del embudo para la etapa de modelo. Asimétricos: basta poca probabilidad para subir a Urgente y se exige mucha para resolver como Regular. v0.2.0 elegidos por F12 (evaluacion/umbrales.ts, resultados/umbrales.md; desviación D6): el gold no discrimina (costo 0 en toda la grilla), decide el desempate pre-registrado (Urgente más bajo) y la cota conformal en los urgentes del set v1; validados sin reajustar en el set v2.",
+    "version": "0.2.0",
+    "urgente": 0.02,
+    "preferente": 0.6,
+    "regular": 0.8,
+    "especialidad_regla": 0.6,
+    "especialidad_modelo": 0.6
+   },
+   "sinP": 0,
+   "invalidas": 0,
+   "embudo": [
+    {
+     "costo": 0,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 51,
+     "rev": 0.01,
+     "sobre": 0,
+     "esp": 0.94,
+     "viola": 1
+    },
+    {
+     "costo": 0.375,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.05,
+     "sobre": 0.03125,
+     "esp": 0.975,
+     "viola": 0
+    }
+   ],
+   "solo": [
+    {
+     "costo": 0,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 51,
+     "rev": 0,
+     "sobre": 0,
+     "esp": 0.89,
+     "viola": 1
+    },
+    {
+     "costo": 1,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0,
+     "sobre": 0,
+     "esp": 0.85,
+     "viola": 0
+    }
+   ],
+   "ic": [
+    [
+     -0.4607843137254902,
+     0
+    ],
+    [
+     0.025,
+     1
+    ]
+   ]
+  },
+  {
+   "nombre": "MedGemma 2 26B-A4B razonando",
+   "config": "GGUF UD-Q6_K_XL, razonamiento (enable_thinking), modo decisión después de razonar (D17)",
+   "u": {
+    "_que_es": "Umbrales del embudo para la etapa de modelo. Asimétricos: basta poca probabilidad para subir a Urgente y se exige mucha para resolver como Regular. v0.2.0 elegidos por F12 (evaluacion/umbrales.ts, resultados/umbrales.md; desviación D6): el gold no discrimina (costo 0 en toda la grilla), decide el desempate pre-registrado (Urgente más bajo) y la cota conformal en los urgentes del set v1; validados sin reajustar en el set v2.",
+    "version": "0.2.0",
+    "urgente": 0.075,
+    "preferente": 0.6,
+    "regular": 0.8,
+    "especialidad_regla": 0.6,
+    "especialidad_modelo": 0.6
+   },
+   "sinP": 0,
+   "invalidas": 0,
+   "embudo": [
+    {
+     "costo": 0,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 51,
+     "rev": 0.01,
+     "sobre": 0,
+     "esp": 0.93,
+     "viola": 1
+    },
+    {
+     "costo": 0.5,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    }
+   ],
+   "solo": [
+    {
+     "costo": 0.10869565217391304,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 51,
+     "rev": 0,
+     "sobre": 0,
+     "esp": 0.91,
+     "viola": 1
+    },
+    {
+     "costo": 0.75,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0,
+     "sobre": 0,
+     "esp": 0.95,
+     "viola": 0
+    }
+   ],
+   "ic": [
+    [
+     -0.47058823529411764,
+     0
+    ],
+    [
+     0,
+     1.25
+    ]
+   ]
+  },
+  {
+   "nombre": "Qwen4-35B-A3B",
+   "config": "razonamiento high, modo decisión después de razonar",
+   "u": {
+    "_que_es": "Umbrales del embudo para la etapa de modelo. Asimétricos: basta poca probabilidad para subir a Urgente y se exige mucha para resolver como Regular. v0.2.0 elegidos por F12 (evaluacion/umbrales.ts, resultados/umbrales.md; desviación D6): el gold no discrimina (costo 0 en toda la grilla), decide el desempate pre-registrado (Urgente más bajo) y la cota conformal en los urgentes del set v1; validados sin reajustar en el set v2.",
+    "version": "0.2.0",
+    "urgente": 0.5,
+    "preferente": 0.6,
+    "regular": 0.7,
+    "especialidad_regla": 0.6,
+    "especialidad_modelo": 0.6
+   },
+   "sinP": 0,
+   "invalidas": 0,
+   "embudo": [
+    {
+     "costo": 0.10869565217391304,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 51,
+     "rev": 0.01,
+     "sobre": 0.0975609756097561,
+     "esp": 0.94,
+     "viola": 0
+    },
+    {
+     "costo": 0.025,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    }
+   ],
+   "solo": [
+    {
+     "costo": 0.21739130434782608,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 51,
+     "rev": 0,
+     "sobre": 0.0975609756097561,
+     "esp": 0.89,
+     "viola": 0
+    },
+    {
+     "costo": 0.55,
+     "perdidas": 1,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.025,
+     "sobre": 0,
+     "esp": 0.875,
+     "viola": 0
+    }
+   ],
+   "ic": [
+    [
+     -0.4583333333333333,
+     0.2181372549019608
+    ],
+    [
+     0,
+     0.075
+    ]
+   ]
+  },
+  {
+   "nombre": "Inkling-2-Mini high",
+   "config": "razonamiento high (D15a), modo decisión después de razonar",
+   "u": {
+    "_que_es": "Umbrales del embudo para la etapa de modelo. Asimétricos: basta poca probabilidad para subir a Urgente y se exige mucha para resolver como Regular. v0.2.0 elegidos por F12 (evaluacion/umbrales.ts, resultados/umbrales.md; desviación D6): el gold no discrimina (costo 0 en toda la grilla), decide el desempate pre-registrado (Urgente más bajo) y la cota conformal en los urgentes del set v1; validados sin reajustar en el set v2.",
+    "version": "0.2.0",
+    "urgente": 0.001,
+    "preferente": 0.6,
+    "regular": 0.8,
+    "especialidad_regla": 0.6,
+    "especialidad_modelo": 0.6
+   },
+   "sinP": 0,
+   "invalidas": 0,
+   "embudo": [
+    {
+     "costo": 0,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 51,
+     "rev": 0.01,
+     "sobre": 0,
+     "esp": 0.91,
+     "viola": 1
+    },
+    {
+     "costo": 0.25,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    }
+   ],
+   "solo": [
+    {
+     "costo": 0,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 51,
+     "rev": 0,
+     "sobre": 0,
+     "esp": 0.86,
+     "viola": 1
+    },
+    {
+     "costo": 0.3,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.05,
+     "sobre": 0,
+     "esp": 0.875,
+     "viola": 0
+    }
+   ],
+   "ic": [
+    [
+     -0.48039215686274506,
+     0
+    ],
+    [
+     0,
+     0.75
+    ]
+   ]
+  },
+  {
+   "nombre": "Inkling-2-Mini sin razonar",
+   "config": "sin razonar, modo decisión",
+   "u": {
+    "_que_es": "Umbrales del embudo para la etapa de modelo. Asimétricos: basta poca probabilidad para subir a Urgente y se exige mucha para resolver como Regular. v0.2.0 elegidos por F12 (evaluacion/umbrales.ts, resultados/umbrales.md; desviación D6): el gold no discrimina (costo 0 en toda la grilla), decide el desempate pre-registrado (Urgente más bajo) y la cota conformal en los urgentes del set v1; validados sin reajustar en el set v2.",
+    "version": "0.2.0",
+    "urgente": 0.002,
+    "preferente": 0.6,
+    "regular": 0.8,
+    "especialidad_regla": 0.6,
+    "especialidad_modelo": 0.6
+   },
+   "sinP": 0,
+   "invalidas": 0,
+   "embudo": [
+    {
+     "costo": 0.043478260869565216,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 51,
+     "rev": 0.02,
+     "sobre": 0.024390243902439025,
+     "esp": 0.9,
+     "viola": 1
+    },
+    {
+     "costo": 0.1,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.05,
+     "sobre": 0.03125,
+     "esp": 0.975,
+     "viola": 0
+    }
+   ],
+   "solo": [
+    {
+     "costo": 0.11956521739130435,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 51,
+     "rev": 0.01,
+     "sobre": 0,
+     "esp": 0.76,
+     "viola": 1
+    },
+    {
+     "costo": 0.75,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0,
+     "sobre": 0,
+     "esp": 0.775,
+     "viola": 0
+    }
+   ],
+   "ic": [
+    [
+     -0.4607843137254902,
+     0.12745098039215688
+    ],
+    [
+     0,
+     0.225
+    ]
+   ]
+  },
+  {
+   "nombre": "Claude Opus",
+   "config": "subagente, razona y entrega distribución verbal",
+   "u": {
+    "_que_es": "Umbrales del embudo para la etapa de modelo. Asimétricos: basta poca probabilidad para subir a Urgente y se exige mucha para resolver como Regular. v0.2.0 elegidos por F12 (evaluacion/umbrales.ts, resultados/umbrales.md; desviación D6): el gold no discrimina (costo 0 en toda la grilla), decide el desempate pre-registrado (Urgente más bajo) y la cota conformal en los urgentes del set v1; validados sin reajustar en el set v2.",
+    "version": "0.2.0",
+    "urgente": 0.001,
+    "preferente": 0.6,
+    "regular": 0.8,
+    "especialidad_regla": 0.6,
+    "especialidad_modelo": 0.6
+   },
+   "sinP": 0,
+   "invalidas": 0,
+   "embudo": [
+    {
+     "costo": 0.391304347826087,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 51,
+     "rev": 0.02,
+     "sobre": 0.43902439024390244,
+     "esp": 0.98,
+     "viola": 5
+    },
+    {
+     "costo": 0.55,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0,
+     "sobre": 0.34375,
+     "esp": 0.975,
+     "viola": 0
+    }
+   ],
+   "solo": [
+    {
+     "costo": 0,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 51,
+     "rev": 0,
+     "sobre": 0,
+     "esp": 1,
+     "viola": 1
+    },
+    {
+     "costo": 0.25,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0,
+     "sobre": 0,
+     "esp": 1,
+     "viola": 0
+    }
+   ],
+   "ic": [
+    [
+     -0.21568627450980388,
+     0.4019607843137255
+    ],
+    [
+     0.25,
+     0.85
+    ]
+   ]
+  },
+  {
+   "nombre": "Claude Haiku",
+   "config": "subagente, razona y entrega distribución verbal",
+   "u": {
+    "_que_es": "Umbrales del embudo para la etapa de modelo. Asimétricos: basta poca probabilidad para subir a Urgente y se exige mucha para resolver como Regular. v0.2.0 elegidos por F12 (evaluacion/umbrales.ts, resultados/umbrales.md; desviación D6): el gold no discrimina (costo 0 en toda la grilla), decide el desempate pre-registrado (Urgente más bajo) y la cota conformal en los urgentes del set v1; validados sin reajustar en el set v2.",
+    "version": "0.2.0",
+    "urgente": 0.001,
+    "preferente": 0.6,
+    "regular": 0.8,
+    "especialidad_regla": 0.6,
+    "especialidad_modelo": 0.6
+   },
+   "sinP": 0,
+   "invalidas": 0,
+   "embudo": [
+    {
+     "costo": 0.8586956521739131,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 51,
+     "rev": 0.01,
+     "sobre": 0.7804878048780488,
+     "esp": 0.96,
+     "viola": 4
+    },
+    {
+     "costo": 1.45,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0,
+     "sobre": 0.71875,
+     "esp": 0.95,
+     "viola": 0
+    }
+   ],
+   "solo": [
+    {
+     "costo": 0.10869565217391304,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 51,
+     "rev": 0,
+     "sobre": 0,
+     "esp": 0.94,
+     "viola": 1
+    },
+    {
+     "costo": 0.25,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0,
+     "sobre": 0,
+     "esp": 0.95,
+     "viola": 0
+    }
+   ],
+   "ic": [
+    [
+     0.09068627450980393,
+     0.857843137254902
+    ],
+    [
+     1.05,
+     1.825
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,448 @@
+{"conjunto":"train","id":"CMP-149","categoria":"Preferente"}
+{"conjunto":"train","id":"CMP-151","categoria":"Preferente"}
+{"conjunto":"train","id":"CMP-157","categoria":"Preferente"}
+{"conjunto":"train","id":"CMP-159","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"CMP-163","categoria":"Preferente"}
+{"conjunto":"train","id":"CMP-167","categoria":"Preferente"}
+{"conjunto":"train","id":"CMP-171","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"CMP-175","categoria":"Preferente"}
+{"conjunto":"train","id":"CMP-181","categoria":"Preferente"}
+{"conjunto":"train","id":"CMP-183","categoria":"Preferente"}
+{"conjunto":"train","id":"CMP-189","categoria":"Preferente"}
+{"conjunto":"train","id":"CMP-193","categoria":"Preferente"}
+{"conjunto":"train","id":"CMP-197","categoria":"Preferente"}
+{"conjunto":"train","id":"CMP-199","categoria":"Preferente"}
+{"conjunto":"train","id":"CMP-203","categoria":"Preferente"}
+{"conjunto":"train","id":"CMP-209","categoria":"Preferente"}
+{"conjunto":"train","id":"CMP-213","categoria":"Regular"}
+{"conjunto":"train","id":"CMP-215","categoria":"Regular"}
+{"conjunto":"train","id":"CMP-219","categoria":"Regular"}
+{"conjunto":"train","id":"CMP-223","categoria":"Regular"}
+{"conjunto":"train","id":"CMP-227","categoria":"Regular"}
+{"conjunto":"train","id":"CMP-231","categoria":"Regular"}
+{"conjunto":"train","id":"CMP-235","categoria":"Regular"}
+{"conjunto":"train","id":"CMP-241","categoria":"Regular"}
+{"conjunto":"train","id":"CMP-245","categoria":"Regular"}
+{"conjunto":"train","id":"CMP-247","categoria":"Regular"}
+{"conjunto":"train","id":"CMP-251","categoria":"Regular"}
+{"conjunto":"train","id":"CMP-255","categoria":"Regular"}
+{"conjunto":"train","id":"CMP-261","categoria":"Regular"}
+{"conjunto":"train","id":"CMP-265","categoria":"Regular"}
+{"conjunto":"train","id":"CMP-267","categoria":"Preferente"}
+{"conjunto":"train","id":"CMP-271","categoria":"Regular"}
+{"conjunto":"train","id":"CMP-299","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"CMP-015","categoria":"Urgente"}
+{"conjunto":"train","id":"CMP-042","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"CMP-062","categoria":"Urgente"}
+{"conjunto":"train","id":"CMP-087","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"CMP-097","categoria":"Urgente"}
+{"conjunto":"train","id":"CMP-117","categoria":"Urgente"}
+{"conjunto":"train","id":"CMP-130","categoria":"Urgente"}
+{"conjunto":"train","id":"CMP-007","categoria":"Urgente"}
+{"conjunto":"train","id":"CMP-039","categoria":"Urgente"}
+{"conjunto":"train","id":"CMP-067","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"CMP-084","categoria":"Revisión/alarma"}
+{"conjunto":"train","id":"CMP-104","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"CMP-115","categoria":"Urgente"}
+{"conjunto":"train","id":"CMP-132","categoria":"Urgente"}
+{"conjunto":"train","id":"CMP-005","categoria":"Urgente"}
+{"conjunto":"train","id":"CMP-024","categoria":"Urgente"}
+{"conjunto":"train","id":"CMP-057","categoria":"Urgente"}
+{"conjunto":"train","id":"CMP-077","categoria":"Urgente"}
+{"conjunto":"train","id":"CMP-094","categoria":"Urgente"}
+{"conjunto":"train","id":"CMP-107","categoria":"Urgente"}
+{"conjunto":"train","id":"CMP-137","categoria":"Urgente"}
+{"conjunto":"train","id":"CMP-017","categoria":"Urgente"}
+{"conjunto":"train","id":"CMP-030","categoria":"Urgente"}
+{"conjunto":"train","id":"CMP-049","categoria":"Urgente"}
+{"conjunto":"train","id":"CMP-074","categoria":"Urgente"}
+{"conjunto":"train","id":"CMP-124","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"CMP-144","categoria":"Urgente"}
+{"conjunto":"train","id":"CMP-032","categoria":"Urgente"}
+{"conjunto":"train","id":"CMP-052","categoria":"Urgente"}
+{"conjunto":"train","id":"GEN-1061","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1121","categoria":"Urgente"}
+{"conjunto":"train","id":"GEN-0107","categoria":"Urgente"}
+{"conjunto":"train","id":"GEN-0076","categoria":"Revisión/alarma"}
+{"conjunto":"train","id":"GEN-1016","categoria":"Revisión/alarma"}
+{"conjunto":"train","id":"GEN-0133","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1152","categoria":"Revisión/alarma"}
+{"conjunto":"train","id":"GEN-0093","categoria":"Revisión/alarma"}
+{"conjunto":"train","id":"GEN-0061","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0048","categoria":"Revisión/alarma"}
+{"conjunto":"train","id":"GEN-1171","categoria":"Preferente"}
+{"conjunto":"train","id":"GEN-1306","categoria":"Preferente"}
+{"conjunto":"train","id":"GEN-1176","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1302","categoria":"Preferente"}
+{"conjunto":"train","id":"GEN-1155","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1322","categoria":"Preferente"}
+{"conjunto":"train","id":"GEN-1204","categoria":"Preferente"}
+{"conjunto":"train","id":"GEN-0258","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0271","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1163","categoria":"Preferente"}
+{"conjunto":"train","id":"GEN-1299","categoria":"Preferente"}
+{"conjunto":"train","id":"GEN-1238","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1184","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1157","categoria":"Preferente"}
+{"conjunto":"train","id":"GEN-1326","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0354","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1252","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1194","categoria":"Preferente"}
+{"conjunto":"train","id":"GEN-1166","categoria":"Preferente"}
+{"conjunto":"train","id":"GEN-1311","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1280","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1217","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1190","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0351","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1318","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0321","categoria":"Preferente"}
+{"conjunto":"train","id":"GEN-1255","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1202","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0301","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0281","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1205","categoria":"Preferente"}
+{"conjunto":"train","id":"GEN-1282","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0254","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0228","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1288","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0287","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0211","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0327","categoria":"Preferente"}
+{"conjunto":"train","id":"GEN-1222","categoria":"Preferente"}
+{"conjunto":"train","id":"GEN-0219","categoria":"Preferente"}
+{"conjunto":"train","id":"GEN-0307","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0296","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0226","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0196","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1233","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1200","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0324","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1264","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0204","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0239","categoria":"Preferente"}
+{"conjunto":"train","id":"GEN-1212","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1277","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0277","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0577","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1565","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1730","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0712","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1470","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0688","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1547","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1791","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1576","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1594","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1729","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1880","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1762","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0723","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0915","categoria":"Regular"}
+{"conjunto":"train","id":"GEN-0567","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0509","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0887","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0595","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1589","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1808","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1708","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1451","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1532","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0674","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0598","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0625","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0738","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1526","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1599","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1611","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0540","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0526","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0547","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1577","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0588","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0801","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0748","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1398","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1362","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0439","categoria":"Regular"}
+{"conjunto":"train","id":"GEN-1402","categoria":"Regular"}
+{"conjunto":"train","id":"GEN-0420","categoria":"Regular"}
+{"conjunto":"train","id":"GEN-0416","categoria":"Regular"}
+{"conjunto":"train","id":"GEN-1406","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1431","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0423","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1386","categoria":"Regular"}
+{"conjunto":"train","id":"GEN-1401","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1392","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0427","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1345","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0442","categoria":"Regular"}
+{"conjunto":"train","id":"GEN-1388","categoria":"Regular"}
+{"conjunto":"train","id":"GEN-0428","categoria":"Regular"}
+{"conjunto":"train","id":"GEN-0431","categoria":"Regular"}
+{"conjunto":"train","id":"GEN-1330","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1415","categoria":"Regular"}
+{"conjunto":"train","id":"GEN-1404","categoria":"Regular"}
+{"conjunto":"train","id":"GEN-1387","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0457","categoria":"Regular"}
+{"conjunto":"train","id":"GEN-1399","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1407","categoria":"Regular"}
+{"conjunto":"train","id":"GEN-0434","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1358","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0430","categoria":"Regular"}
+{"conjunto":"train","id":"GEN-1405","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0454","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0438","categoria":"Regular"}
+{"conjunto":"train","id":"GEN-0436","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0377","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0418","categoria":"Regular"}
+{"conjunto":"train","id":"GEN-1363","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-1350","categoria":"Revisión/sin criterio"}
+{"conjunto":"train","id":"GEN-0448","categoria":"Revisión/sin criterio"}
+{"conjunto":"gold","id":"DER-004","categoria":"Regular"}
+{"conjunto":"gold","id":"DER-006","categoria":"Urgente"}
+{"conjunto":"gold","id":"DER-007","categoria":"Preferente"}
+{"conjunto":"gold","id":"DER-014","categoria":"Revisión/sin criterio"}
+{"conjunto":"gold","id":"DER-015","categoria":"Urgente"}
+{"conjunto":"gold","id":"DER-018","categoria":"Revisión/sin criterio"}
+{"conjunto":"gold","id":"DER-021","categoria":"Regular"}
+{"conjunto":"gold","id":"DER-024","categoria":"Revisión/sin criterio"}
+{"conjunto":"gold","id":"DER-027","categoria":"Urgente"}
+{"conjunto":"gold","id":"DER-028","categoria":"Regular"}
+{"conjunto":"gold","id":"DER-033","categoria":"Regular"}
+{"conjunto":"gold","id":"DER-036","categoria":"Preferente"}
+{"conjunto":"gold","id":"DER-038","categoria":"Preferente"}
+{"conjunto":"gold","id":"DER-040","categoria":"Urgente"}
+{"conjunto":"gold","id":"DER-042","categoria":"Preferente"}
+{"conjunto":"gold","id":"DER-046","categoria":"Preferente"}
+{"conjunto":"gold","id":"DER-047","categoria":"Regular"}
+{"conjunto":"gold","id":"DER-050","categoria":"Urgente"}
+{"conjunto":"gold","id":"DER-052","categoria":"Regular"}
+{"conjunto":"gold","id":"DER-057","categoria":"Regular"}
+{"conjunto":"gold","id":"DER-058","categoria":"Regular"}
+{"conjunto":"gold","id":"DER-059","categoria":"Regular"}
+{"conjunto":"gold","id":"DER-060","categoria":"Urgente"}
+{"conjunto":"gold","id":"DER-065","categoria":"Preferente"}
+{"conjunto":"gold","id":"DER-074","categoria":"Regular"}
+{"conjunto":"gold","id":"DER-081","categoria":"Regular"}
+{"conjunto":"gold","id":"DER-082","categoria":"Urgente"}
+{"conjunto":"gold","id":"DER-085","categoria":"Revisión/sin criterio"}
+{"conjunto":"gold","id":"DER-087","categoria":"Preferente"}
+{"conjunto":"gold","id":"DER-089","categoria":"Urgente"}
+{"conjunto":"gold","id":"DER-096","categoria":"Revisión/sin criterio"}
+{"conjunto":"gold","id":"DER-100","categoria":"Revisión/sin criterio"}
+{"conjunto":"gold","id":"DER-103","categoria":"Preferente"}
+{"conjunto":"gold","id":"DER-106","categoria":"Regular"}
+{"conjunto":"gold","id":"DER-109","categoria":"Preferente"}
+{"conjunto":"gold","id":"DER-113","categoria":"Regular"}
+{"conjunto":"gold","id":"DER-114","categoria":"Revisión/sin criterio"}
+{"conjunto":"gold","id":"DER-117","categoria":"Regular"}
+{"conjunto":"gold","id":"DER-119","categoria":"Regular"}
+{"conjunto":"gold","id":"DER-120","categoria":"Preferente"}
+{"conjunto":"v2","id":"V2-001","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-002","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-003","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-004","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-005","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-006","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-007","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-008","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-009","categoria":"Preferente"}
+{"conjunto":"v2","id":"V2-010","categoria":"Preferente"}
+{"conjunto":"v2","id":"V2-011","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-012","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-013","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-014","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-015","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-016","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-017","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-018","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-019","categoria":"Preferente"}
+{"conjunto":"v2","id":"V2-020","categoria":"Preferente"}
+{"conjunto":"v2","id":"V2-021","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-022","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-023","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-024","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-025","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-026","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-027","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-028","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-029","categoria":"Preferente"}
+{"conjunto":"v2","id":"V2-030","categoria":"Preferente"}
+{"conjunto":"v2","id":"V2-031","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-032","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-033","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-034","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-035","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-036","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-037","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-038","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-039","categoria":"Preferente"}
+{"conjunto":"v2","id":"V2-040","categoria":"Preferente"}
+{"conjunto":"v2","id":"V2-041","categoria":"Urgente"}
+{"conjunto":"v2","id":"V2-042","categoria":"Urgente"}
+{"conjunto":"v2","id":"V2-043","categoria":"Urgente"}
+{"conjunto":"v2","id":"V2-044","categoria":"Urgente"}
+{"conjunto":"v2","id":"V2-045","categoria":"Urgente"}
+{"conjunto":"v2","id":"V2-046","categoria":"Urgente"}
+{"conjunto":"v2","id":"V2-047","categoria":"Urgente"}
+{"conjunto":"v2","id":"V2-048","categoria":"Urgente"}
+{"conjunto":"v2","id":"V2-049","categoria":"Urgente"}
+{"conjunto":"v2","id":"V2-050","categoria":"Urgente"}
+{"conjunto":"v2","id":"V2-051","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-052","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-053","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-054","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-055","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-056","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-057","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-058","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-059","categoria":"Preferente"}
+{"conjunto":"v2","id":"V2-060","categoria":"Preferente"}
+{"conjunto":"v2","id":"V2-061","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-062","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-063","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-064","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-065","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-066","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-067","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-068","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-069","categoria":"Preferente"}
+{"conjunto":"v2","id":"V2-070","categoria":"Preferente"}
+{"conjunto":"v2","id":"V2-071","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-072","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-073","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-074","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-075","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-076","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-077","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-078","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-079","categoria":"Preferente"}
+{"conjunto":"v2","id":"V2-080","categoria":"Preferente"}
+{"conjunto":"v2","id":"V2-081","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-082","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-083","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-084","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-085","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-086","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-087","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-088","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-089","categoria":"Preferente"}
+{"conjunto":"v2","id":"V2-090","categoria":"Preferente"}
+{"conjunto":"v2","id":"V2-091","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-092","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-093","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-094","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-095","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-096","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-097","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-098","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-099","categoria":"Preferente"}
+{"conjunto":"v2","id":"V2-100","categoria":"Preferente"}
+{"conjunto":"v2","id":"V2-101","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-102","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-103","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-104","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-105","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-106","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-107","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-108","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-109","categoria":"Preferente"}
+{"conjunto":"v2","id":"V2-110","categoria":"Preferente"}
+{"conjunto":"v2","id":"V2-111","categoria":"Urgente"}
+{"conjunto":"v2","id":"V2-112","categoria":"Urgente"}
+{"conjunto":"v2","id":"V2-113","categoria":"Urgente"}
+{"conjunto":"v2","id":"V2-114","categoria":"Urgente"}
+{"conjunto":"v2","id":"V2-115","categoria":"Urgente"}
+{"conjunto":"v2","id":"V2-116","categoria":"Urgente"}
+{"conjunto":"v2","id":"V2-117","categoria":"Urgente"}
+{"conjunto":"v2","id":"V2-118","categoria":"Urgente"}
+{"conjunto":"v2","id":"V2-119","categoria":"Urgente"}
+{"conjunto":"v2","id":"V2-120","categoria":"Urgente"}
+{"conjunto":"v2","id":"V2-121","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-122","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-123","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-124","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-125","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-126","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-127","categoria":"Revisión/alarma"}
+{"conjunto":"v2","id":"V2-128","categoria":"Revisión/alarma"}
+{"conjunto":"v2","id":"V2-129","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-130","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-131","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-132","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-133","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-134","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-135","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-136","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-137","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-138","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-139","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-140","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-141","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-142","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-143","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-144","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-145","categoria":"Preferente"}
+{"conjunto":"v2","id":"V2-146","categoria":"Preferente"}
+{"conjunto":"v2","id":"V2-147","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-148","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-149","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-150","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-151","categoria":"Urgente"}
+{"conjunto":"v2","id":"V2-152","categoria":"Urgente"}
+{"conjunto":"v2","id":"V2-153","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-154","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-155","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-156","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-157","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-158","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-159","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-160","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-161","categoria":"Urgente"}
+{"conjunto":"v2","id":"V2-162","categoria":"Urgente"}
+{"conjunto":"v2","id":"V2-163","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-164","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-165","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-166","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-167","categoria":"Preferente"}
+{"conjunto":"v2","id":"V2-168","categoria":"Preferente"}
+{"conjunto":"v2","id":"V2-169","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-170","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-171","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-172","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-173","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-174","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-175","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-176","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-177","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-178","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-179","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-180","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-181","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-182","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-183","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-184","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-185","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-186","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-187","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-188","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-189","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-190","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-191","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-192","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-193","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-194","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-195","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-196","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-197","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-198","categoria":"Revisión/sin criterio"}
+{"conjunto":"v2","id":"V2-199","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-200","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-201","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-202","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-203","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-204","categoria":"Regular"}
+{"conjunto":"v2","id":"V2-205","categoria":"Urgente"}
+{"conjunto":"v2","id":"V2-206","categoria":"Urgente"}
+{"conjunto":"v2","id":"V2-207","categoria":"Urgente"}
+{"conjunto":"v2","id":"V2-208","categoria":"Urgente"}

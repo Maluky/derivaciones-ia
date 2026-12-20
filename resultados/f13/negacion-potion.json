@@ -1,0 +1,43 @@
+{
+ "alias": "potion",
+ "N1_dejando_criterio_afuera": {
+  "n": 1824,
+  "exactitud": 0.8723,
+  "negadas_bien": 0.8449,
+  "afirmadas_bien": 0.9105
+ },
+ "N2_sets": {
+  "sonda": {
+   "n": 24,
+   "exactitud": 0.6667,
+   "negadas_bien": 0.75,
+   "afirmadas_bien": 0.5833
+  },
+  "disparador": {
+   "n": 24,
+   "exactitud": 0.8333,
+   "negadas_bien": 1.0,
+   "afirmadas_bien": 0.6667
+  }
+ },
+ "N3_pseudo": {
+  "sonda": {
+   "n": 20,
+   "exactitud": 0.6,
+   "negadas_bien": 0.6,
+   "afirmadas_bien": 0.6
+  },
+  "disparador": {
+   "n": 20,
+   "exactitud": 0.5,
+   "negadas_bien": 1.0,
+   "afirmadas_bien": 0.0
+  }
+ },
+ "N4": {
+  "chunks_crudos": 4362,
+  "ignorados_por_negacion": 557,
+  "chunks_vivos": 3805
+ },
+ "segundos": 2.0
+}

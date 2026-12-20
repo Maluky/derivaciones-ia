@@ -1,0 +1,491 @@
+{
+ "conjuntos": [
+  "Gold (40, fuera de pliegue)",
+  "Set v1 (301)",
+  "Set v2 (208)"
+ ],
+ "porSemilla": [
+  {
+   "s": 1,
+   "brecha": {
+    "dentro": 0.99375,
+    "fuera": 0.95
+   },
+   "sets": [
+    {
+     "m": {
+      "MedGemma solo, sin ajuste": {
+       "costo": 0.75,
+       "perdidas": 1,
+       "aReg": 0,
+       "nU": 8,
+       "rev": 0,
+       "sobre": 0,
+       "esp": 0.95,
+       "viola": 0
+      },
+      "MedGemma solo, LoRA": {
+       "costo": 0.75,
+       "perdidas": 1,
+       "aReg": 0,
+       "nU": 8,
+       "rev": 0,
+       "sobre": 0,
+       "esp": 0.95,
+       "viola": 0
+      },
+      "Embudo, sin ajuste": {
+       "costo": 0,
+       "perdidas": 0,
+       "aReg": 0,
+       "nU": 8,
+       "rev": 0,
+       "sobre": 0,
+       "esp": 0.975,
+       "viola": 0
+      },
+      "Embudo, LoRA": {
+       "costo": 0.95,
+       "perdidas": 0,
+       "aReg": 0,
+       "nU": 8,
+       "rev": 0,
+       "sobre": 0.4375,
+       "esp": 0.975,
+       "viola": 0
+      }
+     },
+     "ic": [
+      0.55,
+      1.4
+     ]
+    },
+    {
+     "m": {
+      "MedGemma solo, sin ajuste": {
+       "costo": 0.7194244604316546,
+       "perdidas": 9,
+       "aReg": 0,
+       "nU": 150,
+       "rev": 0,
+       "sobre": 0,
+       "esp": 0.9797979797979798,
+       "viola": 15
+      },
+      "MedGemma solo, LoRA": {
+       "costo": 0.06474820143884892,
+       "perdidas": 0,
+       "aReg": 0,
+       "nU": 150,
+       "rev": 0.0033222591362126247,
+       "sobre": 0.03125,
+       "esp": 0.9865319865319865,
+       "viola": 2
+      },
+      "Embudo, sin ajuste": {
+       "costo": 0.02877697841726619,
+       "perdidas": 0,
+       "aReg": 0,
+       "nU": 150,
+       "rev": 0.016611295681063124,
+       "sobre": 0.03125,
+       "esp": 0.9865319865319865,
+       "viola": 1
+      },
+      "Embudo, LoRA": {
+       "costo": 0.5251798561151079,
+       "perdidas": 0,
+       "aReg": 0,
+       "nU": 150,
+       "rev": 0.013289036544850499,
+       "sobre": 0.4453125,
+       "esp": 0.98989898989899,
+       "viola": 7
+      }
+     },
+     "ic": [
+      0.3629032258064516,
+      0.7701612903225806
+     ]
+    },
+    {
+     "m": {
+      "MedGemma solo, sin ajuste": {
+       "costo": 1.958762886597938,
+       "perdidas": 19,
+       "aReg": 0,
+       "nU": 154,
+       "rev": 0,
+       "sobre": 0,
+       "esp": 0.9134615384615384,
+       "viola": 19
+      },
+      "MedGemma solo, LoRA": {
+       "costo": 0.30927835051546393,
+       "perdidas": 3,
+       "aReg": 0,
+       "nU": 154,
+       "rev": 0,
+       "sobre": 0,
+       "esp": 0.9471153846153846,
+       "viola": 4
+      },
+      "Embudo, sin ajuste": {
+       "costo": 0.41237113402061853,
+       "perdidas": 4,
+       "aReg": 0,
+       "nU": 154,
+       "rev": 0,
+       "sobre": 0,
+       "esp": 0.9423076923076923,
+       "viola": 5
+      },
+      "Embudo, LoRA": {
+       "costo": 0.33505154639175255,
+       "perdidas": 0,
+       "aReg": 0,
+       "nU": 154,
+       "rev": 0,
+       "sobre": 0.575,
+       "esp": 0.9615384615384616,
+       "viola": 5
+      }
+     },
+     "ic": [
+      -0.5360824742268041,
+      0.32989690721649484
+     ]
+    }
+   ]
+  },
+  {
+   "s": 2,
+   "brecha": {
+    "dentro": 1,
+    "fuera": 0.95
+   },
+   "sets": [
+    {
+     "m": {
+      "MedGemma solo, sin ajuste": {
+       "costo": 0.75,
+       "perdidas": 1,
+       "aReg": 0,
+       "nU": 8,
+       "rev": 0,
+       "sobre": 0,
+       "esp": 0.95,
+       "viola": 0
+      },
+      "MedGemma solo, LoRA": {
+       "costo": 0.75,
+       "perdidas": 1,
+       "aReg": 0,
+       "nU": 8,
+       "rev": 0,
+       "sobre": 0,
+       "esp": 0.925,
+       "viola": 0
+      },
+      "Embudo, sin ajuste": {
+       "costo": 0,
+       "perdidas": 0,
+       "aReg": 0,
+       "nU": 8,
+       "rev": 0,
+       "sobre": 0,
+       "esp": 0.975,
+       "viola": 0
+      },
+      "Embudo, LoRA": {
+       "costo": 0.275,
+       "perdidas": 0,
+       "aReg": 0,
+       "nU": 8,
+       "rev": 0,
+       "sobre": 0.125,
+       "esp": 0.975,
+       "viola": 0
+      }
+     },
+     "ic": [
+      0.05,
+      0.55
+     ]
+    },
+    {
+     "m": {
+      "MedGemma solo, sin ajuste": {
+       "costo": 0.7194244604316546,
+       "perdidas": 9,
+       "aReg": 0,
+       "nU": 150,
+       "rev": 0,
+       "sobre": 0,
+       "esp": 0.9797979797979798,
+       "viola": 15
+      },
+      "MedGemma solo, LoRA": {
+       "costo": 0.07194244604316546,
+       "perdidas": 0,
+       "aReg": 0,
+       "nU": 150,
+       "rev": 0.0033222591362126247,
+       "sobre": 0.0390625,
+       "esp": 0.9932659932659933,
+       "viola": 2
+      },
+      "Embudo, sin ajuste": {
+       "costo": 0.02877697841726619,
+       "perdidas": 0,
+       "aReg": 0,
+       "nU": 150,
+       "rev": 0.016611295681063124,
+       "sobre": 0.03125,
+       "esp": 0.9865319865319865,
+       "viola": 1
+      },
+      "Embudo, LoRA": {
+       "costo": 0.3669064748201439,
+       "perdidas": 0,
+       "aReg": 0,
+       "nU": 150,
+       "rev": 0.016611295681063124,
+       "sobre": 0.296875,
+       "esp": 0.9865319865319865,
+       "viola": 5
+      }
+     },
+     "ic": [
+      0.2056451612903226,
+      0.5645161290322581
+     ]
+    },
+    {
+     "m": {
+      "MedGemma solo, sin ajuste": {
+       "costo": 1.958762886597938,
+       "perdidas": 19,
+       "aReg": 0,
+       "nU": 154,
+       "rev": 0,
+       "sobre": 0,
+       "esp": 0.9134615384615384,
+       "viola": 19
+      },
+      "MedGemma solo, LoRA": {
+       "costo": 0.20618556701030927,
+       "perdidas": 2,
+       "aReg": 0,
+       "nU": 154,
+       "rev": 0,
+       "sobre": 0,
+       "esp": 0.9423076923076923,
+       "viola": 3
+      },
+      "Embudo, sin ajuste": {
+       "costo": 0.41237113402061853,
+       "perdidas": 4,
+       "aReg": 0,
+       "nU": 154,
+       "rev": 0,
+       "sobre": 0,
+       "esp": 0.9423076923076923,
+       "viola": 5
+      },
+      "Embudo, LoRA": {
+       "costo": 0.28865979381443296,
+       "perdidas": 0,
+       "aReg": 0,
+       "nU": 154,
+       "rev": 0,
+       "sobre": 0.5,
+       "esp": 0.9615384615384616,
+       "viola": 2
+      }
+     },
+     "ic": [
+      -0.5824742268041238,
+      0.27835051546391754
+     ]
+    }
+   ]
+  },
+  {
+   "s": 3,
+   "brecha": {
+    "dentro": 1,
+    "fuera": 0.95
+   },
+   "sets": [
+    {
+     "m": {
+      "MedGemma solo, sin ajuste": {
+       "costo": 0.75,
+       "perdidas": 1,
+       "aReg": 0,
+       "nU": 8,
+       "rev": 0,
+       "sobre": 0,
+       "esp": 0.95,
+       "viola": 0
+      },
+      "MedGemma solo, LoRA": {
+       "costo": 0.75,
+       "perdidas": 1,
+       "aReg": 0,
+       "nU": 8,
+       "rev": 0,
+       "sobre": 0,
+       "esp": 0.95,
+       "viola": 0
+      },
+      "Embudo, sin ajuste": {
+       "costo": 0,
+       "perdidas": 0,
+       "aReg": 0,
+       "nU": 8,
+       "rev": 0,
+       "sobre": 0,
+       "esp": 0.975,
+       "viola": 0
+      },
+      "Embudo, LoRA": {
+       "costo": 0.425,
+       "perdidas": 0,
+       "aReg": 0,
+       "nU": 8,
+       "rev": 0,
+       "sobre": 0.1875,
+       "esp": 0.975,
+       "viola": 0
+      }
+     },
+     "ic": [
+      0.15,
+      0.775
+     ]
+    },
+    {
+     "m": {
+      "MedGemma solo, sin ajuste": {
+       "costo": 0.7194244604316546,
+       "perdidas": 9,
+       "aReg": 0,
+       "nU": 150,
+       "rev": 0,
+       "sobre": 0,
+       "esp": 0.9797979797979798,
+       "viola": 15
+      },
+      "MedGemma solo, LoRA": {
+       "costo": 0.02877697841726619,
+       "perdidas": 0,
+       "aReg": 0,
+       "nU": 150,
+       "rev": 0.0033222591362126247,
+       "sobre": 0.03125,
+       "esp": 0.9865319865319865,
+       "viola": 2
+      },
+      "Embudo, sin ajuste": {
+       "costo": 0.02877697841726619,
+       "perdidas": 0,
+       "aReg": 0,
+       "nU": 150,
+       "rev": 0.016611295681063124,
+       "sobre": 0.03125,
+       "esp": 0.9865319865319865,
+       "viola": 1
+      },
+      "Embudo, LoRA": {
+       "costo": 0.7805755395683454,
+       "perdidas": 0,
+       "aReg": 0,
+       "nU": 150,
+       "rev": 0.006644518272425249,
+       "sobre": 0.6328125,
+       "esp": 0.9865319865319865,
+       "viola": 13
+      }
+     },
+     "ic": [
+      0.5806451612903226,
+      1.1491935483870968
+     ]
+    },
+    {
+     "m": {
+      "MedGemma solo, sin ajuste": {
+       "costo": 1.958762886597938,
+       "perdidas": 19,
+       "aReg": 0,
+       "nU": 154,
+       "rev": 0,
+       "sobre": 0,
+       "esp": 0.9134615384615384,
+       "viola": 19
+      },
+      "MedGemma solo, LoRA": {
+       "costo": 0.4175257731958763,
+       "perdidas": 4,
+       "aReg": 0,
+       "nU": 154,
+       "rev": 0,
+       "sobre": 0,
+       "esp": 0.9423076923076923,
+       "viola": 5
+      },
+      "Embudo, sin ajuste": {
+       "costo": 0.41237113402061853,
+       "perdidas": 4,
+       "aReg": 0,
+       "nU": 154,
+       "rev": 0,
+       "sobre": 0,
+       "esp": 0.9423076923076923,
+       "viola": 5
+      },
+      "Embudo, LoRA": {
+       "costo": 0.4896907216494845,
+       "perdidas": 0,
+       "aReg": 0,
+       "nU": 154,
+       "rev": 0,
+       "sobre": 0.825,
+       "esp": 0.9471153846153846,
+       "viola": 8
+      }
+     },
+     "ic": [
+      -0.44329896907216493,
+      0.4948453608247423
+     ]
+    }
+   ]
+  }
+ ],
+ "acepta": [
+  {
+   "s": 1,
+   "restr": true,
+   "baja": false,
+   "tope": true,
+   "ok": false
+  },
+  {
+   "s": 2,
+   "restr": true,
+   "baja": false,
+   "tope": true,
+   "ok": false
+  },
+  {
+   "s": 3,
+   "restr": true,
+   "baja": false,
+   "tope": true,
+   "ok": false
+  }
+ ]
+}

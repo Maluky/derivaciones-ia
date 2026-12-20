@@ -1,0 +1,255 @@
+{
+ "cv": {
+  "grilla": [
+   {
+    "w": 0,
+    "costo": 0.88,
+    "urgente_a_regular": 0,
+    "urgentes_perdidos": 1,
+    "revision": 0.205,
+    "sobre_triage": 0.0312,
+    "cumple": true
+   },
+   {
+    "w": 0.1,
+    "costo": 0.575,
+    "urgente_a_regular": 0,
+    "urgentes_perdidos": 0,
+    "revision": 0.43,
+    "sobre_triage": 0.0312,
+    "cumple": false
+   },
+   {
+    "w": 0.2,
+    "costo": 0.6,
+    "urgente_a_regular": 0,
+    "urgentes_perdidos": 0,
+    "revision": 0.485,
+    "sobre_triage": 0.025,
+    "cumple": false
+   },
+   {
+    "w": 0.3,
+    "costo": 0.685,
+    "urgente_a_regular": 0,
+    "urgentes_perdidos": 0,
+    "revision": 0.6,
+    "sobre_triage": 0.0187,
+    "cumple": false
+   },
+   {
+    "w": 0.4,
+    "costo": 0.71,
+    "urgente_a_regular": 0,
+    "urgentes_perdidos": 0,
+    "revision": 0.665,
+    "sobre_triage": 0.0063,
+    "cumple": false
+   },
+   {
+    "w": 0.5,
+    "costo": 0.745,
+    "urgente_a_regular": 0,
+    "urgentes_perdidos": 0,
+    "revision": 0.745,
+    "sobre_triage": 0,
+    "cumple": false
+   },
+   {
+    "w": 0.6,
+    "costo": 0.74,
+    "urgente_a_regular": 0,
+    "urgentes_perdidos": 0,
+    "revision": 0.74,
+    "sobre_triage": 0,
+    "cumple": false
+   },
+   {
+    "w": 0.7,
+    "costo": 0.735,
+    "urgente_a_regular": 0,
+    "urgentes_perdidos": 0,
+    "revision": 0.735,
+    "sobre_triage": 0,
+    "cumple": false
+   },
+   {
+    "w": 0.8,
+    "costo": 0.725,
+    "urgente_a_regular": 0,
+    "urgentes_perdidos": 0,
+    "revision": 0.725,
+    "sobre_triage": 0,
+    "cumple": false
+   },
+   {
+    "w": 0.9,
+    "costo": 0.72,
+    "urgente_a_regular": 0,
+    "urgentes_perdidos": 0,
+    "revision": 0.72,
+    "sobre_triage": 0,
+    "cumple": false
+   },
+   {
+    "w": 1,
+    "costo": 0.69,
+    "urgente_a_regular": 0,
+    "urgentes_perdidos": 0,
+    "revision": 0.69,
+    "sobre_triage": 0,
+    "cumple": false
+   }
+  ],
+  "elegido_w": 0,
+  "tabla_regla_200": {
+   "Urgente": {
+    "Urgente": 0.9286,
+    "Preferente": 0.0357,
+    "Regular": 0.0357
+   },
+   "Preferente": {
+    "Urgente": 0.0294,
+    "Preferente": 0.9412,
+    "Regular": 0.0294
+   },
+   "Regular": {
+    "Urgente": 0.0286,
+    "Preferente": 0.0286,
+    "Regular": 0.9429
+   },
+   "Revisión/alarma": {
+    "Urgente": 0.7778,
+    "Preferente": 0.1111,
+    "Regular": 0.1111
+   },
+   "Revisión/sin criterio": {
+    "Urgente": 0.0917,
+    "Preferente": 0.367,
+    "Regular": 0.5413
+   }
+  },
+  "categorias_200": {
+   "Urgente": 25,
+   "Preferente": 31,
+   "Regular": 32,
+   "Revisión/alarma": 6,
+   "Revisión/sin criterio": 106
+  }
+ },
+ "gold": {
+  "Solo la regla": {
+   "costo": 0.175,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0.175,
+   "sobre": 0,
+   "esp": 0.975,
+   "errores": [
+    "DER-014 (Regular → Revisión humana)",
+    "DER-018 (Regular → Revisión humana)",
+    "DER-024 (Preferente → Revisión humana)",
+    "DER-085 (Preferente → Revisión humana)",
+    "DER-096 (Preferente → Revisión humana)",
+    "DER-100 (Preferente → Revisión humana)",
+    "DER-106 (Cardiología → Otra)",
+    "DER-114 (Regular → Revisión humana)"
+   ]
+  },
+  "Embudo de D18 (regla + MedGemma 2 E4B razonando)": {
+   "costo": 0,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0,
+   "sobre": 0,
+   "esp": 0.975,
+   "errores": [
+    "DER-106 (Cardiología → Otra)"
+   ]
+  },
+  "Red de D21 en el embudo (lógica D12: solo sube)": {
+   "costo": 0.25,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0.075,
+   "sobre": 0.0625,
+   "esp": 0.975,
+   "errores": [
+    "DER-024 (Preferente → Revisión humana)",
+    "DER-074 (Regular → Preferente)",
+    "DER-081 (Regular → Preferente)",
+    "DER-085 (Preferente → Revisión humana)",
+    "DER-096 (Preferente → Revisión humana)",
+    "DER-100 (Preferente → Urgente)",
+    "DER-106 (Cardiología → Otra)",
+    "DER-119 (Regular → Urgente)"
+   ]
+  },
+  "**Ponderado, w = 0** (piso de Urgente de la regla; decide la red)": {
+   "costo": 0.4,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0.225,
+   "sobre": 0.0625,
+   "esp": 0.975,
+   "errores": [
+    "DER-024 (Preferente → Revisión humana)",
+    "DER-036 (Preferente → Revisión humana)",
+    "DER-038 (Preferente → Revisión humana)",
+    "DER-042 (Preferente → Revisión humana)",
+    "DER-046 (Preferente → Revisión humana)",
+    "DER-057 (Regular → Revisión humana)",
+    "DER-058 (Regular → Revisión humana)",
+    "DER-074 (Regular → Preferente)",
+    "DER-081 (Regular → Preferente)",
+    "DER-085 (Preferente → Revisión humana)",
+    "DER-096 (Preferente → Revisión humana)",
+    "DER-100 (Preferente → Urgente)",
+    "DER-106 (Cardiología → Otra)",
+    "DER-119 (Regular → Urgente)"
+   ]
+  }
+ },
+ "v2": {
+  "Solo la regla": {
+   "costo": 43.5360824742268,
+   "perdidas": 100,
+   "aReg": 80,
+   "nU": 154,
+   "rev": 0.23076923076923078,
+   "sobre": 0,
+   "esp": 0.49038461538461536
+  },
+  "Embudo de D18 (regla + MedGemma 2 E4B razonando)": {
+   "costo": 0.10309278350515463,
+   "perdidas": 1,
+   "aReg": 0,
+   "nU": 154,
+   "rev": 0,
+   "sobre": 0,
+   "esp": 0.8894230769230769
+  },
+  "Red de D21 en el embudo (lógica D12: solo sube)": {
+   "costo": 0.2422680412371134,
+   "perdidas": 1,
+   "aReg": 0,
+   "nU": 154,
+   "rev": 0.03365384615384615,
+   "sobre": 0.15,
+   "esp": 0.9134615384615384
+  },
+  "**Ponderado, w = 0** (piso de Urgente de la regla; decide la red)": {
+   "costo": 0.17525773195876287,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 154,
+   "rev": 0.07692307692307693,
+   "sobre": 0.15,
+   "esp": 0.9134615384615384
+  }
+ }
+}

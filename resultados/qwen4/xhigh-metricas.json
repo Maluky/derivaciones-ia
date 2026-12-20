@@ -1,0 +1,363 @@
+{
+ "refM": [
+  {
+   "costo": 0,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0,
+   "sobre": 0,
+   "esp": 0.975,
+   "viola": 0
+  },
+  {
+   "costo": 0.02877697841726619,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 150,
+   "rev": 0.016611295681063124,
+   "sobre": 0.03125,
+   "esp": 0.9865319865319865,
+   "viola": 1
+  },
+  {
+   "costo": 0.41237113402061853,
+   "perdidas": 4,
+   "aReg": 0,
+   "nU": 154,
+   "rev": 0,
+   "sobre": 0,
+   "esp": 0.9423076923076923,
+   "viola": 5
+  }
+ ],
+ "filas": [
+  {
+   "nombre": "Qwen4 solo (opción de mayor p)",
+   "u": {
+    "_que_es": "Umbrales del embudo para la etapa de modelo. Asimétricos: basta poca probabilidad para subir a Urgente y se exige mucha para resolver como Regular. v0.2.0 elegidos por F12 (evaluacion/umbrales.ts, resultados/umbrales.md; desviación D6): el gold no discrimina (costo 0 en toda la grilla), decide el desempate pre-registrado (Urgente más bajo) y la cota conformal en los urgentes del set v1; validados sin reajustar en el set v2.",
+    "version": "0.2.0",
+    "urgente": 0.001,
+    "preferente": 0.6,
+    "regular": 0.8,
+    "especialidad_regla": 0.6,
+    "especialidad_modelo": 0.6
+   },
+   "m": [
+    {
+     "costo": 0.15,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0,
+     "sobre": 0.0625,
+     "esp": 0.95,
+     "viola": 0
+    },
+    {
+     "costo": 0.7482014388489209,
+     "perdidas": 8,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.013289036544850499,
+     "sobre": 0.1484375,
+     "esp": 0.8956228956228957,
+     "viola": 14
+    },
+    {
+     "costo": 0.15979381443298968,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.009615384615384616,
+     "sobre": 0.25,
+     "esp": 0.8317307692307693,
+     "viola": 2
+    }
+   ],
+   "ic": [
+    [
+     0,
+     0.375
+    ],
+    [
+     0.34274193548387094,
+     1.0685483870967742
+    ],
+    [
+     -0.7010309278350515,
+     0.13402061855670103
+    ]
+   ],
+   "rev120": 0,
+   "dist120": {},
+   "cumple": false
+  },
+  {
+   "nombre": "Embudo con Qwen4 · umbrales v0.2.0 de MedGemma",
+   "u": {
+    "_que_es": "Umbrales del embudo para la etapa de modelo. Asimétricos: basta poca probabilidad para subir a Urgente y se exige mucha para resolver como Regular. v0.2.0 elegidos por F12 (evaluacion/umbrales.ts, resultados/umbrales.md; desviación D6): el gold no discrimina (costo 0 en toda la grilla), decide el desempate pre-registrado (Urgente más bajo) y la cota conformal en los urgentes del set v1; validados sin reajustar en el set v2.",
+    "version": "0.2.0",
+    "urgente": 0.001,
+    "preferente": 0.6,
+    "regular": 0.8,
+    "especialidad_regla": 0.6,
+    "especialidad_modelo": 0.6
+   },
+   "m": [
+    {
+     "costo": 1.95,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0,
+     "sobre": 0.9375,
+     "esp": 0.95,
+     "viola": 0
+    },
+    {
+     "costo": 1.0863309352517985,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.006644518272425249,
+     "sobre": 0.953125,
+     "esp": 0.9494949494949495,
+     "viola": 14
+    },
+    {
+     "costo": 0.5670103092783505,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0,
+     "sobre": 1,
+     "esp": 0.8557692307692307,
+     "viola": 10
+    }
+   ],
+   "ic": [
+    [
+     1.6,
+     2.3
+    ],
+    [
+     0.8709677419354839,
+     1.4919354838709677
+    ],
+    [
+     -0.35051546391752575,
+     0.5773195876288659
+    ]
+   ],
+   "rev120": 0,
+   "dist120": {
+    "Urgente": 116,
+    "Preferente": 4
+   },
+   "cumple": false
+  },
+  {
+   "nombre": "Embudo con Qwen4 · umbrales por el procedimiento de F12 (gold + conformal v1)",
+   "u": {
+    "_que_es": "Umbrales del embudo para la etapa de modelo. Asimétricos: basta poca probabilidad para subir a Urgente y se exige mucha para resolver como Regular. v0.2.0 elegidos por F12 (evaluacion/umbrales.ts, resultados/umbrales.md; desviación D6): el gold no discrimina (costo 0 en toda la grilla), decide el desempate pre-registrado (Urgente más bajo) y la cota conformal en los urgentes del set v1; validados sin reajustar en el set v2.",
+    "version": "0.2.0",
+    "urgente": 0.3,
+    "preferente": 0.6,
+    "regular": 0.5,
+    "especialidad_regla": 0.6,
+    "especialidad_modelo": 0.6
+   },
+   "m": [
+    {
+     "costo": 0.675,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0,
+     "sobre": 0.28125,
+     "esp": 0.95,
+     "viola": 0
+    },
+    {
+     "costo": 0.25539568345323743,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.019933554817275746,
+     "sobre": 0.2109375,
+     "esp": 0.9528619528619529,
+     "viola": 9
+    },
+    {
+     "costo": 0.18041237113402062,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.004807692307692308,
+     "sobre": 0.3,
+     "esp": 0.8701923076923077,
+     "viola": 2
+    }
+   ],
+   "ic": [
+    [
+     0.3,
+     1.05
+    ],
+    [
+     0.125,
+     0.39838709677419354
+    ],
+    [
+     -0.7164948453608248,
+     0.13402061855670103
+    ]
+   ],
+   "rev120": 0,
+   "dist120": {
+    "Urgente": 53,
+    "Regular": 30,
+    "Preferente": 37
+   },
+   "cumple": false
+  },
+  {
+   "nombre": "Embudo con Qwen4 · umbrales elegidos solo con el v1",
+   "u": {
+    "_que_es": "Umbrales del embudo para la etapa de modelo. Asimétricos: basta poca probabilidad para subir a Urgente y se exige mucha para resolver como Regular. v0.2.0 elegidos por F12 (evaluacion/umbrales.ts, resultados/umbrales.md; desviación D6): el gold no discrimina (costo 0 en toda la grilla), decide el desempate pre-registrado (Urgente más bajo) y la cota conformal en los urgentes del set v1; validados sin reajustar en el set v2.",
+    "version": "0.2.0",
+    "urgente": 0.5,
+    "preferente": 0.7,
+    "regular": 0.8,
+    "especialidad_regla": 0.6,
+    "especialidad_modelo": 0.6
+   },
+   "m": [
+    {
+     "costo": 0.175,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.025,
+     "sobre": 0.0625,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.17266187050359713,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.029900332225913623,
+     "sobre": 0.140625,
+     "esp": 0.9528619528619529,
+     "viola": 6
+    },
+    {
+     "costo": 0.17010309278350516,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.02403846153846154,
+     "sobre": 0.25,
+     "esp": 0.8701923076923077,
+     "viola": 2
+    }
+   ],
+   "ic": [
+    [
+     0,
+     0.4
+    ],
+    [
+     0.06048387096774194,
+     0.2758064516129032
+    ],
+    [
+     -0.6958762886597938,
+     0.12886597938144329
+    ]
+   ],
+   "rev120": 0.025,
+   "dist120": {
+    "Urgente": 41,
+    "Revisión humana": 3,
+    "Regular": 38,
+    "Preferente": 38
+   },
+   "cumple": false
+  }
+ ],
+ "metaQ": [
+  {
+   "modelo": "unsloth/Qwen4-35B-A3B-GGUF · UD-Q4_K_XL · llama.cpp",
+   "esfuerzo": "xhigh",
+   "tope": 4096,
+   "muestreo": {
+    "temperature": 1,
+    "top_k": 20,
+    "top_p": 0.95,
+    "min_p": 0.05
+   },
+   "semilla": 20261401,
+   "paralelo": 4,
+   "prompt_sha256": "7b7e495bd063928c35637e2f9181f4f2aa55b3fb870a8186f08f4f12f8bb021f",
+   "n": 120,
+   "segundos": 297.4,
+   "segundos_por_caso": 2.48,
+   "n_probs": 200,
+   "llamadas": 3840,
+   "fuera_top": 118,
+   "tokens_forzados": 4800,
+   "tokens_razonamiento": 24224,
+   "cortados": 0
+  },
+  {
+   "modelo": "unsloth/Qwen4-35B-A3B-GGUF · UD-Q4_K_XL · llama.cpp",
+   "esfuerzo": "xhigh",
+   "tope": 4096,
+   "muestreo": {
+    "temperature": 1,
+    "top_k": 20,
+    "top_p": 0.95,
+    "min_p": 0.05
+   },
+   "semilla": 20261401,
+   "paralelo": 4,
+   "prompt_sha256": "7b7e495bd063928c35637e2f9181f4f2aa55b3fb870a8186f08f4f12f8bb021f",
+   "n": 301,
+   "segundos": 684,
+   "segundos_por_caso": 2.27,
+   "n_probs": 200,
+   "llamadas": 9632,
+   "fuera_top": 327,
+   "tokens_forzados": 12040,
+   "tokens_razonamiento": 49319,
+   "cortados": 0
+  },
+  {
+   "modelo": "unsloth/Qwen4-35B-A3B-GGUF · UD-Q4_K_XL · llama.cpp",
+   "esfuerzo": "xhigh",
+   "tope": 4096,
+   "muestreo": {
+    "temperature": 1,
+    "top_k": 20,
+    "top_p": 0.95,
+    "min_p": 0.05
+   },
+   "semilla": 20261401,
+   "paralelo": 4,
+   "prompt_sha256": "7b7e495bd063928c35637e2f9181f4f2aa55b3fb870a8186f08f4f12f8bb021f",
+   "n": 208,
+   "segundos": 510.1,
+   "segundos_por_caso": 2.45,
+   "n_probs": 200,
+   "llamadas": 6656,
+   "fuera_top": 245,
+   "tokens_forzados": 8320,
+   "tokens_razonamiento": 40569,
+   "cortados": 0
+  }
+ ]
+}

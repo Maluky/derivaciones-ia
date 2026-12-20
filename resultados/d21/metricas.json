@@ -1,0 +1,338 @@
+{
+ "cv": {
+  "grilla": [
+   {
+    "cfg": {
+     "composicion": "d20",
+     "costo": 0.05,
+     "suavizado": 0
+    },
+    "cv_relleno": {
+     "costo": 1.28,
+     "urgente_a_regular": 0,
+     "urgentes_perdidos": 3,
+     "revision": 0.19,
+     "sobre_triage": 0.0375,
+     "exactitud_especialidad": 0.68
+    },
+    "sin_etiqueta": {
+     "Urgente": 0.3,
+     "Preferente": 0.25,
+     "Regular": 0.35,
+     "Revisión humana": 0.1
+    },
+    "cumple": false
+   },
+   {
+    "cfg": {
+     "composicion": "d20",
+     "costo": 0.05,
+     "suavizado": 0.1
+    },
+    "cv_relleno": {
+     "costo": 0.845,
+     "urgente_a_regular": 0,
+     "urgentes_perdidos": 0,
+     "revision": 0.79,
+     "sobre_triage": 0.025,
+     "exactitud_especialidad": 0.715
+    },
+    "sin_etiqueta": {
+     "Urgente": 0.275,
+     "Preferente": 0.0125,
+     "Regular": 0,
+     "Revisión humana": 0.7125
+    },
+    "cumple": false
+   },
+   {
+    "cfg": {
+     "composicion": "d20",
+     "costo": 0,
+     "suavizado": 0
+    },
+    "cv_relleno": {
+     "costo": 1.57,
+     "urgente_a_regular": 1,
+     "urgentes_perdidos": 2,
+     "revision": 0.175,
+     "sobre_triage": 0.0375,
+     "exactitud_especialidad": 0.7
+    },
+    "sin_etiqueta": {
+     "Urgente": 0.3,
+     "Preferente": 0.2625,
+     "Regular": 0.35,
+     "Revisión humana": 0.0875
+    },
+    "cumple": false
+   },
+   {
+    "cfg": {
+     "composicion": "d20",
+     "costo": 0,
+     "suavizado": 0.1
+    },
+    "cv_relleno": {
+     "costo": 0.86,
+     "urgente_a_regular": 0,
+     "urgentes_perdidos": 0,
+     "revision": 0.82,
+     "sobre_triage": 0.0187,
+     "exactitud_especialidad": 0.74
+    },
+    "sin_etiqueta": {
+     "Urgente": 0.225,
+     "Preferente": 0.0125,
+     "Regular": 0,
+     "Revisión humana": 0.7625
+    },
+    "cumple": false
+   },
+   {
+    "cfg": {
+     "composicion": "extendida",
+     "costo": 0.05,
+     "suavizado": 0
+    },
+    "cv_relleno": {
+     "costo": 1.67,
+     "urgente_a_regular": 1,
+     "urgentes_perdidos": 3,
+     "revision": 0.13,
+     "sobre_triage": 0.05,
+     "exactitud_especialidad": 0.68
+    },
+    "sin_etiqueta": {
+     "Urgente": 0.3,
+     "Preferente": 0.2125,
+     "Regular": 0.35,
+     "Revisión humana": 0.1375
+    },
+    "cumple": false
+   },
+   {
+    "cfg": {
+     "composicion": "extendida",
+     "costo": 0.05,
+     "suavizado": 0.1
+    },
+    "cv_relleno": {
+     "costo": 0.845,
+     "urgente_a_regular": 0,
+     "urgentes_perdidos": 0,
+     "revision": 0.79,
+     "sobre_triage": 0.025,
+     "exactitud_especialidad": 0.735
+    },
+    "sin_etiqueta": {
+     "Urgente": 0.275,
+     "Preferente": 0.0125,
+     "Regular": 0,
+     "Revisión humana": 0.7125
+    },
+    "cumple": false
+   },
+   {
+    "cfg": {
+     "composicion": "extendida",
+     "costo": 0,
+     "suavizado": 0
+    },
+    "cv_relleno": {
+     "costo": 0.895,
+     "urgente_a_regular": 0,
+     "urgentes_perdidos": 1,
+     "revision": 0.22,
+     "sobre_triage": 0.0312,
+     "exactitud_especialidad": 0.73
+    },
+    "sin_etiqueta": {
+     "Urgente": 0.25,
+     "Preferente": 0.2125,
+     "Regular": 0.35,
+     "Revisión humana": 0.1875
+    },
+    "cumple": true
+   },
+   {
+    "cfg": {
+     "composicion": "extendida",
+     "costo": 0,
+     "suavizado": 0.1
+    },
+    "cv_relleno": {
+     "costo": 0.875,
+     "urgente_a_regular": 0,
+     "urgentes_perdidos": 0,
+     "revision": 0.845,
+     "sobre_triage": 0.0125,
+     "exactitud_especialidad": 0.72
+    },
+    "sin_etiqueta": {
+     "Urgente": 0.225,
+     "Preferente": 0.025,
+     "Regular": 0,
+     "Revisión humana": 0.75
+    },
+    "cumple": false
+   }
+  ],
+  "segundos": 1035.6,
+  "elegida": {
+   "composicion": "extendida",
+   "costo": 0,
+   "suavizado": 0
+  }
+ },
+ "gold": {
+  "Solo la regla": {
+   "costo": 0.175,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0.175,
+   "sobre": 0,
+   "esp": 0.975,
+   "errores": [
+    "DER-014 (Regular → Revisión humana)",
+    "DER-018 (Regular → Revisión humana)",
+    "DER-024 (Preferente → Revisión humana)",
+    "DER-085 (Preferente → Revisión humana)",
+    "DER-096 (Preferente → Revisión humana)",
+    "DER-100 (Preferente → Revisión humana)",
+    "DER-106 (Cardiología → Otra)",
+    "DER-114 (Regular → Revisión humana)"
+   ]
+  },
+  "Embudo de D18 (regla + MedGemma 2 E4B razonando)": {
+   "costo": 0,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0,
+   "sobre": 0,
+   "esp": 0.975,
+   "errores": [
+    "DER-106 (Cardiología → Otra)"
+   ]
+  },
+  "Red elegida (composición extendida · costo 0 · suavizado 0) · estudiante solo": {
+   "costo": 0.4,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0.225,
+   "sobre": 0.0625,
+   "esp": 0.95,
+   "errores": [
+    "DER-014 (Dermatología → Otra)",
+    "DER-024 (Preferente → Revisión humana)",
+    "DER-036 (Preferente → Revisión humana)",
+    "DER-038 (Preferente → Revisión humana)",
+    "DER-042 (Preferente → Revisión humana)",
+    "DER-046 (Preferente → Revisión humana)",
+    "DER-057 (Regular → Revisión humana)",
+    "DER-058 (Regular → Revisión humana)",
+    "DER-074 (Regular → Preferente)",
+    "DER-081 (Regular → Preferente)",
+    "DER-085 (Preferente → Revisión humana)",
+    "DER-096 (Preferente → Revisión humana)",
+    "DER-100 (Preferente → Urgente)",
+    "DER-106 (Cardiología → Otra)",
+    "DER-119 (Regular → Urgente)"
+   ]
+  },
+  "Red elegida · embudo, lógica D12": {
+   "costo": 0.25,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0.075,
+   "sobre": 0.0625,
+   "esp": 0.975,
+   "errores": [
+    "DER-024 (Preferente → Revisión humana)",
+    "DER-074 (Regular → Preferente)",
+    "DER-081 (Regular → Preferente)",
+    "DER-085 (Preferente → Revisión humana)",
+    "DER-096 (Preferente → Revisión humana)",
+    "DER-100 (Preferente → Urgente)",
+    "DER-106 (Cardiología → Otra)",
+    "DER-119 (Regular → Urgente)"
+   ]
+  },
+  "Red elegida · embudo, lógica O4": {
+   "costo": 0.4,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0.225,
+   "sobre": 0.0625,
+   "esp": 0.975,
+   "errores": [
+    "DER-024 (Preferente → Revisión humana)",
+    "DER-036 (Preferente → Revisión humana)",
+    "DER-038 (Preferente → Revisión humana)",
+    "DER-042 (Preferente → Revisión humana)",
+    "DER-046 (Preferente → Revisión humana)",
+    "DER-057 (Regular → Revisión humana)",
+    "DER-058 (Regular → Revisión humana)",
+    "DER-074 (Regular → Preferente)",
+    "DER-081 (Regular → Preferente)",
+    "DER-085 (Preferente → Revisión humana)",
+    "DER-096 (Preferente → Revisión humana)",
+    "DER-100 (Preferente → Urgente)",
+    "DER-106 (Cardiología → Otra)",
+    "DER-119 (Regular → Urgente)"
+   ]
+  }
+ },
+ "v2": {
+  "Solo la regla": {
+   "costo": 43.5360824742268,
+   "perdidas": 100,
+   "aReg": 80,
+   "nU": 154,
+   "rev": 0.23076923076923078,
+   "sobre": 0,
+   "esp": 0.49038461538461536
+  },
+  "Embudo de D18 (regla + MedGemma 2 E4B razonando)": {
+   "costo": 0.10309278350515463,
+   "perdidas": 1,
+   "aReg": 0,
+   "nU": 154,
+   "rev": 0,
+   "sobre": 0,
+   "esp": 0.8894230769230769
+  },
+  "Red elegida (composición extendida · costo 0 · suavizado 0) · estudiante solo": {
+   "costo": 0.17525773195876287,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 154,
+   "rev": 0.07692307692307693,
+   "sobre": 0.15,
+   "esp": 0.9423076923076923
+  },
+  "Red elegida · embudo, lógica D12": {
+   "costo": 0.2422680412371134,
+   "perdidas": 1,
+   "aReg": 0,
+   "nU": 154,
+   "rev": 0.03365384615384615,
+   "sobre": 0.15,
+   "esp": 0.9134615384615384
+  },
+  "Red elegida · embudo, lógica O4": {
+   "costo": 0.17525773195876287,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 154,
+   "rev": 0.07692307692307693,
+   "sobre": 0.15,
+   "esp": 0.9134615384615384
+  }
+ }
+}

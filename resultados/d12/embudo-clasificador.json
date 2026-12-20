@@ -1,0 +1,242 @@
+[
+ {
+  "emb": "e5-small",
+  "clf": "lightgbm",
+  "umbrales": "v0.2.0 (los de MedGemma)",
+  "u": {
+   "_que_es": "Umbrales del embudo para la etapa de modelo. Asimétricos: basta poca probabilidad para subir a Urgente y se exige mucha para resolver como Regular. v0.2.0 elegidos por F12 (evaluacion/umbrales.ts, resultados/umbrales.md; desviación D6): el gold no discrimina (costo 0 en toda la grilla), decide el desempate pre-registrado (Urgente más bajo) y la cota conformal en los urgentes del set v1; validados sin reajustar en el set v2.",
+   "version": "0.2.0",
+   "urgente": 0.001,
+   "preferente": 0.6,
+   "regular": 0.8,
+   "especialidad_regla": 0.6,
+   "especialidad_modelo": 0.6
+  },
+  "m": [
+   {
+    "costo": 1.45,
+    "perdidas": 0,
+    "aReg": 0,
+    "nU": 8,
+    "rev": 0,
+    "sobre": 0.75,
+    "esp": 0.975,
+    "viola": 0
+   },
+   {
+    "costo": 0.9964028776978417,
+    "perdidas": 0,
+    "aReg": 0,
+    "nU": 150,
+    "rev": 0.006644518272425249,
+    "sobre": 0.890625,
+    "esp": 0.8417508417508418,
+    "viola": 10
+   },
+   {
+    "costo": 0.4639175257731959,
+    "perdidas": 0,
+    "aReg": 0,
+    "nU": 154,
+    "rev": 0,
+    "sobre": 0.825,
+    "esp": 0.5913461538461539,
+    "viola": 9
+   }
+  ],
+  "ic": [
+   [
+    1.075,
+    1.825
+   ],
+   [
+    0.7903225806451613,
+    1.3991935483870968
+   ],
+   [
+    -0.4742268041237113,
+    0.4742268041237113
+   ]
+  ]
+ },
+ {
+  "emb": "e5-small",
+  "clf": "lightgbm",
+  "umbrales": "re-elegidos con el v1",
+  "u": {
+   "_que_es": "Umbrales del embudo para la etapa de modelo. Asimétricos: basta poca probabilidad para subir a Urgente y se exige mucha para resolver como Regular. v0.2.0 elegidos por F12 (evaluacion/umbrales.ts, resultados/umbrales.md; desviación D6): el gold no discrimina (costo 0 en toda la grilla), decide el desempate pre-registrado (Urgente más bajo) y la cota conformal en los urgentes del set v1; validados sin reajustar en el set v2.",
+   "version": "0.2.0",
+   "urgente": 0.05,
+   "preferente": 0.7,
+   "regular": 0.8,
+   "especialidad_regla": 0.6,
+   "especialidad_modelo": 0.6
+  },
+  "m": [
+   {
+    "costo": 0.275,
+    "perdidas": 0,
+    "aReg": 0,
+    "nU": 8,
+    "rev": 0.025,
+    "sobre": 0.125,
+    "esp": 0.975,
+    "viola": 0
+   },
+   {
+    "costo": 0.4460431654676259,
+    "perdidas": 0,
+    "aReg": 0,
+    "nU": 150,
+    "rev": 0.013289036544850499,
+    "sobre": 0.40625,
+    "esp": 0.8922558922558923,
+    "viola": 3
+   },
+   {
+    "costo": 2.3350515463917527,
+    "perdidas": 12,
+    "aReg": 2,
+    "nU": 154,
+    "rev": 0.004807692307692308,
+    "sobre": 0.5,
+    "esp": 0.6057692307692307,
+    "viola": 15
+   }
+  ],
+  "ic": [
+   [
+    0.05,
+    0.55
+   ],
+   [
+    0.31370967741935485,
+    0.6403225806451613
+   ],
+   [
+    0.42783505154639173,
+    3.6391752577319587
+   ]
+  ]
+ },
+ {
+  "emb": "bge-m3",
+  "clf": "mlp",
+  "umbrales": "v0.2.0 (los de MedGemma)",
+  "u": {
+   "_que_es": "Umbrales del embudo para la etapa de modelo. Asimétricos: basta poca probabilidad para subir a Urgente y se exige mucha para resolver como Regular. v0.2.0 elegidos por F12 (evaluacion/umbrales.ts, resultados/umbrales.md; desviación D6): el gold no discrimina (costo 0 en toda la grilla), decide el desempate pre-registrado (Urgente más bajo) y la cota conformal en los urgentes del set v1; validados sin reajustar en el set v2.",
+   "version": "0.2.0",
+   "urgente": 0.001,
+   "preferente": 0.6,
+   "regular": 0.8,
+   "especialidad_regla": 0.6,
+   "especialidad_modelo": 0.6
+  },
+  "m": [
+   {
+    "costo": 2.05,
+    "perdidas": 0,
+    "aReg": 0,
+    "nU": 8,
+    "rev": 0,
+    "sobre": 1,
+    "esp": 0.975,
+    "viola": 0
+   },
+   {
+    "costo": 1.1366906474820144,
+    "perdidas": 0,
+    "aReg": 0,
+    "nU": 150,
+    "rev": 0.006644518272425249,
+    "sobre": 1,
+    "esp": 0.9023569023569024,
+    "viola": 14
+   },
+   {
+    "costo": 0.5670103092783505,
+    "perdidas": 0,
+    "aReg": 0,
+    "nU": 154,
+    "rev": 0,
+    "sobre": 1,
+    "esp": 0.6586538461538461,
+    "viola": 10
+   }
+  ],
+  "ic": [
+   [
+    1.7,
+    2.4
+   ],
+   [
+    0.9193548387096774,
+    1.5483870967741935
+   ],
+   [
+    -0.36082474226804123,
+    0.5979381443298969
+   ]
+  ]
+ },
+ {
+  "emb": "bge-m3",
+  "clf": "mlp",
+  "umbrales": "re-elegidos con el v1",
+  "u": {
+   "_que_es": "Umbrales del embudo para la etapa de modelo. Asimétricos: basta poca probabilidad para subir a Urgente y se exige mucha para resolver como Regular. v0.2.0 elegidos por F12 (evaluacion/umbrales.ts, resultados/umbrales.md; desviación D6): el gold no discrimina (costo 0 en toda la grilla), decide el desempate pre-registrado (Urgente más bajo) y la cota conformal en los urgentes del set v1; validados sin reajustar en el set v2.",
+   "version": "0.2.0",
+   "urgente": 0.5,
+   "preferente": 0.4,
+   "regular": 0.8,
+   "especialidad_regla": 0.6,
+   "especialidad_modelo": 0.6
+  },
+  "m": [
+   {
+    "costo": 0.3,
+    "perdidas": 0,
+    "aReg": 0,
+    "nU": 8,
+    "rev": 0.075,
+    "sobre": 0.125,
+    "esp": 0.975,
+    "viola": 0
+   },
+   {
+    "costo": 0.13309352517985612,
+    "perdidas": 0,
+    "aReg": 0,
+    "nU": 150,
+    "rev": 0.059800664451827246,
+    "sobre": 0.0859375,
+    "esp": 0.9292929292929293,
+    "viola": 1
+   },
+   {
+    "costo": 14.268041237113403,
+    "perdidas": 37,
+    "aReg": 25,
+    "nU": 154,
+    "rev": 0.07211538461538461,
+    "sobre": 0.15,
+    "esp": 0.6490384615384616,
+    "viola": 38
+   }
+  ],
+  "ic": [
+   [
+    0.125,
+    0.525
+   ],
+   [
+    0.019354838709677424,
+    0.2056451612903226
+   ],
+   [
+    7.268041237113402,
+    20.824742268041238
+   ]
+  ]
+ }
+]

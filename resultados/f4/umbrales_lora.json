@@ -1,0 +1,299 @@
+[
+ {
+  "semilla": 1,
+  "urgente": 0.02,
+  "preferente": 0.4,
+  "regular": 0.8,
+  "gold": 0.02,
+  "conformal": 0.5,
+  "conjunto": "Gold (fuera de pliegue)",
+  "vigente": {
+   "costo": 0,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0,
+   "sobre": 0,
+   "esp": 0.975,
+   "viola": 0
+  },
+  "lora": {
+   "costo": 0,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0,
+   "sobre": 0,
+   "esp": 0.975,
+   "viola": 0
+  },
+  "ic": [
+   0,
+   0
+  ]
+ },
+ {
+  "semilla": 1,
+  "urgente": 0.02,
+  "preferente": 0.4,
+  "regular": 0.8,
+  "gold": 0.02,
+  "conformal": 0.5,
+  "conjunto": "Set v1",
+  "vigente": {
+   "costo": 0.02877697841726619,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 150,
+   "rev": 0.016611295681063124,
+   "sobre": 0.03125,
+   "esp": 0.9865319865319865,
+   "viola": 1
+  },
+  "lora": {
+   "costo": 0.050359712230215826,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 150,
+   "rev": 0.016611295681063124,
+   "sobre": 0.0546875,
+   "esp": 0.9865319865319865,
+   "viola": 1
+  },
+  "ic": [
+   0,
+   0.06451612903225806
+  ]
+ },
+ {
+  "semilla": 1,
+  "urgente": 0.02,
+  "preferente": 0.4,
+  "regular": 0.8,
+  "gold": 0.02,
+  "conformal": 0.5,
+  "conjunto": "Set v2 (validación)",
+  "vigente": {
+   "costo": 0.41237113402061853,
+   "perdidas": 4,
+   "aReg": 0,
+   "nU": 154,
+   "rev": 0,
+   "sobre": 0,
+   "esp": 0.9423076923076923,
+   "viola": 5
+  },
+  "lora": {
+   "costo": 0.010309278350515464,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 154,
+   "rev": 0,
+   "sobre": 0.025,
+   "esp": 0.9615384615384616,
+   "viola": 1
+  },
+  "ic": [
+   -0.8144329896907216,
+   -0.07216494845360824
+  ]
+ },
+ {
+  "semilla": 2,
+  "urgente": 0.02,
+  "preferente": 0.5,
+  "regular": 0.8,
+  "gold": 0.02,
+  "conformal": 0.5,
+  "conjunto": "Gold (fuera de pliegue)",
+  "vigente": {
+   "costo": 0,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0,
+   "sobre": 0,
+   "esp": 0.975,
+   "viola": 0
+  },
+  "lora": {
+   "costo": 0,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0,
+   "sobre": 0,
+   "esp": 0.975,
+   "viola": 0
+  },
+  "ic": [
+   0,
+   0
+  ]
+ },
+ {
+  "semilla": 2,
+  "urgente": 0.02,
+  "preferente": 0.5,
+  "regular": 0.8,
+  "gold": 0.02,
+  "conformal": 0.5,
+  "conjunto": "Set v1",
+  "vigente": {
+   "costo": 0.02877697841726619,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 150,
+   "rev": 0.016611295681063124,
+   "sobre": 0.03125,
+   "esp": 0.9865319865319865,
+   "viola": 1
+  },
+  "lora": {
+   "costo": 0.04316546762589928,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 150,
+   "rev": 0.016611295681063124,
+   "sobre": 0.046875,
+   "esp": 0.9865319865319865,
+   "viola": 1
+  },
+  "ic": [
+   0,
+   0.06451612903225806
+  ]
+ },
+ {
+  "semilla": 2,
+  "urgente": 0.02,
+  "preferente": 0.5,
+  "regular": 0.8,
+  "gold": 0.02,
+  "conformal": 0.5,
+  "conjunto": "Set v2 (validación)",
+  "vigente": {
+   "costo": 0.41237113402061853,
+   "perdidas": 4,
+   "aReg": 0,
+   "nU": 154,
+   "rev": 0,
+   "sobre": 0,
+   "esp": 0.9423076923076923,
+   "viola": 5
+  },
+  "lora": {
+   "costo": 0.020618556701030927,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 154,
+   "rev": 0,
+   "sobre": 0.05,
+   "esp": 0.9615384615384616,
+   "viola": 1
+  },
+  "ic": [
+   -0.8865979381443299,
+   -0.041237113402061855
+  ]
+ },
+ {
+  "semilla": 3,
+  "urgente": 0.005,
+  "preferente": 0.5,
+  "regular": 0.8,
+  "gold": 0.005,
+  "conformal": 0.5,
+  "conjunto": "Gold (fuera de pliegue)",
+  "vigente": {
+   "costo": 0,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0,
+   "sobre": 0,
+   "esp": 0.975,
+   "viola": 0
+  },
+  "lora": {
+   "costo": 0,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0,
+   "sobre": 0,
+   "esp": 0.975,
+   "viola": 0
+  },
+  "ic": [
+   0,
+   0
+  ]
+ },
+ {
+  "semilla": 3,
+  "urgente": 0.005,
+  "preferente": 0.5,
+  "regular": 0.8,
+  "gold": 0.005,
+  "conformal": 0.5,
+  "conjunto": "Set v1",
+  "vigente": {
+   "costo": 0.02877697841726619,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 150,
+   "rev": 0.016611295681063124,
+   "sobre": 0.03125,
+   "esp": 0.9865319865319865,
+   "viola": 1
+  },
+  "lora": {
+   "costo": 0.23741007194244604,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 150,
+   "rev": 0.019933554817275746,
+   "sobre": 0.1953125,
+   "esp": 0.9865319865319865,
+   "viola": 6
+  },
+  "ic": [
+   0.12096774193548387,
+   0.36693548387096775
+  ]
+ },
+ {
+  "semilla": 3,
+  "urgente": 0.005,
+  "preferente": 0.5,
+  "regular": 0.8,
+  "gold": 0.005,
+  "conformal": 0.5,
+  "conjunto": "Set v2 (validación)",
+  "vigente": {
+   "costo": 0.41237113402061853,
+   "perdidas": 4,
+   "aReg": 0,
+   "nU": 154,
+   "rev": 0,
+   "sobre": 0,
+   "esp": 0.9423076923076923,
+   "viola": 5
+  },
+  "lora": {
+   "costo": 0.211340206185567,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 154,
+   "rev": 0,
+   "sobre": 0.35,
+   "esp": 0.9519230769230769,
+   "viola": 1
+  },
+  "ic": [
+   -0.6701030927835051,
+   0.20103092783505155
+  ]
+ }
+]

@@ -1,0 +1,107 @@
+{
+  "_que_es": "La guía de urgencia del desafío como tabla de decisión ejecutable. Cada criterio se cumple en una oración si CADA grupo tiene al menos una coincidencia afirmada (o incierta) que no se solape con la de otro grupo. Patrones: expresiones regulares JS, sin distinguir mayúsculas; \\b es límite de palabra con letras acentuadas. origen: 'guia' = palabra literal de guia_urgencia.md; 'sinonimo' = elegido por nosotros (interpretación, revisable por un clínico). 'negativa': true = la expresión ya contiene la negación (no se le aplica el detector).",
+  "_prioridad": "Urgente completo > señal de alarma sin criterio completo (Revisión humana) > Preferente > Regular > sin criterio (Revisión humana).",
+  "version": "1.0.0",
+  "criterios": [
+    {"id": "U1", "nivel": "Urgente", "literal": "dolor de pecho opresivo con síntomas", "especialidad": "Cardiología",
+     "grupos": [
+       [{"p": "dolor de pecho", "origen": "guia"}, {"p": "dolor tor[aá]cico", "origen": "sinonimo"}, {"p": "dolor\\s+\\w+\\s+en el pecho", "origen": "sinonimo"}, {"p": "opresi[oó]n (?:en el|al) pecho", "origen": "sinonimo"}],
+       [{"p": "opresiv[oa]", "origen": "guia"}, {"p": "sudoraci[oó]n", "origen": "sinonimo"}, {"p": "falta de aire", "origen": "sinonimo"}, {"p": "irradia\\w* al brazo", "origen": "sinonimo"}, {"p": "opresi[oó]n", "origen": "sinonimo"}]
+     ],
+     "no_modelado": "«con síntomas» se aproxima con los síntomas acompañantes del segundo grupo"},
+    {"id": "U2", "nivel": "Urgente", "literal": "desmayo con palpitaciones", "especialidad": "Cardiología",
+     "grupos": [
+       [{"p": "desmay\\w*", "origen": "guia"}, {"p": "s[ií]ncope", "origen": "sinonimo"}, {"p": "p[eé]rdida (?:breve )?de (?:la )?conciencia", "origen": "sinonimo"}],
+       [{"p": "palpitaciones", "origen": "guia"}]
+     ]},
+    {"id": "U3", "nivel": "Urgente", "literal": "sangrado digestivo", "especialidad": "Gastroenterología",
+     "grupos": [
+       [{"p": "\\bsangr\\w*", "origen": "guia"}, {"p": "(?<=deposiciones )negras", "origen": "sinonimo"}, {"p": "melena", "origen": "sinonimo"}, {"p": "hematemesis", "origen": "sinonimo"}, {"p": "rectorragia", "origen": "sinonimo"}, {"p": "hemoglobina baja", "origen": "sinonimo"}],
+       [{"p": "digestiv\\w*", "origen": "guia"}, {"p": "v[oó]mit\\w*", "origen": "sinonimo"}, {"p": "deposici[oó]n\\w*", "origen": "sinonimo"}, {"p": "abdominal", "origen": "sinonimo"}, {"p": "heces", "origen": "sinonimo"}, {"p": "recto", "origen": "sinonimo"}, {"p": "hemoglobina baja", "origen": "sinonimo"}]
+     ]},
+    {"id": "U4", "nivel": "Urgente", "literal": "pérdida de fuerza con compromiso de esfínteres", "especialidad": "Traumatología",
+     "grupos": [
+       [{"p": "p[eé]rdida de (?:la )?fuerza", "origen": "guia"}, {"p": "debilidad", "origen": "sinonimo"}],
+       [{"p": "esf[ií]nter\\w*", "origen": "guia"}, {"p": "controlar la orina", "origen": "sinonimo"}, {"p": "control (?:de|del) (?:la orina|las deposiciones|esf[ií]nter\\w*)", "origen": "sinonimo"}, {"p": "incontinencia", "origen": "sinonimo"}, {"p": "retenci[oó]n (?:de orina|urinaria)", "origen": "sinonimo"}]
+     ]},
+    {"id": "U5", "nivel": "Urgente", "literal": "fractura expuesta", "especialidad": "Traumatología",
+     "grupos": [
+       [{"p": "fractura expuesta", "origen": "guia"}, {"p": "hueso (?:visible|expuesto)", "origen": "sinonimo"}]
+     ]},
+    {"id": "U6", "nivel": "Urgente", "literal": "ideas de suicidio con plan", "especialidad": "Salud mental",
+     "grupos": [
+       [{"p": "suicid\\w*", "origen": "guia"}, {"p": "quitarse la vida", "origen": "sinonimo"}, {"p": "hacerse da[ñn]o", "origen": "sinonimo"}, {"p": "matarse", "origen": "sinonimo"}],
+       [{"p": "\\bplan\\w*", "origen": "guia"}]
+     ]},
+    {"id": "U7", "nivel": "Urgente", "literal": "erupción extensa con fiebre y ampollas en mucosas", "especialidad": "Dermatología",
+     "grupos": [
+       [{"p": "ampollas", "origen": "guia"}, {"p": "vesículas", "origen": "sinonimo"}],
+       [{"p": "fiebre", "origen": "guia"}],
+       [{"p": "mucosa\\w*", "origen": "guia"}, {"p": "\\bboca\\b", "origen": "sinonimo"}, {"p": "\\bojos\\b", "origen": "sinonimo"}, {"p": "genital\\w*", "origen": "sinonimo"}, {"p": "erupci[oó]n extensa", "origen": "guia"}, {"p": "todo el cuerpo", "origen": "sinonimo"}]
+     ],
+     "no_modelado": "«extensa» y «mucosas» se aceptan como alternativas: ampollas + fiebre + (mucosa o extensión) ya es alarma"},
+
+    {"id": "P1", "nivel": "Preferente", "literal": "dolor persistente que no mejora con tratamiento",
+     "grupos": [
+       [{"p": "persistente", "origen": "guia"}, {"p": "no mejora", "origen": "guia", "negativa": true}, {"p": "sin mejor[ií]a", "origen": "sinonimo", "negativa": true}, {"p": "no responde", "origen": "sinonimo", "negativa": true}, {"p": "no cede", "origen": "sinonimo", "negativa": true}, {"p": "refractari\\w*", "origen": "sinonimo"}]
+     ],
+     "no_modelado": "se acepta la falta de respuesta aunque no se nombre el dolor"},
+    {"id": "P2", "nivel": "Preferente", "literal": "lunar que cambia", "especialidad": "Dermatología",
+     "grupos": [
+       [{"p": "\\blunar\\w*", "origen": "guia"}, {"p": "\\bnevus", "origen": "sinonimo"}, {"p": "mancha", "origen": "sinonimo"}],
+       [{"p": "cambi\\w*", "origen": "guia"}, {"p": "creci\\w*|ha crecido|crece", "origen": "sinonimo"}]
+     ]},
+    {"id": "P3", "nivel": "Preferente", "literal": "baja de peso sin causa",
+     "grupos": [
+       [{"p": "baja de peso", "origen": "guia"}, {"p": "p[eé]rdida de peso", "origen": "sinonimo"}, {"p": "baj[oó] de peso", "origen": "sinonimo"}, {"p": "adelgaz\\w*", "origen": "sinonimo"}]
+     ],
+     "no_modelado": "«sin causa»"},
+    {"id": "P4", "nivel": "Preferente", "literal": "dificultad progresiva para tragar", "especialidad": "Gastroenterología",
+     "grupos": [
+       [{"p": "tragar", "origen": "guia"}, {"p": "disfagia", "origen": "sinonimo"}]
+     ],
+     "no_modelado": "«progresiva»: se acepta cualquier dificultad para tragar"},
+    {"id": "P5", "nivel": "Preferente", "literal": "hipertensión sin control", "especialidad": "Cardiología",
+     "grupos": [
+       [{"p": "hipertensi[oó]n", "origen": "guia"}, {"p": "presi[oó]n arterial", "origen": "sinonimo"}, {"p": "presi[oó]n alta", "origen": "sinonimo"}],
+       [{"p": "sin control", "origen": "guia", "negativa": true}, {"p": "no baja", "origen": "sinonimo", "negativa": true}, {"p": "no controlad[ao]", "origen": "sinonimo", "negativa": true}, {"p": "mal controlad[ao]", "origen": "sinonimo"}, {"p": "descompensad[ao]", "origen": "sinonimo"}]
+     ]},
+    {"id": "P6", "nivel": "Preferente", "literal": "síntomas que limitan la vida diaria o que cambian con rapidez",
+     "grupos": [
+       [{"p": "limita\\w*", "origen": "guia"}, {"p": "imp(?:ide|iden)", "origen": "sinonimo"}, {"p": "dificultad para (?:trabajar|caminar|dormir)", "origen": "sinonimo"}, {"p": "progresiv\\w*", "origen": "sinonimo"}, {"p": "empeora\\w*", "origen": "sinonimo"}, {"p": "\\bnuev[oa]\\b", "origen": "sinonimo"}, {"p": "creci[oó]|ha crecido", "origen": "sinonimo"}]
+     ],
+     "no_modelado": "criterio general de la guía, sin ejemplo; los sinónimos son interpretación nuestra"},
+
+    {"id": "R1", "nivel": "Regular", "literal": "control de una condición estable",
+     "grupos": [
+       [{"p": "\\bcontrol\\w*", "origen": "guia"}],
+       [{"p": "\\bestable", "origen": "guia"}, {"p": "bien controlad[ao]", "origen": "sinonimo"}, {"p": "sin cambios", "origen": "sinonimo", "negativa": true}, {"p": "de rutina", "origen": "sinonimo"}, {"p": "\\banual", "origen": "sinonimo"}, {"p": "buena (?:evoluci[oó]n|movilidad)", "origen": "sinonimo"}]
+     ]},
+    {"id": "R2", "nivel": "Regular", "literal": "solicitud de tamizaje o certificado",
+     "grupos": [
+       [{"p": "tamizaje", "origen": "guia"}, {"p": "certificado", "origen": "guia"}, {"p": "chequeo", "origen": "sinonimo"}, {"p": "screening", "origen": "sinonimo"}]
+     ]},
+    {"id": "R3", "nivel": "Regular", "literal": "molestias leves",
+     "grupos": [
+       [{"p": "molestia\\w*", "origen": "guia"}, {"p": "\\bleves?\\b", "origen": "guia"}, {"p": "\\bmejora\\b", "origen": "sinonimo"}, {"p": "ocasional\\w*", "origen": "sinonimo"}]
+     ],
+     "no_modelado": "basta «molestia» o «leve» o evolución que mejora; no exige ambas palabras"},
+    {"id": "R4", "nivel": "Regular", "literal": "consulta sin síntomas de alarma",
+     "grupos": [
+       [{"p": "sin (?:otros )?s[ií]ntomas", "origen": "guia", "negativa": true}, {"p": "asintom[aá]tic\\w*", "origen": "sinonimo"}]
+     ],
+     "no_modelado": "«de alarma»: se acepta «sin síntomas»"}
+  ],
+  "senales_de_alarma": {
+    "_que_es": "Núcleo de cada criterio Urgente. Si alguna está afirmada (o con negación incierta) y no se cumple ningún criterio Urgente completo, el caso va a Revisión humana: ante la duda, resultado seguro (R3).",
+    "terminos": [
+      {"p": "dolor de pecho|dolor tor[aá]cico|opresi[oó]n (?:en el|al) pecho", "criterio": "U1"},
+      {"p": "desmay\\w*|s[ií]ncope|p[eé]rdida (?:breve )?de (?:la )?conciencia", "criterio": "U2"},
+      {"p": "\\bsangr\\w*|(?<=deposiciones )negras|melena|hematemesis|rectorragia", "criterio": "U3"},
+      {"p": "p[eé]rdida de (?:la )?fuerza|incontinencia|controlar la orina|esf[ií]nter\\w*", "criterio": "U4"},
+      {"p": "fractura expuesta", "criterio": "U5"},
+      {"p": "suicid\\w*|quitarse la vida|hacerse da[ñn]o|matarse", "criterio": "U6"},
+      {"p": "ampollas", "criterio": "U7"}
+    ]
+  }
+}

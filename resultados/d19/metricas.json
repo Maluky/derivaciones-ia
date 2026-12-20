@@ -1,0 +1,353 @@
+{
+ "gold": {
+  "EmbeddingGemma for Biomedicine · Logística · estudiante solo": {
+   "costo": 0.625,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0.45,
+   "sobre": 0,
+   "esp": 0.975
+  },
+  "EmbeddingGemma for Biomedicine · Logística · embudo con estudiante": {
+   "costo": 0.325,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0.15,
+   "sobre": 0,
+   "esp": 1
+  },
+  "EmbeddingGemma for Biomedicine · Random Forest · estudiante solo": {
+   "costo": 0.8,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0.625,
+   "sobre": 0.03125,
+   "esp": 0.9
+  },
+  "EmbeddingGemma for Biomedicine · Random Forest · embudo con estudiante": {
+   "costo": 0.325,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0.15,
+   "sobre": 0.03125,
+   "esp": 0.975
+  },
+  "EmbeddingGemma for Biomedicine · XGBoost · estudiante solo": {
+   "costo": 0.425,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0.2,
+   "sobre": 0.03125,
+   "esp": 0.925
+  },
+  "EmbeddingGemma for Biomedicine · XGBoost · embudo con estudiante": {
+   "costo": 0.3,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0.075,
+   "sobre": 0.03125,
+   "esp": 1
+  },
+  "**EmbeddingGemma for Biomedicine · elegido** (urgencia xgboost, especialidad rf) · estudiante solo": {
+   "costo": 0.425,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0.2,
+   "sobre": 0.03125,
+   "esp": 0.9,
+   "errores": [
+    "DER-004 (Regular → Revisión humana)",
+    "DER-006 (Gastroenterología → Cardiología)",
+    "DER-014 (Regular → Revisión humana)",
+    "DER-018 (Regular → Revisión humana)",
+    "DER-021 (Regular → Preferente; Salud mental → Traumatología)",
+    "DER-024 (Preferente → Revisión humana)",
+    "DER-028 (Regular → Revisión humana)",
+    "DER-038 (Preferente → Revisión humana)",
+    "DER-046 (Preferente → Revisión humana)",
+    "DER-047 (Regular → Revisión humana)",
+    "DER-057 (Cardiología → Gastroenterología)",
+    "DER-058 (Regular → Preferente)",
+    "DER-059 (Regular → Preferente)",
+    "DER-074 (Regular → Preferente)",
+    "DER-081 (Regular → Preferente)",
+    "DER-100 (Preferente → Urgente)",
+    "DER-106 (Cardiología → Gastroenterología)",
+    "DER-114 (Regular → Preferente)",
+    "DER-119 (Regular → Preferente)"
+   ]
+  },
+  "**EmbeddingGemma for Biomedicine · elegido** · embudo con estudiante": {
+   "costo": 0.3,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0.075,
+   "sobre": 0.03125,
+   "esp": 0.975,
+   "errores": [
+    "DER-014 (Regular → Revisión humana)",
+    "DER-018 (Regular → Revisión humana)",
+    "DER-021 (Regular → Preferente)",
+    "DER-024 (Preferente → Revisión humana)",
+    "DER-058 (Regular → Preferente)",
+    "DER-059 (Regular → Preferente)",
+    "DER-074 (Regular → Preferente)",
+    "DER-081 (Regular → Preferente)",
+    "DER-100 (Preferente → Urgente)",
+    "DER-106 (Cardiología → Otra)",
+    "DER-114 (Regular → Preferente)",
+    "DER-119 (Regular → Preferente)"
+   ]
+  },
+  "EmbeddingGemma 2 (comparación) · Logística · estudiante solo": {
+   "costo": 0.7,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0.575,
+   "sobre": 0.03125,
+   "esp": 0.925
+  },
+  "EmbeddingGemma 2 (comparación) · Logística · embudo con estudiante": {
+   "costo": 0.3,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0.175,
+   "sobre": 0.03125,
+   "esp": 0.975
+  },
+  "EmbeddingGemma 2 (comparación) · Random Forest · estudiante solo": {
+   "costo": 0.8,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0.725,
+   "sobre": 0,
+   "esp": 0.95
+  },
+  "EmbeddingGemma 2 (comparación) · Random Forest · embudo con estudiante": {
+   "costo": 0.225,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0.15,
+   "sobre": 0,
+   "esp": 0.975
+  },
+  "EmbeddingGemma 2 (comparación) · XGBoost · estudiante solo": {
+   "costo": 0.25,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0.175,
+   "sobre": 0,
+   "esp": 0.85
+  },
+  "EmbeddingGemma 2 (comparación) · XGBoost · embudo con estudiante": {
+   "costo": 0.175,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0.1,
+   "sobre": 0,
+   "esp": 0.975
+  },
+  "**EmbeddingGemma 2 (comparación) · elegido** (urgencia xgboost, especialidad rf) · estudiante solo": {
+   "costo": 0.25,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0.175,
+   "sobre": 0,
+   "esp": 0.95,
+   "errores": [
+    "DER-004 (Regular → Preferente)",
+    "DER-007 (Gastroenterología → Salud mental)",
+    "DER-014 (Regular → Revisión humana)",
+    "DER-024 (Preferente → Revisión humana)",
+    "DER-028 (Regular → Preferente)",
+    "DER-038 (Preferente → Revisión humana)",
+    "DER-057 (Cardiología → Salud mental)",
+    "DER-058 (Regular → Revisión humana)",
+    "DER-085 (Preferente → Revisión humana)",
+    "DER-100 (Preferente → Revisión humana)",
+    "DER-114 (Regular → Preferente)",
+    "DER-119 (Regular → Revisión humana)"
+   ]
+  },
+  "**EmbeddingGemma 2 (comparación) · elegido** · embudo con estudiante": {
+   "costo": 0.175,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0.1,
+   "sobre": 0,
+   "esp": 0.975,
+   "errores": [
+    "DER-004 (Regular → Preferente)",
+    "DER-014 (Regular → Revisión humana)",
+    "DER-024 (Preferente → Revisión humana)",
+    "DER-028 (Regular → Preferente)",
+    "DER-085 (Preferente → Revisión humana)",
+    "DER-100 (Preferente → Revisión humana)",
+    "DER-106 (Cardiología → Otra)",
+    "DER-114 (Regular → Preferente)"
+   ]
+  }
+ },
+ "v2": {
+  "EmbeddingGemma for Biomedicine · Logística · estudiante solo": {
+   "costo": 1.7731958762886597,
+   "perdidas": 10,
+   "aReg": 1,
+   "nU": 154,
+   "rev": 0.25,
+   "sobre": 0.025,
+   "esp": 0.6826923076923077
+  },
+  "EmbeddingGemma for Biomedicine · Logística · embudo con estudiante": {
+   "costo": 13.54639175257732,
+   "perdidas": 38,
+   "aReg": 23,
+   "nU": 154,
+   "rev": 0.0673076923076923,
+   "sobre": 0.025,
+   "esp": 0.6730769230769231
+  },
+  "EmbeddingGemma for Biomedicine · Random Forest · estudiante solo": {
+   "costo": 0.33505154639175255,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 154,
+   "rev": 0.24519230769230768,
+   "sobre": 0.05,
+   "esp": 0.625
+  },
+  "EmbeddingGemma for Biomedicine · Random Forest · embudo con estudiante": {
+   "costo": 8.304123711340207,
+   "perdidas": 19,
+   "aReg": 15,
+   "nU": 154,
+   "rev": 0.0673076923076923,
+   "sobre": 0.05,
+   "esp": 0.6057692307692307
+  },
+  "EmbeddingGemma for Biomedicine · XGBoost · estudiante solo": {
+   "costo": 1.6597938144329898,
+   "perdidas": 6,
+   "aReg": 2,
+   "nU": 154,
+   "rev": 0.10576923076923077,
+   "sobre": 0.05,
+   "esp": 0.5480769230769231
+  },
+  "EmbeddingGemma for Biomedicine · XGBoost · embudo con estudiante": {
+   "costo": 8.164948453608247,
+   "perdidas": 22,
+   "aReg": 14,
+   "nU": 154,
+   "rev": 0.019230769230769232,
+   "sobre": 0.05,
+   "esp": 0.6442307692307693
+  },
+  "**EmbeddingGemma for Biomedicine · elegido** (urgencia xgboost, especialidad rf) · estudiante solo": {
+   "costo": 1.6597938144329898,
+   "perdidas": 6,
+   "aReg": 2,
+   "nU": 154,
+   "rev": 0.10576923076923077,
+   "sobre": 0.05,
+   "esp": 0.625
+  },
+  "**EmbeddingGemma for Biomedicine · elegido** · embudo con estudiante": {
+   "costo": 8.164948453608247,
+   "perdidas": 22,
+   "aReg": 14,
+   "nU": 154,
+   "rev": 0.019230769230769232,
+   "sobre": 0.05,
+   "esp": 0.6057692307692307
+  },
+  "EmbeddingGemma 2 (comparación) · Logística · estudiante solo": {
+   "costo": 1.5,
+   "perdidas": 11,
+   "aReg": 0,
+   "nU": 154,
+   "rev": 0.3125,
+   "sobre": 0,
+   "esp": 0.6682692307692307
+  },
+  "EmbeddingGemma 2 (comparación) · Logística · embudo con estudiante": {
+   "costo": 18.051546391752577,
+   "perdidas": 50,
+   "aReg": 31,
+   "nU": 154,
+   "rev": 0.057692307692307696,
+   "sobre": 0,
+   "esp": 0.625
+  },
+  "EmbeddingGemma 2 (comparación) · Random Forest · estudiante solo": {
+   "costo": 0.5618556701030928,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 154,
+   "rev": 0.5384615384615384,
+   "sobre": 0,
+   "esp": 0.6105769230769231
+  },
+  "EmbeddingGemma 2 (comparación) · Random Forest · embudo con estudiante": {
+   "costo": 28.68041237113402,
+   "perdidas": 65,
+   "aReg": 53,
+   "nU": 154,
+   "rev": 0.10576923076923077,
+   "sobre": 0,
+   "esp": 0.5769230769230769
+  },
+  "EmbeddingGemma 2 (comparación) · XGBoost · estudiante solo": {
+   "costo": 2.1237113402061856,
+   "perdidas": 10,
+   "aReg": 2,
+   "nU": 154,
+   "rev": 0.23557692307692307,
+   "sobre": 0,
+   "esp": 0.5769230769230769
+  },
+  "EmbeddingGemma 2 (comparación) · XGBoost · embudo con estudiante": {
+   "costo": 13.716494845360824,
+   "perdidas": 36,
+   "aReg": 24,
+   "nU": 154,
+   "rev": 0.07211538461538461,
+   "sobre": 0,
+   "esp": 0.5961538461538461
+  },
+  "**EmbeddingGemma 2 (comparación) · elegido** (urgencia xgboost, especialidad rf) · estudiante solo": {
+   "costo": 2.1237113402061856,
+   "perdidas": 10,
+   "aReg": 2,
+   "nU": 154,
+   "rev": 0.23557692307692307,
+   "sobre": 0,
+   "esp": 0.6105769230769231
+  },
+  "**EmbeddingGemma 2 (comparación) · elegido** · embudo con estudiante": {
+   "costo": 13.716494845360824,
+   "perdidas": 36,
+   "aReg": 24,
+   "nU": 154,
+   "rev": 0.07211538461538461,
+   "sobre": 0,
+   "esp": 0.5817307692307693
+  }
+ }
+}

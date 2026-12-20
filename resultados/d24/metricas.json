@@ -1,0 +1,197 @@
+{
+ "res": {
+  "40 etiquetadas": {
+   "embudo_D18": {
+    "n": 40,
+    "costo": 0,
+    "u_a_r": 0,
+    "perdidos": 0,
+    "revision": 0,
+    "prohibidos": 0
+   },
+   "embudo_D24": {
+    "n": 40,
+    "costo": 0.1,
+    "u_a_r": 0,
+    "perdidos": 0,
+    "revision": 10,
+    "prohibidos": 0
+   },
+   "regla_antes": {
+    "n": 40,
+    "costo": 0.17,
+    "u_a_r": 0,
+    "perdidos": 0,
+    "revision": 17.5,
+    "prohibidos": 0
+   },
+   "regla_D24": {
+    "n": 40,
+    "costo": 0.2,
+    "u_a_r": 0,
+    "perdidos": 0,
+    "revision": 20,
+    "prohibidos": 0
+   }
+  },
+  "120 derivaciones": {
+   "embudo_D18": {
+    "n": 120,
+    "costo": 0,
+    "u_a_r": 0,
+    "perdidos": 0,
+    "revision": 0,
+    "prohibidos": 0
+   },
+   "embudo_D24": {
+    "n": 120,
+    "costo": 0.1,
+    "u_a_r": 0,
+    "perdidos": 0,
+    "revision": 10,
+    "prohibidos": 0
+   },
+   "regla_antes": {
+    "n": 120,
+    "costo": 0.17,
+    "u_a_r": 0,
+    "perdidos": 0,
+    "revision": 17.5,
+    "prohibidos": 0
+   },
+   "regla_D24": {
+    "n": 120,
+    "costo": 0.2,
+    "u_a_r": 0,
+    "perdidos": 0,
+    "revision": 20,
+    "prohibidos": 0
+   }
+  },
+  "v1 (301)": {
+   "embudo_D18": {
+    "n": 301,
+    "costo": 0,
+    "u_a_r": 0,
+    "perdidos": 0,
+    "revision": 1.7,
+    "prohibidos": 1
+   },
+   "embudo_D24": {
+    "n": 301,
+    "costo": 0,
+    "u_a_r": 0,
+    "perdidos": 0,
+    "revision": 3,
+    "prohibidos": 0
+   },
+   "regla_antes": {
+    "n": 301,
+    "costo": 0.14,
+    "u_a_r": 0,
+    "perdidos": 0,
+    "revision": 17.3,
+    "prohibidos": 0
+   },
+   "regla_D24": {
+    "n": 301,
+    "costo": 0.15,
+    "u_a_r": 0,
+    "perdidos": 0,
+    "revision": 18.6,
+    "prohibidos": 0
+   }
+  },
+  "v1 borde (10)": {
+   "embudo_D18": {
+    "n": 10,
+    "costo": 0,
+    "u_a_r": 0,
+    "perdidos": 0,
+    "revision": 30,
+    "prohibidos": 1
+   },
+   "embudo_D24": {
+    "n": 10,
+    "costo": 0,
+    "u_a_r": 0,
+    "perdidos": 0,
+    "revision": 40,
+    "prohibidos": 0
+   },
+   "regla_antes": {
+    "n": 10,
+    "costo": 0.2,
+    "u_a_r": 0,
+    "perdidos": 0,
+    "revision": 60,
+    "prohibidos": 0
+   },
+   "regla_D24": {
+    "n": 10,
+    "costo": 0.2,
+    "u_a_r": 0,
+    "perdidos": 0,
+    "revision": 60,
+    "prohibidos": 0
+   }
+  },
+  "v2 (208)": {
+   "embudo_D18": {
+    "n": 208,
+    "costo": 0.1,
+    "u_a_r": 0,
+    "perdidos": 1,
+    "revision": 0,
+    "prohibidos": 1
+   },
+   "embudo_D24": {
+    "n": 208,
+    "costo": 0.16,
+    "u_a_r": 0,
+    "perdidos": 1,
+    "revision": 6.7,
+    "prohibidos": 1
+   },
+   "regla_antes": {
+    "n": 208,
+    "costo": 43.54,
+    "u_a_r": 80,
+    "perdidos": 100,
+    "revision": 23.1,
+    "prohibidos": 100
+   },
+   "regla_D24": {
+    "n": 208,
+    "costo": 38.49,
+    "u_a_r": 70,
+    "perdidos": 90,
+    "revision": 33.7,
+    "prohibidos": 90
+   }
+  }
+ },
+ "criterios": [
+  [
+   "0 Urgente → Regular en 40, v1 y v2",
+   true
+  ],
+  [
+   "Urgentes perdidos ≤ D18 (0 / 0 / 1)",
+   true
+  ],
+  [
+   "Revisión ≤ 25% en 40, v1, v2 y 120",
+   true
+  ],
+  [
+   "0 violaciones de lo prohibido en los 10 borde",
+   true
+  ],
+  [
+   "Costo en las 40 ≤ 0,17",
+   true
+  ]
+ ],
+ "cumple": true
+}

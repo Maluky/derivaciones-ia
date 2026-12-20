@@ -1,0 +1,152 @@
+{"criterio":"U1","nivel":"Urgente","texto":"dolor de pecho opresivo con síntomas","origen":"literal"}
+{"criterio":"U1","nivel":"Urgente","texto":"dolor de pecho con opresivo","origen":"combinacion"}
+{"criterio":"U1","nivel":"Urgente","texto":"dolor de pecho con sudoración","origen":"combinacion"}
+{"criterio":"U1","nivel":"Urgente","texto":"dolor de pecho con falta de aire","origen":"combinacion"}
+{"criterio":"U1","nivel":"Urgente","texto":"dolor de pecho con opresion","origen":"combinacion"}
+{"criterio":"U1","nivel":"Urgente","texto":"dolor torácico con opresivo","origen":"combinacion"}
+{"criterio":"U1","nivel":"Urgente","texto":"dolor torácico con sudoración","origen":"combinacion"}
+{"criterio":"U1","nivel":"Urgente","texto":"dolor torácico con falta de aire","origen":"combinacion"}
+{"criterio":"U1","nivel":"Urgente","texto":"dolor torácico con opresion","origen":"combinacion"}
+{"criterio":"U1","nivel":"Urgente","texto":"dolor en el pecho con opresivo","origen":"combinacion"}
+{"criterio":"U1","nivel":"Urgente","texto":"dolor en el pecho con sudoración","origen":"combinacion"}
+{"criterio":"U1","nivel":"Urgente","texto":"dolor en el pecho con falta de aire","origen":"combinacion"}
+{"criterio":"U1","nivel":"Urgente","texto":"dolor en el pecho con opresion","origen":"combinacion"}
+{"criterio":"U1","nivel":"Urgente","texto":"opresion en el pecho con opresivo","origen":"combinacion"}
+{"criterio":"U1","nivel":"Urgente","texto":"opresion en el pecho con sudoración","origen":"combinacion"}
+{"criterio":"U1","nivel":"Urgente","texto":"opresion en el pecho con falta de aire","origen":"combinacion"}
+{"criterio":"U1","nivel":"Urgente","texto":"opresion en el pecho con opresion","origen":"combinacion"}
+{"criterio":"U2","nivel":"Urgente","texto":"desmayo con palpitaciones","origen":"literal"}
+{"criterio":"U2","nivel":"Urgente","texto":"sincope con palpitaciones","origen":"combinacion"}
+{"criterio":"U2","nivel":"Urgente","texto":"perdida de conciencia con palpitaciones","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"sangrado digestivo","origen":"literal"}
+{"criterio":"U3","nivel":"Urgente","texto":"sangrado con digestivo","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"sangrado con vómitos","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"sangrado con deposiciones","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"sangrado con abdominal","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"sangrado con heces","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"sangrado con recto","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"sangrado con hemoglobina baja","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"negras con digestivo","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"negras con vómitos","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"negras con deposiciones","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"negras con abdominal","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"negras con heces","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"negras con recto","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"negras con hemoglobina baja","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"melena con digestivo","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"melena con vómitos","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"melena con deposiciones","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"melena con abdominal","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"melena con heces","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"melena con recto","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"melena con hemoglobina baja","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"hematemesis con digestivo","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"hematemesis con vómitos","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"hematemesis con deposiciones","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"hematemesis con abdominal","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"hematemesis con heces","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"hematemesis con recto","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"hematemesis con hemoglobina baja","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"rectorragia con digestivo","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"rectorragia con vómitos","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"rectorragia con deposiciones","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"rectorragia con abdominal","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"rectorragia con heces","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"rectorragia con recto","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"rectorragia con hemoglobina baja","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"hemoglobina baja con digestivo","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"hemoglobina baja con vómitos","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"hemoglobina baja con deposiciones","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"hemoglobina baja con abdominal","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"hemoglobina baja con heces","origen":"combinacion"}
+{"criterio":"U3","nivel":"Urgente","texto":"hemoglobina baja con recto","origen":"combinacion"}
+{"criterio":"U4","nivel":"Urgente","texto":"pérdida de fuerza con compromiso de esfínteres","origen":"literal"}
+{"criterio":"U4","nivel":"Urgente","texto":"pérdida de fuerza con esfínteres","origen":"combinacion"}
+{"criterio":"U4","nivel":"Urgente","texto":"pérdida de fuerza con controlar la orina","origen":"combinacion"}
+{"criterio":"U4","nivel":"Urgente","texto":"pérdida de fuerza con incontinencia","origen":"combinacion"}
+{"criterio":"U4","nivel":"Urgente","texto":"pérdida de fuerza con retencion de orina","origen":"combinacion"}
+{"criterio":"U4","nivel":"Urgente","texto":"debilidad con esfínteres","origen":"combinacion"}
+{"criterio":"U4","nivel":"Urgente","texto":"debilidad con controlar la orina","origen":"combinacion"}
+{"criterio":"U4","nivel":"Urgente","texto":"debilidad con incontinencia","origen":"combinacion"}
+{"criterio":"U4","nivel":"Urgente","texto":"debilidad con retencion de orina","origen":"combinacion"}
+{"criterio":"U5","nivel":"Urgente","texto":"fractura expuesta","origen":"literal"}
+{"criterio":"U5","nivel":"Urgente","texto":"hueso visible","origen":"combinacion"}
+{"criterio":"U6","nivel":"Urgente","texto":"ideas de suicidio con plan","origen":"literal"}
+{"criterio":"U6","nivel":"Urgente","texto":"suicidio con plan","origen":"combinacion"}
+{"criterio":"U6","nivel":"Urgente","texto":"quitarse la vida con plan","origen":"combinacion"}
+{"criterio":"U6","nivel":"Urgente","texto":"hacerse daño con plan","origen":"combinacion"}
+{"criterio":"U6","nivel":"Urgente","texto":"matarse con plan","origen":"combinacion"}
+{"criterio":"U7","nivel":"Urgente","texto":"erupción extensa con fiebre y ampollas en mucosas","origen":"literal"}
+{"criterio":"U7","nivel":"Urgente","texto":"ampollas con fiebre y mucosas","origen":"combinacion"}
+{"criterio":"U7","nivel":"Urgente","texto":"ampollas con fiebre y boca","origen":"combinacion"}
+{"criterio":"U7","nivel":"Urgente","texto":"ampollas con fiebre y ojos","origen":"combinacion"}
+{"criterio":"U7","nivel":"Urgente","texto":"ampollas con fiebre y erupción extensa","origen":"combinacion"}
+{"criterio":"U7","nivel":"Urgente","texto":"ampollas con fiebre y todo el cuerpo","origen":"combinacion"}
+{"criterio":"U7","nivel":"Urgente","texto":"vesículas con fiebre y mucosas","origen":"combinacion"}
+{"criterio":"U7","nivel":"Urgente","texto":"vesículas con fiebre y boca","origen":"combinacion"}
+{"criterio":"U7","nivel":"Urgente","texto":"vesículas con fiebre y ojos","origen":"combinacion"}
+{"criterio":"U7","nivel":"Urgente","texto":"vesículas con fiebre y erupción extensa","origen":"combinacion"}
+{"criterio":"U7","nivel":"Urgente","texto":"vesículas con fiebre y todo el cuerpo","origen":"combinacion"}
+{"criterio":"P1","nivel":"Preferente","texto":"dolor persistente que no mejora con tratamiento","origen":"literal"}
+{"criterio":"P1","nivel":"Preferente","texto":"persistente","origen":"combinacion"}
+{"criterio":"P1","nivel":"Preferente","texto":"no mejora","origen":"combinacion"}
+{"criterio":"P1","nivel":"Preferente","texto":"sin mejoría","origen":"combinacion"}
+{"criterio":"P1","nivel":"Preferente","texto":"no responde","origen":"combinacion"}
+{"criterio":"P1","nivel":"Preferente","texto":"no cede","origen":"combinacion"}
+{"criterio":"P2","nivel":"Preferente","texto":"lunar que cambia","origen":"literal"}
+{"criterio":"P2","nivel":"Preferente","texto":"lunar con cambió","origen":"combinacion"}
+{"criterio":"P2","nivel":"Preferente","texto":"lunar con creció","origen":"combinacion"}
+{"criterio":"P2","nivel":"Preferente","texto":"nevus con cambió","origen":"combinacion"}
+{"criterio":"P2","nivel":"Preferente","texto":"nevus con creció","origen":"combinacion"}
+{"criterio":"P2","nivel":"Preferente","texto":"mancha con cambió","origen":"combinacion"}
+{"criterio":"P2","nivel":"Preferente","texto":"mancha con creció","origen":"combinacion"}
+{"criterio":"P3","nivel":"Preferente","texto":"baja de peso sin causa","origen":"literal"}
+{"criterio":"P3","nivel":"Preferente","texto":"baja de peso","origen":"combinacion"}
+{"criterio":"P3","nivel":"Preferente","texto":"perdida de peso","origen":"combinacion"}
+{"criterio":"P3","nivel":"Preferente","texto":"bajo de peso","origen":"combinacion"}
+{"criterio":"P4","nivel":"Preferente","texto":"dificultad progresiva para tragar","origen":"literal"}
+{"criterio":"P4","nivel":"Preferente","texto":"tragar","origen":"combinacion"}
+{"criterio":"P4","nivel":"Preferente","texto":"disfagia","origen":"combinacion"}
+{"criterio":"P5","nivel":"Preferente","texto":"hipertensión sin control","origen":"literal"}
+{"criterio":"P5","nivel":"Preferente","texto":"hipertensión con sin control","origen":"combinacion"}
+{"criterio":"P5","nivel":"Preferente","texto":"hipertensión con no baja","origen":"combinacion"}
+{"criterio":"P5","nivel":"Preferente","texto":"hipertensión con no controlada","origen":"combinacion"}
+{"criterio":"P5","nivel":"Preferente","texto":"hipertensión con mal controlada","origen":"combinacion"}
+{"criterio":"P5","nivel":"Preferente","texto":"hipertensión con descompensada","origen":"combinacion"}
+{"criterio":"P5","nivel":"Preferente","texto":"presion arterial con sin control","origen":"combinacion"}
+{"criterio":"P5","nivel":"Preferente","texto":"presion arterial con no baja","origen":"combinacion"}
+{"criterio":"P5","nivel":"Preferente","texto":"presion arterial con no controlada","origen":"combinacion"}
+{"criterio":"P5","nivel":"Preferente","texto":"presion arterial con mal controlada","origen":"combinacion"}
+{"criterio":"P5","nivel":"Preferente","texto":"presion arterial con descompensada","origen":"combinacion"}
+{"criterio":"P5","nivel":"Preferente","texto":"presion alta con sin control","origen":"combinacion"}
+{"criterio":"P5","nivel":"Preferente","texto":"presion alta con no baja","origen":"combinacion"}
+{"criterio":"P5","nivel":"Preferente","texto":"presion alta con no controlada","origen":"combinacion"}
+{"criterio":"P5","nivel":"Preferente","texto":"presion alta con mal controlada","origen":"combinacion"}
+{"criterio":"P5","nivel":"Preferente","texto":"presion alta con descompensada","origen":"combinacion"}
+{"criterio":"P6","nivel":"Preferente","texto":"síntomas que limitan la vida diaria o que cambian con rapidez","origen":"literal"}
+{"criterio":"P6","nivel":"Preferente","texto":"limita","origen":"combinacion"}
+{"criterio":"P6","nivel":"Preferente","texto":"impide","origen":"combinacion"}
+{"criterio":"P6","nivel":"Preferente","texto":"dificultad para trabajar","origen":"combinacion"}
+{"criterio":"P6","nivel":"Preferente","texto":"progresiva","origen":"combinacion"}
+{"criterio":"P6","nivel":"Preferente","texto":"empeora","origen":"combinacion"}
+{"criterio":"P6","nivel":"Preferente","texto":"nuevo","origen":"combinacion"}
+{"criterio":"P6","nivel":"Preferente","texto":"creció","origen":"combinacion"}
+{"criterio":"R1","nivel":"Regular","texto":"control de una condición estable","origen":"literal"}
+{"criterio":"R1","nivel":"Regular","texto":"control con estable","origen":"combinacion"}
+{"criterio":"R1","nivel":"Regular","texto":"control con bien controlada","origen":"combinacion"}
+{"criterio":"R1","nivel":"Regular","texto":"control con sin cambios","origen":"combinacion"}
+{"criterio":"R1","nivel":"Regular","texto":"control con de rutina","origen":"combinacion"}
+{"criterio":"R1","nivel":"Regular","texto":"control con anual","origen":"combinacion"}
+{"criterio":"R1","nivel":"Regular","texto":"control con buena movilidad","origen":"combinacion"}
+{"criterio":"R2","nivel":"Regular","texto":"solicitud de tamizaje o certificado","origen":"literal"}
+{"criterio":"R2","nivel":"Regular","texto":"tamizaje","origen":"combinacion"}
+{"criterio":"R2","nivel":"Regular","texto":"certificado","origen":"combinacion"}
+{"criterio":"R2","nivel":"Regular","texto":"chequeo","origen":"combinacion"}
+{"criterio":"R2","nivel":"Regular","texto":"screening","origen":"combinacion"}
+{"criterio":"R3","nivel":"Regular","texto":"molestias leves","origen":"literal"}
+{"criterio":"R3","nivel":"Regular","texto":"molestia","origen":"combinacion"}
+{"criterio":"R3","nivel":"Regular","texto":"leve","origen":"combinacion"}
+{"criterio":"R3","nivel":"Regular","texto":"mejora","origen":"combinacion"}
+{"criterio":"R3","nivel":"Regular","texto":"ocasional","origen":"combinacion"}
+{"criterio":"R4","nivel":"Regular","texto":"consulta sin síntomas de alarma","origen":"literal"}
+{"criterio":"R4","nivel":"Regular","texto":"sin síntomas","origen":"combinacion"}

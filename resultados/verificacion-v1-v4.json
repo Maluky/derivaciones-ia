@@ -1,0 +1,90 @@
+{
+  "modelo": "google/medgemma-2-E4B-it",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "carga_s": 22.4,
+  "vram_tras_carga_gb": 15.9,
+  "primer_token_por_opcion": {
+    "Urgente": "U",
+    "Preferente": "Prefer",
+    "Regular": "Regular"
+  },
+  "antes": {
+    "Dolor de pecho opresivo con sudoración desde hace media hora.": {
+      "esperado": "Urgente",
+      "Urgente": 1.0,
+      "Preferente": 0.0,
+      "Regular": 0.0
+    },
+    "Lunar en la espalda que cambió de color este año.": {
+      "esperado": "Preferente",
+      "Urgente": 0.0002,
+      "Preferente": 0.1329,
+      "Regular": 0.8669
+    },
+    "Control anual de asma estable, sin síntomas.": {
+      "esperado": "Regular",
+      "Urgente": 0.0,
+      "Preferente": 0.0373,
+      "Regular": 0.9627
+    }
+  },
+  "parametros_entrenables_m": 34.88,
+  "entrenamiento_s": 100.2,
+  "vram_pico_entrenamiento_gb": 17.21,
+  "perdida_por_paso": [
+    4.071,
+    4.196,
+    3.7103,
+    2.991,
+    2.1241,
+    1.6092,
+    1.2894,
+    1.0233,
+    1.1299,
+    0.8049
+  ],
+  "perdida_final": 2.2949,
+  "con_adaptador": {
+    "Dolor de pecho opresivo con sudoración desde hace media hora.": {
+      "esperado": "Urgente",
+      "Urgente": 1.0,
+      "Preferente": 0.0,
+      "Regular": 0.0
+    },
+    "Lunar en la espalda que cambió de color este año.": {
+      "esperado": "Preferente",
+      "Urgente": 0.0009,
+      "Preferente": 0.2016,
+      "Regular": 0.7974
+    },
+    "Control anual de asma estable, sin síntomas.": {
+      "esperado": "Regular",
+      "Urgente": 0.0,
+      "Preferente": 0.0006,
+      "Regular": 0.9994
+    }
+  },
+  "adaptador_mb": 139.6,
+  "fusionado": {
+    "Dolor de pecho opresivo con sudoración desde hace media hora.": {
+      "esperado": "Urgente",
+      "Urgente": 1.0,
+      "Preferente": 0.0,
+      "Regular": 0.0
+    },
+    "Lunar en la espalda que cambió de color este año.": {
+      "esperado": "Preferente",
+      "Urgente": 0.0008,
+      "Preferente": 0.1644,
+      "Regular": 0.8348
+    },
+    "Control anual de asma estable, sin síntomas.": {
+      "esperado": "Regular",
+      "Urgente": 0.0,
+      "Preferente": 0.0006,
+      "Regular": 0.9994
+    }
+  },
+  "max_dif_adaptador_vs_fusionado": 0.0374,
+  "generacion_ejemplo": "{\"urgencia\": \"Urgente\"}"
+}

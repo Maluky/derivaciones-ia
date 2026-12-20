@@ -1,0 +1,40 @@
+{
+ "salida": "resultados/salida.csv",
+ "sistemas": {
+  "**Componente** (`resultados/salida.csv`)": {
+   "u_a_r": 0,
+   "perdidos": 0,
+   "costo": 0.025,
+   "revision": 1,
+   "sobre": 0,
+   "exU": 39,
+   "exE": 39,
+   "n": 40,
+   "nNo": 32
+  },
+  "Regla simple de palabras clave": {
+   "u_a_r": 0,
+   "perdidos": 0,
+   "costo": 1.15,
+   "revision": 0,
+   "sobre": 10,
+   "exU": 27,
+   "exE": 39,
+   "n": 40,
+   "nNo": 32
+  },
+  "Regla de la guía sola (respaldo)": {
+   "u_a_r": 0,
+   "perdidos": 0,
+   "costo": 0.2,
+   "revision": 8,
+   "sobre": 0,
+   "exU": 32,
+   "exE": 39,
+   "n": 40,
+   "nNo": 32
+  }
+ },
+ "ca2_fugas": 0,
+ "ca3_fallos": []
+}

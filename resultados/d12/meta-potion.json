@@ -1,0 +1,20 @@
+{
+ "alias": "potion",
+ "modelo": "minishlab/potion-multilingual-128M",
+ "dispositivo": "cuda",
+ "dim": 256,
+ "n_entrenamiento": 3833,
+ "chunks_unicos": 9754,
+ "parametros_M": 128.1,
+ "segundos_clasificadores": {
+  "logistica": 0.5,
+  "mlp": 1.6,
+  "hgb": 24.8,
+  "xgboost": 27.8,
+  "lightgbm": 14.7,
+  "svm": 8.5,
+  "knn": 0.1,
+  "rf": 3.0
+ },
+ "segundos": 56.0
+}

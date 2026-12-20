@@ -1,0 +1,244 @@
+{
+ "modelos": {
+  "M1 pesos por categoría": {
+   "costo": 0.67,
+   "urgente_a_regular": 0,
+   "urgentes_perdidos": 0,
+   "nU": 40,
+   "revision": 0.195,
+   "sobre_triage": 0.0312,
+   "cumple": true,
+   "cfg_por_pliegue": [
+    {
+     "pliegue": 0,
+     "cfg": [
+      0.25,
+      0,
+      1,
+      0
+     ],
+     "cumple_interno": true
+    },
+    {
+     "pliegue": 1,
+     "cfg": [
+      0.75,
+      0,
+      1,
+      0
+     ],
+     "cumple_interno": true
+    },
+    {
+     "pliegue": 2,
+     "cfg": [
+      0.25,
+      0,
+      1,
+      0
+     ],
+     "cumple_interno": true
+    },
+    {
+     "pliegue": 3,
+     "cfg": [
+      0.5,
+      0,
+      1,
+      0
+     ],
+     "cumple_interno": true
+    },
+    {
+     "pliegue": 4,
+     "cfg": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "cumple_interno": true
+    }
+   ],
+   "cfg_final": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "cv_simple_final": {
+    "costo": 0.62,
+    "urgentes_perdidos": 0,
+    "urgente_a_regular": 0,
+    "revision": 0.155,
+    "sobre_triage": 0.025
+   }
+  },
+  "M2 logística apilada": {
+   "costo": 0.62,
+   "urgente_a_regular": 0,
+   "urgentes_perdidos": 1,
+   "nU": 40,
+   "revision": 0.295,
+   "sobre_triage": 0.0,
+   "cumple": false,
+   "cfg_por_pliegue": [
+    {
+     "pliegue": 0,
+     "cfg": [
+      10.0
+     ],
+     "cumple_interno": false
+    },
+    {
+     "pliegue": 1,
+     "cfg": [
+      10.0
+     ],
+     "cumple_interno": false
+    },
+    {
+     "pliegue": 2,
+     "cfg": [
+      1.0
+     ],
+     "cumple_interno": true
+    },
+    {
+     "pliegue": 3,
+     "cfg": [
+      10.0
+     ],
+     "cumple_interno": false
+    },
+    {
+     "pliegue": 4,
+     "cfg": [
+      10.0
+     ],
+     "cumple_interno": false
+    }
+   ],
+   "cfg_final": [
+    10.0
+   ],
+   "cv_simple_final": {
+    "costo": 0.62,
+    "urgentes_perdidos": 1,
+    "urgente_a_regular": 0,
+    "revision": 0.285,
+    "sobre_triage": 0.0
+   }
+  },
+  "M3 XGBoost apilado": {
+   "costo": 0.85,
+   "urgente_a_regular": 0,
+   "urgentes_perdidos": 2,
+   "nU": 40,
+   "revision": 0.225,
+   "sobre_triage": 0.025,
+   "cumple": true,
+   "cfg_por_pliegue": [
+    {
+     "pliegue": 0,
+     "cfg": [
+      3,
+      150
+     ],
+     "cumple_interno": false
+    },
+    {
+     "pliegue": 1,
+     "cfg": [
+      2,
+      150
+     ],
+     "cumple_interno": false
+    },
+    {
+     "pliegue": 2,
+     "cfg": [
+      3,
+      150
+     ],
+     "cumple_interno": true
+    },
+    {
+     "pliegue": 3,
+     "cfg": [
+      3,
+      150
+     ],
+     "cumple_interno": false
+    },
+    {
+     "pliegue": 4,
+     "cfg": [
+      2,
+      150
+     ],
+     "cumple_interno": false
+    }
+   ],
+   "cfg_final": [
+    2,
+    150
+   ],
+   "cv_simple_final": {
+    "costo": 0.855,
+    "urgentes_perdidos": 2,
+    "urgente_a_regular": 0,
+    "revision": 0.22,
+    "sobre_triage": 0.025
+   }
+  }
+ },
+ "referencias": {
+  "Red sola (w = 0 de D22)": {
+   "costo": 0.88,
+   "urgente_a_regular": 0,
+   "urgentes_perdidos": 1,
+   "nU": 40,
+   "revision": 0.205,
+   "sobre_triage": 0.0312,
+   "cumple": true
+  },
+  "Jerarquía de D12 (la red solo sube)": {
+   "costo": 0.615,
+   "urgente_a_regular": 0,
+   "urgentes_perdidos": 0,
+   "nU": 40,
+   "revision": 0.14,
+   "sobre_triage": 0.0312,
+   "cumple": true
+  }
+ },
+ "elegido": "M1 pesos por categoría",
+ "tabla_regla_200": {
+  "Urgente": {
+   "Urgente": 0.9286,
+   "Preferente": 0.0357,
+   "Regular": 0.0357
+  },
+  "Preferente": {
+   "Urgente": 0.0294,
+   "Preferente": 0.9412,
+   "Regular": 0.0294
+  },
+  "Regular": {
+   "Urgente": 0.0286,
+   "Preferente": 0.0286,
+   "Regular": 0.9429
+  },
+  "Revisión/alarma": {
+   "Urgente": 0.7778,
+   "Preferente": 0.1111,
+   "Regular": 0.1111
+  },
+  "Revisión/sin criterio": {
+   "Urgente": 0.0917,
+   "Preferente": 0.367,
+   "Regular": 0.5413
+  }
+ }
+}

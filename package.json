@@ -1,0 +1,13 @@
+{
+  "name": "derivaciones",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "clasificar": "node runtime/src/cli.ts datos/derivaciones.csv resultados --modelo=resultados/medgemma2/e4b-razona-linea-base.jsonl",
+    "clasificar:regla": "node runtime/src/cli.ts datos/derivaciones.csv resultados/regla",
+    "test": "node --test \"runtime/test/*.test.ts\"",
+    "evaluar": "node evaluacion/evaluar_salida.ts resultados/salida.csv && node evaluacion/gemelas.ts && node evaluacion/evaluar.ts",
+    "exportar": "node evaluacion/exportar_resultados.ts"
+  }
+}

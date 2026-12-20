@@ -1,0 +1,3780 @@
+{
+ "ref": [
+  {
+   "costo": 0,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0,
+   "sobre": 0,
+   "esp": 0.975,
+   "viola": 0
+  },
+  {
+   "costo": 0.02877697841726619,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 150,
+   "rev": 0.016611295681063124,
+   "sobre": 0.03125,
+   "esp": 0.9865319865319865,
+   "viola": 1
+  },
+  {
+   "costo": 0.41237113402061853,
+   "perdidas": 4,
+   "aReg": 0,
+   "nU": 154,
+   "rev": 0,
+   "sobre": 0,
+   "esp": 0.9423076923076923,
+   "viola": 5
+  }
+ ],
+ "filas": [
+  {
+   "modelo": "potion",
+   "variante": "logistica",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 1.15,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.725,
+     "sobre": 0.21875,
+     "esp": 0.6,
+     "viola": 0
+    },
+    {
+     "costo": 0.8237410071942446,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.5813953488372093,
+     "sobre": 0.2109375,
+     "esp": 0.7070707070707071,
+     "viola": 5
+    },
+    {
+     "costo": 0.520618556701031,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.40865384615384615,
+     "sobre": 0.225,
+     "esp": 0.6201923076923077,
+     "viola": 4
+    }
+   ],
+   "rev120": 0.7583333333333333,
+   "exito": false
+  },
+  {
+   "modelo": "potion",
+   "variante": "logistica",
+   "sistema": "Embudo con estudiante (Bayes)",
+   "m": [
+    {
+     "costo": 0.55,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.125,
+     "sobre": 0.21875,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.32014388489208634,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.09966777408637874,
+     "sobre": 0.2109375,
+     "esp": 0.9158249158249159,
+     "viola": 5
+    },
+    {
+     "costo": 12.097938144329897,
+     "perdidas": 35,
+     "aReg": 20,
+     "nU": 154,
+     "rev": 0.125,
+     "sobre": 0.225,
+     "esp": 0.5769230769230769,
+     "viola": 39
+    }
+   ],
+   "rev120": 0.15,
+   "exito": false
+  },
+  {
+   "modelo": "potion",
+   "variante": "logistica",
+   "sistema": "Embudo del runtime (umbrales re-elegidos en v1)",
+   "umbrales": "U 0.5 · P 0.8 · R 0.8",
+   "m": [
+    {
+     "costo": 0.85,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.1,
+     "sobre": 0.375,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.5,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.07308970099667775,
+     "sobre": 0.375,
+     "esp": 0.9124579124579124,
+     "viola": 9
+    },
+    {
+     "costo": 8.427835051546392,
+     "perdidas": 27,
+     "aReg": 13,
+     "nU": 154,
+     "rev": 0.10096153846153846,
+     "sobre": 0.325,
+     "esp": 0.5769230769230769,
+     "viola": 34
+    }
+   ],
+   "rev120": 0.10833333333333334,
+   "exito": false
+  },
+  {
+   "modelo": "potion",
+   "variante": "logistica-cal",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 1.2,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.675,
+     "sobre": 0.28125,
+     "esp": 0.6,
+     "viola": 0
+    },
+    {
+     "costo": 0.7769784172661871,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.5813953488372093,
+     "sobre": 0.1796875,
+     "esp": 0.6936026936026936,
+     "viola": 5
+    },
+    {
+     "costo": 0.5,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.39903846153846156,
+     "sobre": 0.2,
+     "esp": 0.6105769230769231,
+     "viola": 4
+    }
+   ],
+   "rev120": 0.675,
+   "exito": false
+  },
+  {
+   "modelo": "potion",
+   "variante": "logistica-cal",
+   "sistema": "Embudo con estudiante (Bayes)",
+   "m": [
+    {
+     "costo": 0.6,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.075,
+     "sobre": 0.28125,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.2805755395683453,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.10631229235880399,
+     "sobre": 0.1796875,
+     "esp": 0.9191919191919192,
+     "viola": 5
+    },
+    {
+     "costo": 12.304123711340207,
+     "perdidas": 29,
+     "aReg": 22,
+     "nU": 154,
+     "rev": 0.1346153846153846,
+     "sobre": 0.2,
+     "esp": 0.6105769230769231,
+     "viola": 33
+    }
+   ],
+   "rev120": 0.125,
+   "exito": false
+  },
+  {
+   "modelo": "potion",
+   "variante": "logistica-cal",
+   "sistema": "Embudo del runtime (umbrales re-elegidos en v1)",
+   "umbrales": "U 0.5 · P 0.7 · R 0.8",
+   "m": [
+    {
+     "costo": 0.95,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.075,
+     "sobre": 0.46875,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.34532374100719426,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.07308970099667775,
+     "sobre": 0.265625,
+     "esp": 0.9191919191919192,
+     "viola": 6
+    },
+    {
+     "costo": 5.128865979381444,
+     "perdidas": 15,
+     "aReg": 8,
+     "nU": 154,
+     "rev": 0.07211538461538461,
+     "sobre": 0.4,
+     "esp": 0.6057692307692307,
+     "viola": 21
+    }
+   ],
+   "rev120": 0.1,
+   "exito": false
+  },
+  {
+   "modelo": "potion",
+   "variante": "mlp",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 1,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.7,
+     "sobre": 0.15625,
+     "esp": 0.55,
+     "viola": 0
+    },
+    {
+     "costo": 0.7661870503597122,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.5016611295681063,
+     "sobre": 0.203125,
+     "esp": 0.6835016835016835,
+     "viola": 5
+    },
+    {
+     "costo": 0.5412371134020618,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.38461538461538464,
+     "sobre": 0.25,
+     "esp": 0.6057692307692307,
+     "viola": 6
+    }
+   ],
+   "rev120": 0.7083333333333334,
+   "exito": false
+  },
+  {
+   "modelo": "potion",
+   "variante": "mlp",
+   "sistema": "Embudo con estudiante (Bayes)",
+   "m": [
+    {
+     "costo": 0.425,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.125,
+     "sobre": 0.15625,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.29856115107913667,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.08637873754152824,
+     "sobre": 0.203125,
+     "esp": 0.9158249158249159,
+     "viola": 5
+    },
+    {
+     "costo": 14.489690721649485,
+     "perdidas": 38,
+     "aReg": 25,
+     "nU": 154,
+     "rev": 0.11538461538461539,
+     "sobre": 0.25,
+     "esp": 0.6634615384615384,
+     "viola": 44
+    }
+   ],
+   "rev120": 0.15833333333333333,
+   "exito": false
+  },
+  {
+   "modelo": "potion",
+   "variante": "mlp",
+   "sistema": "Embudo del runtime (umbrales re-elegidos en v1)",
+   "umbrales": "U 0.5 · P 0.9 · R 0.99",
+   "m": [
+    {
+     "costo": 0.5,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.125,
+     "sobre": 0.1875,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.302158273381295,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.07641196013289037,
+     "sobre": 0.21875,
+     "esp": 0.9158249158249159,
+     "viola": 5
+    },
+    {
+     "costo": 13.474226804123711,
+     "perdidas": 36,
+     "aReg": 23,
+     "nU": 154,
+     "rev": 0.09615384615384616,
+     "sobre": 0.325,
+     "esp": 0.6634615384615384,
+     "viola": 43
+    }
+   ],
+   "rev120": 0.15833333333333333,
+   "exito": false
+  },
+  {
+   "modelo": "potion",
+   "variante": "mlp-cal",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.925,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.825,
+     "sobre": 0.0625,
+     "esp": 0.55,
+     "viola": 0
+    },
+    {
+     "costo": 0.7697841726618705,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.5980066445182725,
+     "sobre": 0.15625,
+     "esp": 0.6835016835016835,
+     "viola": 4
+    },
+    {
+     "costo": 0.5567010309278351,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.44711538461538464,
+     "sobre": 0.2,
+     "esp": 0.625,
+     "viola": 5
+    }
+   ],
+   "rev120": 0.8,
+   "exito": false
+  },
+  {
+   "modelo": "potion",
+   "variante": "mlp-cal",
+   "sistema": "Embudo con estudiante (Bayes)",
+   "m": [
+    {
+     "costo": 0.25,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.15,
+     "sobre": 0.0625,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.2517985611510791,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.09966777408637874,
+     "sobre": 0.15625,
+     "esp": 0.9124579124579124,
+     "viola": 4
+    },
+    {
+     "costo": 17.036082474226806,
+     "perdidas": 43,
+     "aReg": 30,
+     "nU": 154,
+     "rev": 0.125,
+     "sobre": 0.2,
+     "esp": 0.6682692307692307,
+     "viola": 48
+    }
+   ],
+   "rev120": 0.16666666666666666,
+   "exito": false
+  },
+  {
+   "modelo": "potion",
+   "variante": "mlp-cal",
+   "sistema": "Embudo del runtime (umbrales re-elegidos en v1)",
+   "umbrales": "U 0.5 · P 0.9 · R 0.95",
+   "m": [
+    {
+     "costo": 0.375,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.125,
+     "sobre": 0.125,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.2805755395683453,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.08305647840531562,
+     "sobre": 0.203125,
+     "esp": 0.9124579124579124,
+     "viola": 5
+    },
+    {
+     "costo": 14.896907216494846,
+     "perdidas": 38,
+     "aReg": 26,
+     "nU": 154,
+     "rev": 0.1201923076923077,
+     "sobre": 0.25,
+     "esp": 0.6682692307692307,
+     "viola": 43
+    }
+   ],
+   "rev120": 0.15833333333333333,
+   "exito": false
+  },
+  {
+   "modelo": "potion",
+   "variante": "lightgbm",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.775,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.675,
+     "sobre": 0.0625,
+     "esp": 0.825,
+     "viola": 0
+    },
+    {
+     "costo": 0.7338129496402878,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.5415282392026578,
+     "sobre": 0.1484375,
+     "esp": 0.6666666666666666,
+     "viola": 6
+    },
+    {
+     "costo": 0.4845360824742268,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.3173076923076923,
+     "sobre": 0.3,
+     "esp": 0.6442307692307693,
+     "viola": 4
+    }
+   ],
+   "rev120": 0.45,
+   "exito": false
+  },
+  {
+   "modelo": "potion",
+   "variante": "lightgbm",
+   "sistema": "Embudo con estudiante (Bayes)",
+   "m": [
+    {
+     "costo": 0.225,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.125,
+     "sobre": 0.0625,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.21942446043165467,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.08305647840531562,
+     "sobre": 0.1484375,
+     "esp": 0.936026936026936,
+     "viola": 6
+    },
+    {
+     "costo": 10.685567010309278,
+     "perdidas": 25,
+     "aReg": 19,
+     "nU": 154,
+     "rev": 0.09615384615384616,
+     "sobre": 0.3,
+     "esp": 0.6538461538461539,
+     "viola": 29
+    }
+   ],
+   "rev120": 0.06666666666666667,
+   "exito": false
+  },
+  {
+   "modelo": "potion",
+   "variante": "lightgbm",
+   "sistema": "Embudo del runtime (umbrales re-elegidos en v1)",
+   "umbrales": "U 0.5 · P 0.9 · R 0.9",
+   "m": [
+    {
+     "costo": 0.3,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.125,
+     "sobre": 0.09375,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.30935251798561153,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.06312292358803986,
+     "sobre": 0.2421875,
+     "esp": 0.9292929292929293,
+     "viola": 7
+    },
+    {
+     "costo": 8.52061855670103,
+     "perdidas": 20,
+     "aReg": 15,
+     "nU": 154,
+     "rev": 0.07211538461538461,
+     "sobre": 0.35,
+     "esp": 0.6586538461538461,
+     "viola": 25
+    }
+   ],
+   "rev120": 0.041666666666666664,
+   "exito": false
+  },
+  {
+   "modelo": "potion",
+   "variante": "lightgbm-cal",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.875,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.775,
+     "sobre": 0.0625,
+     "esp": 0.775,
+     "viola": 0
+    },
+    {
+     "costo": 0.7266187050359713,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.6013289036544851,
+     "sobre": 0.1171875,
+     "esp": 0.7037037037037037,
+     "viola": 4
+    },
+    {
+     "costo": 0.42783505154639173,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.3173076923076923,
+     "sobre": 0.225,
+     "esp": 0.6490384615384616,
+     "viola": 4
+    }
+   ],
+   "rev120": 0.7833333333333333,
+   "exito": false
+  },
+  {
+   "modelo": "potion",
+   "variante": "lightgbm-cal",
+   "sistema": "Embudo con estudiante (Bayes)",
+   "m": [
+    {
+     "costo": 0.25,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.15,
+     "sobre": 0.0625,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.19784172661870503,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.09634551495016612,
+     "sobre": 0.1171875,
+     "esp": 0.9225589225589226,
+     "viola": 4
+    },
+    {
+     "costo": 9.391752577319588,
+     "perdidas": 21,
+     "aReg": 17,
+     "nU": 154,
+     "rev": 0.09615384615384616,
+     "sobre": 0.225,
+     "esp": 0.6298076923076923,
+     "viola": 25
+    }
+   ],
+   "rev120": 0.15833333333333333,
+   "exito": false
+  },
+  {
+   "modelo": "potion",
+   "variante": "lightgbm-cal",
+   "sistema": "Embudo del runtime (umbrales re-elegidos en v1)",
+   "umbrales": "U 0.5 · P 0.7 · R 0.9",
+   "m": [
+    {
+     "costo": 0.325,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.15,
+     "sobre": 0.09375,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.32014388489208634,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.05647840531561462,
+     "sobre": 0.2578125,
+     "esp": 0.9191919191919192,
+     "viola": 6
+    },
+    {
+     "costo": 6.237113402061856,
+     "perdidas": 14,
+     "aReg": 11,
+     "nU": 154,
+     "rev": 0.0625,
+     "sobre": 0.35,
+     "esp": 0.6346153846153846,
+     "viola": 21
+    }
+   ],
+   "rev120": 0.1,
+   "exito": false
+  },
+  {
+   "modelo": "e5-small",
+   "variante": "logistica",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 1.225,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.525,
+     "sobre": 0.375,
+     "esp": 0.625,
+     "viola": 0
+    },
+    {
+     "costo": 0.6726618705035972,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.3920265780730897,
+     "sobre": 0.25,
+     "esp": 0.6936026936026936,
+     "viola": 6
+    },
+    {
+     "costo": 0.3247422680412371,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.23076923076923078,
+     "sobre": 0.2,
+     "esp": 0.6682692307692307,
+     "viola": 3
+    }
+   ],
+   "rev120": 0.5083333333333333,
+   "exito": false
+  },
+  {
+   "modelo": "e5-small",
+   "variante": "logistica",
+   "sistema": "Embudo con estudiante (Bayes)",
+   "m": [
+    {
+     "costo": 0.725,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.025,
+     "sobre": 0.375,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.30935251798561153,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.03322259136212625,
+     "sobre": 0.25,
+     "esp": 0.9124579124579124,
+     "viola": 6
+    },
+    {
+     "costo": 2.556701030927835,
+     "perdidas": 7,
+     "aReg": 4,
+     "nU": 154,
+     "rev": 0.07692307692307693,
+     "sobre": 0.2,
+     "esp": 0.5384615384615384,
+     "viola": 10
+    }
+   ],
+   "rev120": 0.025,
+   "exito": false
+  },
+  {
+   "modelo": "e5-small",
+   "variante": "logistica",
+   "sistema": "Embudo del runtime (umbrales re-elegidos en v1)",
+   "umbrales": "U 0.5 · P 0.7 · R 0.8",
+   "m": [
+    {
+     "costo": 1.225,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0,
+     "sobre": 0.625,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.6187050359712231,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.013289036544850499,
+     "sobre": 0.5078125,
+     "esp": 0.9124579124579124,
+     "viola": 10
+    },
+    {
+     "costo": 1.134020618556701,
+     "perdidas": 4,
+     "aReg": 1,
+     "nU": 154,
+     "rev": 0.04807692307692308,
+     "sobre": 0.475,
+     "esp": 0.5384615384615384,
+     "viola": 8
+    }
+   ],
+   "rev120": 0.016666666666666666,
+   "exito": false
+  },
+  {
+   "modelo": "e5-small",
+   "variante": "logistica-cal",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 1.325,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.4,
+     "sobre": 0.5,
+     "esp": 0.675,
+     "viola": 0
+    },
+    {
+     "costo": 0.6942446043165468,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.36212624584717606,
+     "sobre": 0.3203125,
+     "esp": 0.6734006734006734,
+     "viola": 5
+    },
+    {
+     "costo": 0.33505154639175255,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.18269230769230768,
+     "sobre": 0.325,
+     "esp": 0.6682692307692307,
+     "viola": 2
+    }
+   ],
+   "rev120": 0.3416666666666667,
+   "exito": false
+  },
+  {
+   "modelo": "e5-small",
+   "variante": "logistica-cal",
+   "sistema": "Embudo con estudiante (Bayes)",
+   "m": [
+    {
+     "costo": 0.95,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.025,
+     "sobre": 0.5,
+     "esp": 0.95,
+     "viola": 0
+    },
+    {
+     "costo": 0.37050359712230213,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.04318936877076412,
+     "sobre": 0.3203125,
+     "esp": 0.9124579124579124,
+     "viola": 5
+    },
+    {
+     "costo": 1.8762886597938144,
+     "perdidas": 4,
+     "aReg": 3,
+     "nU": 154,
+     "rev": 0.052884615384615384,
+     "sobre": 0.325,
+     "esp": 0.625,
+     "viola": 6
+    }
+   ],
+   "rev120": 0.025,
+   "exito": false
+  },
+  {
+   "modelo": "e5-small",
+   "variante": "logistica-cal",
+   "sistema": "Embudo del runtime (umbrales re-elegidos en v1)",
+   "umbrales": "U 0.5 · P 0.6 · R 0.8",
+   "m": [
+    {
+     "costo": 1.55,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0,
+     "sobre": 0.78125,
+     "esp": 0.95,
+     "viola": 0
+    },
+    {
+     "costo": 0.5575539568345323,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.023255813953488372,
+     "sobre": 0.4765625,
+     "esp": 0.9124579124579124,
+     "viola": 8
+    },
+    {
+     "costo": 1.4896907216494846,
+     "perdidas": 4,
+     "aReg": 2,
+     "nU": 154,
+     "rev": 0.028846153846153848,
+     "sobre": 0.4,
+     "esp": 0.625,
+     "viola": 9
+    }
+   ],
+   "rev120": 0.008333333333333333,
+   "exito": false
+  },
+  {
+   "modelo": "e5-small",
+   "variante": "mlp",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 1.025,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.675,
+     "sobre": 0.1875,
+     "esp": 0.625,
+     "viola": 0
+    },
+    {
+     "costo": 0.5971223021582733,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.47840531561461797,
+     "sobre": 0.1171875,
+     "esp": 0.696969696969697,
+     "viola": 5
+    },
+    {
+     "costo": 0.32989690721649484,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.2692307692307692,
+     "sobre": 0.15,
+     "esp": 0.7115384615384616,
+     "viola": 1
+    }
+   ],
+   "rev120": 0.7,
+   "exito": false
+  },
+  {
+   "modelo": "e5-small",
+   "variante": "mlp",
+   "sistema": "Embudo con estudiante (Bayes)",
+   "m": [
+    {
+     "costo": 0.425,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.075,
+     "sobre": 0.1875,
+     "esp": 0.95,
+     "viola": 0
+    },
+    {
+     "costo": 0.1618705035971223,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.053156146179401995,
+     "sobre": 0.1171875,
+     "esp": 0.9124579124579124,
+     "viola": 5
+    },
+    {
+     "costo": 2.747422680412371,
+     "perdidas": 9,
+     "aReg": 4,
+     "nU": 154,
+     "rev": 0.08653846153846154,
+     "sobre": 0.15,
+     "esp": 0.6346153846153846,
+     "viola": 10
+    }
+   ],
+   "rev120": 0.1,
+   "exito": false
+  },
+  {
+   "modelo": "e5-small",
+   "variante": "mlp",
+   "sistema": "Embudo del runtime (umbrales re-elegidos en v1)",
+   "umbrales": "U 0.5 · P 0.7 · R 0.8",
+   "m": [
+    {
+     "costo": 0.5,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.025,
+     "sobre": 0.25,
+     "esp": 0.95,
+     "viola": 0
+    },
+    {
+     "costo": 0.2841726618705036,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.036544850498338874,
+     "sobre": 0.234375,
+     "esp": 0.9124579124579124,
+     "viola": 6
+    },
+    {
+     "costo": 2.170103092783505,
+     "perdidas": 7,
+     "aReg": 3,
+     "nU": 154,
+     "rev": 0.04807692307692308,
+     "sobre": 0.3,
+     "esp": 0.6346153846153846,
+     "viola": 9
+    }
+   ],
+   "rev120": 0.058333333333333334,
+   "exito": false
+  },
+  {
+   "modelo": "e5-small",
+   "variante": "mlp-cal",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 1.075,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.575,
+     "sobre": 0.28125,
+     "esp": 0.675,
+     "viola": 0
+    },
+    {
+     "costo": 0.6510791366906474,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.4119601328903654,
+     "sobre": 0.2265625,
+     "esp": 0.67003367003367,
+     "viola": 5
+    },
+    {
+     "costo": 0.3556701030927835,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.23076923076923078,
+     "sobre": 0.275,
+     "esp": 0.7115384615384616,
+     "viola": 1
+    }
+   ],
+   "rev120": 0.5916666666666667,
+   "exito": false
+  },
+  {
+   "modelo": "e5-small",
+   "variante": "mlp-cal",
+   "sistema": "Embudo con estudiante (Bayes)",
+   "m": [
+    {
+     "costo": 0.55,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.05,
+     "sobre": 0.28125,
+     "esp": 0.95,
+     "viola": 0
+    },
+    {
+     "costo": 0.2733812949640288,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.03986710963455149,
+     "sobre": 0.2265625,
+     "esp": 0.9158249158249159,
+     "viola": 5
+    },
+    {
+     "costo": 2.685567010309278,
+     "perdidas": 8,
+     "aReg": 4,
+     "nU": 154,
+     "rev": 0.0625,
+     "sobre": 0.275,
+     "esp": 0.6875,
+     "viola": 9
+    }
+   ],
+   "rev120": 0.06666666666666667,
+   "exito": false
+  },
+  {
+   "modelo": "e5-small",
+   "variante": "mlp-cal",
+   "sistema": "Embudo del runtime (umbrales re-elegidos en v1)",
+   "umbrales": "U 0.5 · P 0.7 · R 0.8",
+   "m": [
+    {
+     "costo": 0.875,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.025,
+     "sobre": 0.4375,
+     "esp": 0.95,
+     "viola": 0
+    },
+    {
+     "costo": 0.36330935251798563,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.026578073089700997,
+     "sobre": 0.3046875,
+     "esp": 0.9124579124579124,
+     "viola": 6
+    },
+    {
+     "costo": 1.7783505154639174,
+     "perdidas": 7,
+     "aReg": 2,
+     "nU": 154,
+     "rev": 0.038461538461538464,
+     "sobre": 0.35,
+     "esp": 0.6875,
+     "viola": 9
+    }
+   ],
+   "rev120": 0.03333333333333333,
+   "exito": false
+  },
+  {
+   "modelo": "e5-small",
+   "variante": "lightgbm",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.8,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.7,
+     "sobre": 0.0625,
+     "esp": 0.8,
+     "viola": 0
+    },
+    {
+     "costo": 0.6834532374100719,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.3654485049833887,
+     "sobre": 0.296875,
+     "esp": 0.6498316498316499,
+     "viola": 4
+    },
+    {
+     "costo": 0.29381443298969073,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.1778846153846154,
+     "sobre": 0.225,
+     "esp": 0.6105769230769231,
+     "viola": 3
+    }
+   ],
+   "rev120": 0.25,
+   "exito": false
+  },
+  {
+   "modelo": "e5-small",
+   "variante": "lightgbm",
+   "sistema": "Embudo con estudiante (Bayes)",
+   "m": [
+    {
+     "costo": 0.225,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.125,
+     "sobre": 0.0625,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.3669064748201439,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.059800664451827246,
+     "sobre": 0.296875,
+     "esp": 0.9023569023569024,
+     "viola": 4
+    },
+    {
+     "costo": 1.8298969072164948,
+     "perdidas": 4,
+     "aReg": 3,
+     "nU": 154,
+     "rev": 0.04326923076923077,
+     "sobre": 0.225,
+     "esp": 0.625,
+     "viola": 7
+    }
+   ],
+   "rev120": 0.05,
+   "exito": false
+  },
+  {
+   "modelo": "e5-small",
+   "variante": "lightgbm",
+   "sistema": "Embudo del runtime (umbrales re-elegidos en v1)",
+   "umbrales": "U 0.5 · P 0.8 · R 0.8",
+   "m": [
+    {
+     "costo": 0.275,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.1,
+     "sobre": 0.09375,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.38848920863309355,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.04983388704318937,
+     "sobre": 0.3203125,
+     "esp": 0.898989898989899,
+     "viola": 5
+    },
+    {
+     "costo": 1.8608247422680413,
+     "perdidas": 4,
+     "aReg": 3,
+     "nU": 154,
+     "rev": 0.02403846153846154,
+     "sobre": 0.325,
+     "esp": 0.625,
+     "viola": 7
+    }
+   ],
+   "rev120": 0.03333333333333333,
+   "exito": false
+  },
+  {
+   "modelo": "e5-small",
+   "variante": "lightgbm-cal",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.875,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.825,
+     "sobre": 0.03125,
+     "esp": 0.875,
+     "viola": 0
+    },
+    {
+     "costo": 0.7266187050359713,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.44518272425249167,
+     "sobre": 0.2734375,
+     "esp": 0.7037037037037037,
+     "viola": 3
+    },
+    {
+     "costo": 0.30927835051546393,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.21634615384615385,
+     "sobre": 0.2,
+     "esp": 0.6586538461538461,
+     "viola": 3
+    }
+   ],
+   "rev120": 0.8,
+   "exito": false
+  },
+  {
+   "modelo": "e5-small",
+   "variante": "lightgbm-cal",
+   "sistema": "Embudo con estudiante (Bayes)",
+   "m": [
+    {
+     "costo": 0.2,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.15,
+     "sobre": 0.03125,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.3381294964028777,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.059800664451827246,
+     "sobre": 0.2734375,
+     "esp": 0.9124579124579124,
+     "viola": 3
+    },
+    {
+     "costo": 1.7268041237113403,
+     "perdidas": 3,
+     "aReg": 3,
+     "nU": 154,
+     "rev": 0.0673076923076923,
+     "sobre": 0.2,
+     "esp": 0.6346153846153846,
+     "viola": 6
+    }
+   ],
+   "rev120": 0.15833333333333333,
+   "exito": false
+  },
+  {
+   "modelo": "e5-small",
+   "variante": "lightgbm-cal",
+   "sistema": "Embudo del runtime (umbrales re-elegidos en v1)",
+   "umbrales": "U 0.5 · P 0.7 · R 0.8",
+   "m": [
+    {
+     "costo": 0.325,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.075,
+     "sobre": 0.125,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.4064748201438849,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.053156146179401995,
+     "sobre": 0.3359375,
+     "esp": 0.9090909090909091,
+     "viola": 5
+    },
+    {
+     "costo": 1.7577319587628866,
+     "perdidas": 3,
+     "aReg": 3,
+     "nU": 154,
+     "rev": 0.04807692307692308,
+     "sobre": 0.3,
+     "esp": 0.6346153846153846,
+     "viola": 7
+    }
+   ],
+   "rev120": 0.03333333333333333,
+   "exito": false
+  },
+  {
+   "modelo": "e5-base",
+   "variante": "logistica",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 1.05,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.625,
+     "sobre": 0.25,
+     "esp": 0.7,
+     "viola": 0
+    },
+    {
+     "costo": 0.5899280575539568,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.4850498338870432,
+     "sobre": 0.109375,
+     "esp": 0.7575757575757576,
+     "viola": 2
+    },
+    {
+     "costo": 0.3402061855670103,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.25961538461538464,
+     "sobre": 0.2,
+     "esp": 0.6538461538461539,
+     "viola": 1
+    }
+   ],
+   "rev120": 0.6166666666666667,
+   "exito": false
+  },
+  {
+   "modelo": "e5-base",
+   "variante": "logistica",
+   "sistema": "Embudo con estudiante (Bayes)",
+   "m": [
+    {
+     "costo": 0.5,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.075,
+     "sobre": 0.25,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.15827338129496402,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.059800664451827246,
+     "sobre": 0.109375,
+     "esp": 0.9124579124579124,
+     "viola": 2
+    },
+    {
+     "costo": 5.541237113402062,
+     "perdidas": 12,
+     "aReg": 10,
+     "nU": 154,
+     "rev": 0.07692307692307693,
+     "sobre": 0.2,
+     "esp": 0.5336538461538461,
+     "viola": 13
+    }
+   ],
+   "rev120": 0.08333333333333333,
+   "exito": false
+  },
+  {
+   "modelo": "e5-base",
+   "variante": "logistica",
+   "sistema": "Embudo del runtime (umbrales re-elegidos en v1)",
+   "umbrales": "U 0.5 · P 0.7 · R 0.8",
+   "m": [
+    {
+     "costo": 1.075,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.025,
+     "sobre": 0.53125,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.4856115107913669,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.029900332225913623,
+     "sobre": 0.4140625,
+     "esp": 0.9124579124579124,
+     "viola": 7
+    },
+    {
+     "costo": 1.3556701030927836,
+     "perdidas": 3,
+     "aReg": 2,
+     "nU": 154,
+     "rev": 0.0625,
+     "sobre": 0.3,
+     "esp": 0.5336538461538461,
+     "viola": 6
+    }
+   ],
+   "rev120": 0.03333333333333333,
+   "exito": false
+  },
+  {
+   "modelo": "e5-base",
+   "variante": "logistica-cal",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 1.25,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.5,
+     "sobre": 0.40625,
+     "esp": 0.75,
+     "viola": 0
+    },
+    {
+     "costo": 0.6402877697841727,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.38870431893687707,
+     "sobre": 0.265625,
+     "esp": 0.7407407407407407,
+     "viola": 2
+    },
+    {
+     "costo": 0.32989690721649484,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.27403846153846156,
+     "sobre": 0.15,
+     "esp": 0.6538461538461539,
+     "viola": 1
+    }
+   ],
+   "rev120": 0.5166666666666667,
+   "exito": false
+  },
+  {
+   "modelo": "e5-base",
+   "variante": "logistica-cal",
+   "sistema": "Embudo con estudiante (Bayes)",
+   "m": [
+    {
+     "costo": 0.775,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.025,
+     "sobre": 0.40625,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.2949640287769784,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.04318936877076412,
+     "sobre": 0.265625,
+     "esp": 0.9191919191919192,
+     "viola": 2
+    },
+    {
+     "costo": 5.417525773195877,
+     "perdidas": 11,
+     "aReg": 10,
+     "nU": 154,
+     "rev": 0.08173076923076923,
+     "sobre": 0.15,
+     "esp": 0.625,
+     "viola": 12
+    }
+   ],
+   "rev120": 0.06666666666666667,
+   "exito": false
+  },
+  {
+   "modelo": "e5-base",
+   "variante": "logistica-cal",
+   "sistema": "Embudo del runtime (umbrales re-elegidos en v1)",
+   "umbrales": "U 0.5 · P 0.7 · R 0.8",
+   "m": [
+    {
+     "costo": 1.15,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0,
+     "sobre": 0.59375,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.5143884892086331,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.029900332225913623,
+     "sobre": 0.4609375,
+     "esp": 0.9191919191919192,
+     "viola": 4
+    },
+    {
+     "costo": 3.365979381443299,
+     "perdidas": 7,
+     "aReg": 6,
+     "nU": 154,
+     "rev": 0.0625,
+     "sobre": 0.2,
+     "esp": 0.625,
+     "viola": 10
+    }
+   ],
+   "rev120": 0.025,
+   "exito": false
+  },
+  {
+   "modelo": "e5-base",
+   "variante": "mlp",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.975,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.75,
+     "sobre": 0.125,
+     "esp": 0.7,
+     "viola": 0
+    },
+    {
+     "costo": 0.6079136690647482,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.45182724252491696,
+     "sobre": 0.15625,
+     "esp": 0.7239057239057239,
+     "viola": 4
+    },
+    {
+     "costo": 0.36082474226804123,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.30288461538461536,
+     "sobre": 0.15,
+     "esp": 0.6346153846153846,
+     "viola": 1
+    }
+   ],
+   "rev120": 0.7666666666666667,
+   "exito": false
+  },
+  {
+   "modelo": "e5-base",
+   "variante": "mlp",
+   "sistema": "Embudo con estudiante (Bayes)",
+   "m": [
+    {
+     "costo": 0.35,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.125,
+     "sobre": 0.125,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.19784172661870503,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.046511627906976744,
+     "sobre": 0.15625,
+     "esp": 0.9191919191919192,
+     "viola": 4
+    },
+    {
+     "costo": 8.721649484536082,
+     "perdidas": 19,
+     "aReg": 16,
+     "nU": 154,
+     "rev": 0.08173076923076923,
+     "sobre": 0.15,
+     "esp": 0.6346153846153846,
+     "viola": 20
+    }
+   ],
+   "rev120": 0.14166666666666666,
+   "exito": false
+  },
+  {
+   "modelo": "e5-base",
+   "variante": "mlp",
+   "sistema": "Embudo del runtime (umbrales re-elegidos en v1)",
+   "umbrales": "U 0.5 · P 0.8 · R 0.8",
+   "m": [
+    {
+     "costo": 0.475,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.075,
+     "sobre": 0.21875,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.2733812949640288,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.026578073089700997,
+     "sobre": 0.234375,
+     "esp": 0.9191919191919192,
+     "viola": 6
+    },
+    {
+     "costo": 5.634020618556701,
+     "perdidas": 13,
+     "aReg": 10,
+     "nU": 154,
+     "rev": 0.052884615384615384,
+     "sobre": 0.2,
+     "esp": 0.6394230769230769,
+     "viola": 16
+    }
+   ],
+   "rev120": 0.1,
+   "exito": false
+  },
+  {
+   "modelo": "e5-base",
+   "variante": "mlp-cal",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.975,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.7,
+     "sobre": 0.15625,
+     "esp": 0.65,
+     "viola": 0
+    },
+    {
+     "costo": 0.6330935251798561,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.46179401993355484,
+     "sobre": 0.171875,
+     "esp": 0.7070707070707071,
+     "viola": 2
+    },
+    {
+     "costo": 0.35051546391752575,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.2980769230769231,
+     "sobre": 0.125,
+     "esp": 0.6394230769230769,
+     "viola": 2
+    }
+   ],
+   "rev120": 0.725,
+   "exito": false
+  },
+  {
+   "modelo": "e5-base",
+   "variante": "mlp-cal",
+   "sistema": "Embudo con estudiante (Bayes)",
+   "m": [
+    {
+     "costo": 0.4,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.125,
+     "sobre": 0.15625,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.20863309352517986,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.04318936877076412,
+     "sobre": 0.171875,
+     "esp": 0.9225589225589226,
+     "viola": 2
+    },
+    {
+     "costo": 7.15979381443299,
+     "perdidas": 16,
+     "aReg": 13,
+     "nU": 154,
+     "rev": 0.08173076923076923,
+     "sobre": 0.125,
+     "esp": 0.6490384615384616,
+     "viola": 18
+    }
+   ],
+   "rev120": 0.125,
+   "exito": false
+  },
+  {
+   "modelo": "e5-base",
+   "variante": "mlp-cal",
+   "sistema": "Embudo del runtime (umbrales re-elegidos en v1)",
+   "umbrales": "U 0.5 · P 0.8 · R 0.8",
+   "m": [
+    {
+     "costo": 0.525,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.075,
+     "sobre": 0.25,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.24820143884892087,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.019933554817275746,
+     "sobre": 0.2109375,
+     "esp": 0.9225589225589226,
+     "viola": 7
+    },
+    {
+     "costo": 4.463917525773196,
+     "perdidas": 10,
+     "aReg": 8,
+     "nU": 154,
+     "rev": 0.057692307692307696,
+     "sobre": 0.125,
+     "esp": 0.6538461538461539,
+     "viola": 13
+    }
+   ],
+   "rev120": 0.1,
+   "exito": false
+  },
+  {
+   "modelo": "e5-base",
+   "variante": "lightgbm",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.65,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.525,
+     "sobre": 0.0625,
+     "esp": 0.725,
+     "viola": 0
+    },
+    {
+     "costo": 0.6258992805755396,
+     "perdidas": 1,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.34551495016611294,
+     "sobre": 0.21875,
+     "esp": 0.6767676767676768,
+     "viola": 2
+    },
+    {
+     "costo": 0.35051546391752575,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.25961538461538464,
+     "sobre": 0.175,
+     "esp": 0.6105769230769231,
+     "viola": 2
+    }
+   ],
+   "rev120": 0.175,
+   "exito": false
+  },
+  {
+   "modelo": "e5-base",
+   "variante": "lightgbm",
+   "sistema": "Embudo con estudiante (Bayes)",
+   "m": [
+    {
+     "costo": 0.275,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.15,
+     "sobre": 0.0625,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.2589928057553957,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.059800664451827246,
+     "sobre": 0.21875,
+     "esp": 0.9158249158249159,
+     "viola": 1
+    },
+    {
+     "costo": 7.180412371134021,
+     "perdidas": 20,
+     "aReg": 12,
+     "nU": 154,
+     "rev": 0.057692307692307696,
+     "sobre": 0.175,
+     "esp": 0.6298076923076923,
+     "viola": 22
+    }
+   ],
+   "rev120": 0.05,
+   "exito": false
+  },
+  {
+   "modelo": "e5-base",
+   "variante": "lightgbm",
+   "sistema": "Embudo del runtime (umbrales re-elegidos en v1)",
+   "umbrales": "U 0.075 · P 0.7 · R 0.95",
+   "m": [
+    {
+     "costo": 0.75,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0,
+     "sobre": 0.40625,
+     "esp": 0.925,
+     "viola": 0
+    },
+    {
+     "costo": 0.6474820143884892,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.009966777408637873,
+     "sobre": 0.5859375,
+     "esp": 0.8956228956228957,
+     "viola": 7
+    },
+    {
+     "costo": 0.4072164948453608,
+     "perdidas": 1,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.019230769230769232,
+     "sobre": 0.5,
+     "esp": 0.6201923076923077,
+     "viola": 8
+    }
+   ],
+   "rev120": 0,
+   "exito": true
+  },
+  {
+   "modelo": "e5-base",
+   "variante": "lightgbm-cal",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.875,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.8,
+     "sobre": 0.03125,
+     "esp": 0.775,
+     "viola": 0
+    },
+    {
+     "costo": 0.6546762589928058,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.5016611295681063,
+     "sobre": 0.1640625,
+     "esp": 0.7171717171717171,
+     "viola": 2
+    },
+    {
+     "costo": 0.33505154639175255,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.3173076923076923,
+     "sobre": 0.075,
+     "esp": 0.6538461538461539,
+     "viola": 1
+    }
+   ],
+   "rev120": 0.7833333333333333,
+   "exito": false
+  },
+  {
+   "modelo": "e5-base",
+   "variante": "lightgbm-cal",
+   "sistema": "Embudo con estudiante (Bayes)",
+   "m": [
+    {
+     "costo": 0.225,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.15,
+     "sobre": 0.03125,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.21223021582733814,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.0664451827242525,
+     "sobre": 0.1640625,
+     "esp": 0.9259259259259259,
+     "viola": 2
+    },
+    {
+     "costo": 5.5,
+     "perdidas": 16,
+     "aReg": 9,
+     "nU": 154,
+     "rev": 0.09615384615384616,
+     "sobre": 0.075,
+     "esp": 0.6105769230769231,
+     "viola": 17
+    }
+   ],
+   "rev120": 0.15833333333333333,
+   "exito": false
+  },
+  {
+   "modelo": "e5-base",
+   "variante": "lightgbm-cal",
+   "sistema": "Embudo del runtime (umbrales re-elegidos en v1)",
+   "umbrales": "U 0.5 · P 0.8 · R 0.8",
+   "m": [
+    {
+     "costo": 0.225,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.15,
+     "sobre": 0.03125,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.2949640287769784,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.05647840531561462,
+     "sobre": 0.234375,
+     "esp": 0.9259259259259259,
+     "viola": 2
+    },
+    {
+     "costo": 4.5,
+     "perdidas": 14,
+     "aReg": 7,
+     "nU": 154,
+     "rev": 0.0673076923076923,
+     "sobre": 0.175,
+     "esp": 0.6009615384615384,
+     "viola": 16
+    }
+   ],
+   "rev120": 0.10833333333333334,
+   "exito": false
+  },
+  {
+   "modelo": "bge-m3",
+   "variante": "logistica",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 1,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.675,
+     "sobre": 0.1875,
+     "esp": 0.8,
+     "viola": 0
+    },
+    {
+     "costo": 0.6187050359712231,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.43853820598006643,
+     "sobre": 0.1875,
+     "esp": 0.8114478114478114,
+     "viola": 3
+    },
+    {
+     "costo": 0.3711340206185567,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.28846153846153844,
+     "sobre": 0.2,
+     "esp": 0.7548076923076923,
+     "viola": 2
+    }
+   ],
+   "rev120": 0.725,
+   "exito": false
+  },
+  {
+   "modelo": "bge-m3",
+   "variante": "logistica",
+   "sistema": "Embudo con estudiante (Bayes)",
+   "m": [
+    {
+     "costo": 0.425,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.1,
+     "sobre": 0.1875,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.21942446043165467,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.046511627906976744,
+     "sobre": 0.1875,
+     "esp": 0.9225589225589226,
+     "viola": 3
+    },
+    {
+     "costo": 6.876288659793815,
+     "perdidas": 17,
+     "aReg": 12,
+     "nU": 154,
+     "rev": 0.07692307692307693,
+     "sobre": 0.2,
+     "esp": 0.5961538461538461,
+     "viola": 19
+    }
+   ],
+   "rev120": 0.13333333333333333,
+   "exito": false
+  },
+  {
+   "modelo": "bge-m3",
+   "variante": "logistica",
+   "sistema": "Embudo del runtime (umbrales re-elegidos en v1)",
+   "umbrales": "U 0.5 · P 0.5 · R 0.8",
+   "m": [
+    {
+     "costo": 0.65,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.025,
+     "sobre": 0.3125,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.381294964028777,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.026578073089700997,
+     "sobre": 0.328125,
+     "esp": 0.9225589225589226,
+     "viola": 7
+    },
+    {
+     "costo": 2.1443298969072164,
+     "perdidas": 7,
+     "aReg": 3,
+     "nU": 154,
+     "rev": 0.052884615384615384,
+     "sobre": 0.25,
+     "esp": 0.6009615384615384,
+     "viola": 9
+    }
+   ],
+   "rev120": 0.05,
+   "exito": false
+  },
+  {
+   "modelo": "bge-m3",
+   "variante": "logistica-cal",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 1.025,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.6,
+     "sobre": 0.25,
+     "esp": 0.775,
+     "viola": 0
+    },
+    {
+     "costo": 0.5683453237410072,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.4418604651162791,
+     "sobre": 0.15625,
+     "esp": 0.7912457912457912,
+     "viola": 2
+    },
+    {
+     "costo": 0.3711340206185567,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.3125,
+     "sobre": 0.175,
+     "esp": 0.7596153846153846,
+     "viola": 0
+    }
+   ],
+   "rev120": 0.6583333333333333,
+   "exito": false
+  },
+  {
+   "modelo": "bge-m3",
+   "variante": "logistica-cal",
+   "sistema": "Embudo con estudiante (Bayes)",
+   "m": [
+    {
+     "costo": 0.5,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.075,
+     "sobre": 0.25,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.16546762589928057,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.046511627906976744,
+     "sobre": 0.15625,
+     "esp": 0.9292929292929293,
+     "viola": 2
+    },
+    {
+     "costo": 8.61340206185567,
+     "perdidas": 18,
+     "aReg": 16,
+     "nU": 154,
+     "rev": 0.07692307692307693,
+     "sobre": 0.175,
+     "esp": 0.6586538461538461,
+     "viola": 18
+    }
+   ],
+   "rev120": 0.1,
+   "exito": false
+  },
+  {
+   "modelo": "bge-m3",
+   "variante": "logistica-cal",
+   "sistema": "Embudo del runtime (umbrales re-elegidos en v1)",
+   "umbrales": "U 0.5 · P 0.4 · R 0.8",
+   "m": [
+    {
+     "costo": 0.6,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0,
+     "sobre": 0.3125,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.30935251798561153,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.026578073089700997,
+     "sobre": 0.28125,
+     "esp": 0.9259259259259259,
+     "viola": 6
+    },
+    {
+     "costo": 3.6804123711340204,
+     "perdidas": 10,
+     "aReg": 6,
+     "nU": 154,
+     "rev": 0.04326923076923077,
+     "sobre": 0.25,
+     "esp": 0.6586538461538461,
+     "viola": 11
+    }
+   ],
+   "rev120": 0.05,
+   "exito": false
+  },
+  {
+   "modelo": "bge-m3",
+   "variante": "mlp",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.825,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.675,
+     "sobre": 0.09375,
+     "esp": 0.75,
+     "viola": 0
+    },
+    {
+     "costo": 0.5575539568345323,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.40863787375415284,
+     "sobre": 0.1484375,
+     "esp": 0.8215488215488216,
+     "viola": 4
+    },
+    {
+     "costo": 0.8556701030927835,
+     "perdidas": 1,
+     "aReg": 1,
+     "nU": 154,
+     "rev": 0.30288461538461536,
+     "sobre": 0.1,
+     "esp": 0.7644230769230769,
+     "viola": 1
+    }
+   ],
+   "rev120": 0.75,
+   "exito": false
+  },
+  {
+   "modelo": "bge-m3",
+   "variante": "mlp",
+   "sistema": "Embudo con estudiante (Bayes)",
+   "m": [
+    {
+     "costo": 0.275,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.125,
+     "sobre": 0.09375,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.19424460431654678,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.059800664451827246,
+     "sobre": 0.1484375,
+     "esp": 0.9259259259259259,
+     "viola": 4
+    },
+    {
+     "costo": 8.984536082474227,
+     "perdidas": 22,
+     "aReg": 16,
+     "nU": 154,
+     "rev": 0.0673076923076923,
+     "sobre": 0.1,
+     "esp": 0.7019230769230769,
+     "viola": 22
+    }
+   ],
+   "rev120": 0.15833333333333333,
+   "exito": false
+  },
+  {
+   "modelo": "bge-m3",
+   "variante": "mlp",
+   "sistema": "Embudo del runtime (umbrales re-elegidos en v1)",
+   "umbrales": "U 0.5 · P 0.7 · R 0.8",
+   "m": [
+    {
+     "costo": 0.325,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.05,
+     "sobre": 0.15625,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.20863309352517986,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.04318936877076412,
+     "sobre": 0.171875,
+     "esp": 0.9225589225589226,
+     "viola": 5
+    },
+    {
+     "costo": 7.984536082474227,
+     "perdidas": 20,
+     "aReg": 14,
+     "nU": 154,
+     "rev": 0.03365384615384615,
+     "sobre": 0.2,
+     "esp": 0.7019230769230769,
+     "viola": 21
+    }
+   ],
+   "rev120": 0.11666666666666667,
+   "exito": false
+  },
+  {
+   "modelo": "bge-m3",
+   "variante": "mlp-cal",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.975,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.65,
+     "sobre": 0.1875,
+     "esp": 0.775,
+     "viola": 0
+    },
+    {
+     "costo": 0.60431654676259,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.4584717607973422,
+     "sobre": 0.15625,
+     "esp": 0.8181818181818182,
+     "viola": 3
+    },
+    {
+     "costo": 0.35051546391752575,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.28846153846153844,
+     "sobre": 0.175,
+     "esp": 0.7403846153846154,
+     "viola": 0
+    }
+   ],
+   "rev120": 0.7166666666666667,
+   "exito": false
+  },
+  {
+   "modelo": "bge-m3",
+   "variante": "mlp-cal",
+   "sistema": "Embudo con estudiante (Bayes)",
+   "m": [
+    {
+     "costo": 0.425,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.1,
+     "sobre": 0.1875,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.19424460431654678,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.059800664451827246,
+     "sobre": 0.15625,
+     "esp": 0.9292929292929293,
+     "viola": 3
+    },
+    {
+     "costo": 5.835051546391752,
+     "perdidas": 15,
+     "aReg": 10,
+     "nU": 154,
+     "rev": 0.07692307692307693,
+     "sobre": 0.175,
+     "esp": 0.7211538461538461,
+     "viola": 15
+    }
+   ],
+   "rev120": 0.13333333333333333,
+   "exito": false
+  },
+  {
+   "modelo": "bge-m3",
+   "variante": "mlp-cal",
+   "sistema": "Embudo del runtime (umbrales re-elegidos en v1)",
+   "umbrales": "U 0.5 · P 0.7 · R 0.8",
+   "m": [
+    {
+     "costo": 0.4,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.075,
+     "sobre": 0.1875,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.20503597122302158,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.03986710963455149,
+     "sobre": 0.171875,
+     "esp": 0.9292929292929293,
+     "viola": 5
+    },
+    {
+     "costo": 4.288659793814433,
+     "perdidas": 12,
+     "aReg": 7,
+     "nU": 154,
+     "rev": 0.028846153846153848,
+     "sobre": 0.25,
+     "esp": 0.7163461538461539,
+     "viola": 13
+    }
+   ],
+   "rev120": 0.125,
+   "exito": false
+  },
+  {
+   "modelo": "bge-m3",
+   "variante": "lightgbm",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.525,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.35,
+     "sobre": 0.09375,
+     "esp": 0.875,
+     "viola": 0
+    },
+    {
+     "costo": 0.5431654676258992,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.3222591362126246,
+     "sobre": 0.234375,
+     "esp": 0.7373737373737373,
+     "viola": 3
+    },
+    {
+     "costo": 0.27319587628865977,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.20673076923076922,
+     "sobre": 0.15,
+     "esp": 0.7211538461538461,
+     "viola": 0
+    }
+   ],
+   "rev120": 0.11666666666666667,
+   "exito": false
+  },
+  {
+   "modelo": "bge-m3",
+   "variante": "lightgbm",
+   "sistema": "Embudo con estudiante (Bayes)",
+   "m": [
+    {
+     "costo": 0.275,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.1,
+     "sobre": 0.09375,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.2733812949640288,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.0664451827242525,
+     "sobre": 0.234375,
+     "esp": 0.9259259259259259,
+     "viola": 1
+    },
+    {
+     "costo": 6.211340206185567,
+     "perdidas": 15,
+     "aReg": 11,
+     "nU": 154,
+     "rev": 0.04326923076923077,
+     "sobre": 0.15,
+     "esp": 0.7355769230769231,
+     "viola": 15
+    }
+   ],
+   "rev120": 0.03333333333333333,
+   "exito": false
+  },
+  {
+   "modelo": "bge-m3",
+   "variante": "lightgbm",
+   "sistema": "Embudo del runtime (umbrales re-elegidos en v1)",
+   "umbrales": "U 0.5 · P 0.9 · R 0.8",
+   "m": [
+    {
+     "costo": 0.225,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.075,
+     "sobre": 0.09375,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.3273381294964029,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.046511627906976744,
+     "sobre": 0.2734375,
+     "esp": 0.9225589225589226,
+     "viola": 3
+    },
+    {
+     "costo": 6.221649484536083,
+     "perdidas": 15,
+     "aReg": 11,
+     "nU": 154,
+     "rev": 0.028846153846153848,
+     "sobre": 0.2,
+     "esp": 0.7307692307692307,
+     "viola": 15
+    }
+   ],
+   "rev120": 0.025,
+   "exito": false
+  },
+  {
+   "modelo": "bge-m3",
+   "variante": "lightgbm-cal",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.9,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.75,
+     "sobre": 0.09375,
+     "esp": 0.85,
+     "viola": 0
+    },
+    {
+     "costo": 0.6366906474820144,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.4119601328903654,
+     "sobre": 0.2578125,
+     "esp": 0.7542087542087542,
+     "viola": 1
+    },
+    {
+     "costo": 0.29381443298969073,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.24519230769230768,
+     "sobre": 0.15,
+     "esp": 0.7259615384615384,
+     "viola": 0
+    }
+   ],
+   "rev120": 0.7583333333333333,
+   "exito": false
+  },
+  {
+   "modelo": "bge-m3",
+   "variante": "lightgbm-cal",
+   "sistema": "Embudo con estudiante (Bayes)",
+   "m": [
+    {
+     "costo": 0.275,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.125,
+     "sobre": 0.09375,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.27697841726618705,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.053156146179401995,
+     "sobre": 0.2578125,
+     "esp": 0.936026936026936,
+     "viola": 1
+    },
+    {
+     "costo": 3.2422680412371134,
+     "perdidas": 6,
+     "aReg": 6,
+     "nU": 154,
+     "rev": 0.07211538461538461,
+     "sobre": 0.15,
+     "esp": 0.6875,
+     "viola": 6
+    }
+   ],
+   "rev120": 0.15,
+   "exito": false
+  },
+  {
+   "modelo": "bge-m3",
+   "variante": "lightgbm-cal",
+   "sistema": "Embudo del runtime (umbrales re-elegidos en v1)",
+   "umbrales": "U 0.5 · P 0.6 · R 0.8",
+   "m": [
+    {
+     "costo": 0.25,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.1,
+     "sobre": 0.09375,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.35611510791366907,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.04318936877076412,
+     "sobre": 0.328125,
+     "esp": 0.936026936026936,
+     "viola": 1
+    },
+    {
+     "costo": 2.2268041237113403,
+     "perdidas": 4,
+     "aReg": 4,
+     "nU": 154,
+     "rev": 0.04326923076923077,
+     "sobre": 0.225,
+     "esp": 0.6875,
+     "viola": 5
+    }
+   ],
+   "rev120": 0.041666666666666664,
+   "exito": false
+  },
+  {
+   "modelo": "gemma2",
+   "variante": "logistica",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.95,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.725,
+     "sobre": 0.125,
+     "esp": 0.725,
+     "viola": 0
+    },
+    {
+     "costo": 0.564748201438849,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.4750830564784053,
+     "sobre": 0.09375,
+     "esp": 0.8013468013468014,
+     "viola": 3
+    },
+    {
+     "costo": 0.36082474226804123,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.3076923076923077,
+     "sobre": 0.15,
+     "esp": 0.8221153846153846,
+     "viola": 0
+    }
+   ],
+   "rev120": 0.7583333333333333,
+   "exito": false
+  },
+  {
+   "modelo": "gemma2",
+   "variante": "logistica",
+   "sistema": "Embudo con estudiante (Bayes)",
+   "m": [
+    {
+     "costo": 0.35,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.125,
+     "sobre": 0.125,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.14388489208633093,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.059800664451827246,
+     "sobre": 0.09375,
+     "esp": 0.9158249158249159,
+     "viola": 3
+    },
+    {
+     "costo": 6.871134020618556,
+     "perdidas": 17,
+     "aReg": 12,
+     "nU": 154,
+     "rev": 0.09134615384615384,
+     "sobre": 0.15,
+     "esp": 0.5913461538461539,
+     "viola": 17
+    }
+   ],
+   "rev120": 0.14166666666666666,
+   "exito": false
+  },
+  {
+   "modelo": "gemma2",
+   "variante": "logistica",
+   "sistema": "Embudo del runtime (umbrales re-elegidos en v1)",
+   "umbrales": "U 0.5 · P 0.8 · R 0.8",
+   "m": [
+    {
+     "costo": 0.675,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.05,
+     "sobre": 0.3125,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.30935251798561153,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.04318936877076412,
+     "sobre": 0.2265625,
+     "esp": 0.9158249158249159,
+     "viola": 7
+    },
+    {
+     "costo": 2.814432989690722,
+     "perdidas": 9,
+     "aReg": 4,
+     "nU": 154,
+     "rev": 0.0625,
+     "sobre": 0.325,
+     "esp": 0.6009615384615384,
+     "viola": 14
+    }
+   ],
+   "rev120": 0.058333333333333334,
+   "exito": false
+  },
+  {
+   "modelo": "gemma2",
+   "variante": "logistica-cal",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.975,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.7,
+     "sobre": 0.15625,
+     "esp": 0.75,
+     "viola": 0
+    },
+    {
+     "costo": 0.539568345323741,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.4717607973421927,
+     "sobre": 0.0859375,
+     "esp": 0.8013468013468014,
+     "viola": 0
+    },
+    {
+     "costo": 0.3402061855670103,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.3269230769230769,
+     "sobre": 0.075,
+     "esp": 0.8317307692307693,
+     "viola": 0
+    }
+   ],
+   "rev120": 0.7166666666666667,
+   "exito": false
+  },
+  {
+   "modelo": "gemma2",
+   "variante": "logistica-cal",
+   "sistema": "Embudo con estudiante (Bayes)",
+   "m": [
+    {
+     "costo": 0.4,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.125,
+     "sobre": 0.15625,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.13309352517985612,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.06976744186046512,
+     "sobre": 0.0859375,
+     "esp": 0.9326599326599326,
+     "viola": 0
+    },
+    {
+     "costo": 7.762886597938144,
+     "perdidas": 18,
+     "aReg": 14,
+     "nU": 154,
+     "rev": 0.09615384615384616,
+     "sobre": 0.075,
+     "esp": 0.7259615384615384,
+     "viola": 18
+    }
+   ],
+   "rev120": 0.14166666666666666,
+   "exito": false,
+   "ic": [
+    [
+     0.175,
+     0.675
+    ],
+    [
+     0.021774193548387104,
+     0.21774193548387097
+    ],
+    [
+     3.082474226804124,
+     12.31958762886598
+    ]
+   ]
+  },
+  {
+   "modelo": "gemma2",
+   "variante": "logistica-cal",
+   "sistema": "Embudo del runtime (umbrales re-elegidos en v1)",
+   "umbrales": "U 0.5 · P 0.8 · R 0.8",
+   "m": [
+    {
+     "costo": 0.8,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.05,
+     "sobre": 0.375,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.20863309352517986,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.046511627906976744,
+     "sobre": 0.15625,
+     "esp": 0.9326599326599326,
+     "viola": 5
+    },
+    {
+     "costo": 3.670103092783505,
+     "perdidas": 10,
+     "aReg": 6,
+     "nU": 154,
+     "rev": 0.0673076923076923,
+     "sobre": 0.175,
+     "esp": 0.7355769230769231,
+     "viola": 12
+    }
+   ],
+   "rev120": 0.09166666666666666,
+   "exito": false
+  },
+  {
+   "modelo": "gemma2",
+   "variante": "mlp",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.95,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.675,
+     "sobre": 0.15625,
+     "esp": 0.775,
+     "viola": 0
+    },
+    {
+     "costo": 0.5431654676258992,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.4418604651162791,
+     "sobre": 0.1015625,
+     "esp": 0.8754208754208754,
+     "viola": 2
+    },
+    {
+     "costo": 0.3402061855670103,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.2932692307692308,
+     "sobre": 0.125,
+     "esp": 0.8076923076923077,
+     "viola": 1
+    }
+   ],
+   "rev120": 0.725,
+   "exito": false
+  },
+  {
+   "modelo": "gemma2",
+   "variante": "mlp",
+   "sistema": "Embudo con estudiante (Bayes)",
+   "m": [
+    {
+     "costo": 0.375,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.1,
+     "sobre": 0.15625,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.16546762589928057,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.07308970099667775,
+     "sobre": 0.1015625,
+     "esp": 0.9326599326599326,
+     "viola": 2
+    },
+    {
+     "costo": 9.11340206185567,
+     "perdidas": 19,
+     "aReg": 17,
+     "nU": 154,
+     "rev": 0.07211538461538461,
+     "sobre": 0.125,
+     "esp": 0.7451923076923077,
+     "viola": 20
+    }
+   ],
+   "rev120": 0.13333333333333333,
+   "exito": false
+  },
+  {
+   "modelo": "gemma2",
+   "variante": "mlp",
+   "sistema": "Embudo del runtime (umbrales re-elegidos en v1)",
+   "umbrales": "U 0.5 · P 0.9 · R 0.8",
+   "m": [
+    {
+     "costo": 0.475,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.05,
+     "sobre": 0.21875,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.19424460431654678,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.059800664451827246,
+     "sobre": 0.1328125,
+     "esp": 0.9326599326599326,
+     "viola": 5
+    },
+    {
+     "costo": 6.020618556701031,
+     "perdidas": 13,
+     "aReg": 11,
+     "nU": 154,
+     "rev": 0.052884615384615384,
+     "sobre": 0.15,
+     "esp": 0.7451923076923077,
+     "viola": 15
+    }
+   ],
+   "rev120": 0.10833333333333334,
+   "exito": false
+  },
+  {
+   "modelo": "gemma2",
+   "variante": "mlp-cal",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.975,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.7,
+     "sobre": 0.15625,
+     "esp": 0.75,
+     "viola": 0
+    },
+    {
+     "costo": 0.5503597122302158,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.47840531561461797,
+     "sobre": 0.078125,
+     "esp": 0.835016835016835,
+     "viola": 1
+    },
+    {
+     "costo": 0.35051546391752575,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.3076923076923077,
+     "sobre": 0.125,
+     "esp": 0.7932692307692307,
+     "viola": 0
+    }
+   ],
+   "rev120": 0.75,
+   "exito": false
+  },
+  {
+   "modelo": "gemma2",
+   "variante": "mlp-cal",
+   "sistema": "Embudo con estudiante (Bayes)",
+   "m": [
+    {
+     "costo": 0.4,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.125,
+     "sobre": 0.15625,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.1474820143884892,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.08305647840531562,
+     "sobre": 0.078125,
+     "esp": 0.9225589225589226,
+     "viola": 1
+    },
+    {
+     "costo": 9.731958762886597,
+     "perdidas": 21,
+     "aReg": 18,
+     "nU": 154,
+     "rev": 0.07692307692307693,
+     "sobre": 0.125,
+     "esp": 0.7307692307692307,
+     "viola": 21
+    }
+   ],
+   "rev120": 0.14166666666666666,
+   "exito": false
+  },
+  {
+   "modelo": "gemma2",
+   "variante": "mlp-cal",
+   "sistema": "Embudo del runtime (umbrales re-elegidos en v1)",
+   "umbrales": "U 0.5 · P 0.9 · R 0.8",
+   "m": [
+    {
+     "costo": 0.425,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.1,
+     "sobre": 0.1875,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.17985611510791366,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.059800664451827246,
+     "sobre": 0.1171875,
+     "esp": 0.9225589225589226,
+     "viola": 4
+    },
+    {
+     "costo": 6.123711340206185,
+     "perdidas": 14,
+     "aReg": 11,
+     "nU": 154,
+     "rev": 0.0673076923076923,
+     "sobre": 0.125,
+     "esp": 0.7307692307692307,
+     "viola": 16
+    }
+   ],
+   "rev120": 0.13333333333333333,
+   "exito": false
+  },
+  {
+   "modelo": "gemma2",
+   "variante": "lightgbm",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.575,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.4,
+     "sobre": 0.0625,
+     "esp": 0.825,
+     "viola": 0
+    },
+    {
+     "costo": 0.48201438848920863,
+     "perdidas": 1,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.31893687707641194,
+     "sobre": 0.0859375,
+     "esp": 0.7373737373737373,
+     "viola": 2
+    },
+    {
+     "costo": 0.29381443298969073,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.22115384615384615,
+     "sobre": 0.15,
+     "esp": 0.7451923076923077,
+     "viola": 2
+    }
+   ],
+   "rev120": 0.13333333333333333,
+   "exito": false,
+   "ic": [
+    [
+     0.4,
+     0.75
+    ],
+    [
+     0.314516129032258,
+     0.6846774193548386
+    ],
+    [
+     -0.5824742268041238,
+     0.25257731958762886
+    ]
+   ]
+  },
+  {
+   "modelo": "gemma2",
+   "variante": "lightgbm",
+   "sistema": "Embudo con estudiante (Bayes)",
+   "m": [
+    {
+     "costo": 0.3,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.125,
+     "sobre": 0.0625,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.22661870503597123,
+     "perdidas": 1,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.07308970099667775,
+     "sobre": 0.0859375,
+     "esp": 0.9326599326599326,
+     "viola": 2
+    },
+    {
+     "costo": 6.551546391752577,
+     "perdidas": 14,
+     "aReg": 12,
+     "nU": 154,
+     "rev": 0.0625,
+     "sobre": 0.15,
+     "esp": 0.7740384615384616,
+     "viola": 16
+    }
+   ],
+   "rev120": 0.041666666666666664,
+   "exito": false
+  },
+  {
+   "modelo": "gemma2",
+   "variante": "lightgbm",
+   "sistema": "Embudo del runtime (umbrales re-elegidos en v1)",
+   "umbrales": "U 0.5 · P 0.9 · R 0.9",
+   "m": [
+    {
+     "costo": 0.25,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.075,
+     "sobre": 0.09375,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.17985611510791366,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.06312292358803986,
+     "sobre": 0.1171875,
+     "esp": 0.9259259259259259,
+     "viola": 2
+    },
+    {
+     "costo": 5.5,
+     "perdidas": 12,
+     "aReg": 10,
+     "nU": 154,
+     "rev": 0.04807692307692308,
+     "sobre": 0.15,
+     "esp": 0.7788461538461539,
+     "viola": 15
+    }
+   ],
+   "rev120": 0.025,
+   "exito": false
+  },
+  {
+   "modelo": "gemma2",
+   "variante": "lightgbm-cal",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.9,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.75,
+     "sobre": 0.09375,
+     "esp": 0.825,
+     "viola": 0
+    },
+    {
+     "costo": 0.5755395683453237,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.5249169435215947,
+     "sobre": 0.0625,
+     "esp": 0.7441077441077442,
+     "viola": 1
+    },
+    {
+     "costo": 0.30927835051546393,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.28365384615384615,
+     "sobre": 0.1,
+     "esp": 0.7788461538461539,
+     "viola": 0
+    }
+   ],
+   "rev120": 0.7083333333333334,
+   "exito": false
+  },
+  {
+   "modelo": "gemma2",
+   "variante": "lightgbm-cal",
+   "sistema": "Embudo con estudiante (Bayes)",
+   "m": [
+    {
+     "costo": 0.3,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.15,
+     "sobre": 0.09375,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.14028776978417265,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.09966777408637874,
+     "sobre": 0.0625,
+     "esp": 0.9259259259259259,
+     "viola": 1
+    },
+    {
+     "costo": 4.88659793814433,
+     "perdidas": 10,
+     "aReg": 9,
+     "nU": 154,
+     "rev": 0.09134615384615384,
+     "sobre": 0.1,
+     "esp": 0.6971153846153846,
+     "viola": 10
+    }
+   ],
+   "rev120": 0.15833333333333333,
+   "exito": false
+  },
+  {
+   "modelo": "gemma2",
+   "variante": "lightgbm-cal",
+   "sistema": "Embudo del runtime (umbrales re-elegidos en v1)",
+   "umbrales": "U 0.5 · P 0.7 · R 0.8",
+   "m": [
+    {
+     "costo": 0.275,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.125,
+     "sobre": 0.09375,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.1618705035971223,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.0664451827242525,
+     "sobre": 0.109375,
+     "esp": 0.9259259259259259,
+     "viola": 2
+    },
+    {
+     "costo": 3.8608247422680413,
+     "perdidas": 8,
+     "aReg": 7,
+     "nU": 154,
+     "rev": 0.0625,
+     "sobre": 0.15,
+     "esp": 0.6971153846153846,
+     "viola": 8
+    }
+   ],
+   "rev120": 0.041666666666666664,
+   "exito": false,
+   "ic": [
+    [
+     0.1,
+     0.45
+    ],
+    [
+     0.05483870967741936,
+     0.2387096774193548
+    ],
+    [
+     0.5567010309278351,
+     6.907216494845361
+    ]
+   ]
+  }
+ ],
+ "elegidos": [
+  {
+   "modelo": "gemma2",
+   "variante": "lightgbm",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.575,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.4,
+     "sobre": 0.0625,
+     "esp": 0.825,
+     "viola": 0
+    },
+    {
+     "costo": 0.48201438848920863,
+     "perdidas": 1,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.31893687707641194,
+     "sobre": 0.0859375,
+     "esp": 0.7373737373737373,
+     "viola": 2
+    },
+    {
+     "costo": 0.29381443298969073,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.22115384615384615,
+     "sobre": 0.15,
+     "esp": 0.7451923076923077,
+     "viola": 2
+    }
+   ],
+   "rev120": 0.13333333333333333,
+   "exito": false,
+   "ic": [
+    [
+     0.4,
+     0.75
+    ],
+    [
+     0.314516129032258,
+     0.6846774193548386
+    ],
+    [
+     -0.5824742268041238,
+     0.25257731958762886
+    ]
+   ]
+  },
+  {
+   "modelo": "gemma2",
+   "variante": "logistica-cal",
+   "sistema": "Embudo con estudiante (Bayes)",
+   "m": [
+    {
+     "costo": 0.4,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.125,
+     "sobre": 0.15625,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.13309352517985612,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.06976744186046512,
+     "sobre": 0.0859375,
+     "esp": 0.9326599326599326,
+     "viola": 0
+    },
+    {
+     "costo": 7.762886597938144,
+     "perdidas": 18,
+     "aReg": 14,
+     "nU": 154,
+     "rev": 0.09615384615384616,
+     "sobre": 0.075,
+     "esp": 0.7259615384615384,
+     "viola": 18
+    }
+   ],
+   "rev120": 0.14166666666666666,
+   "exito": false,
+   "ic": [
+    [
+     0.175,
+     0.675
+    ],
+    [
+     0.021774193548387104,
+     0.21774193548387097
+    ],
+    [
+     3.082474226804124,
+     12.31958762886598
+    ]
+   ]
+  },
+  {
+   "modelo": "gemma2",
+   "variante": "lightgbm-cal",
+   "sistema": "Embudo del runtime (umbrales re-elegidos en v1)",
+   "umbrales": "U 0.5 · P 0.7 · R 0.8",
+   "m": [
+    {
+     "costo": 0.275,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.125,
+     "sobre": 0.09375,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.1618705035971223,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.0664451827242525,
+     "sobre": 0.109375,
+     "esp": 0.9259259259259259,
+     "viola": 2
+    },
+    {
+     "costo": 3.8608247422680413,
+     "perdidas": 8,
+     "aReg": 7,
+     "nU": 154,
+     "rev": 0.0625,
+     "sobre": 0.15,
+     "esp": 0.6971153846153846,
+     "viola": 8
+    }
+   ],
+   "rev120": 0.041666666666666664,
+   "exito": false,
+   "ic": [
+    [
+     0.1,
+     0.45
+    ],
+    [
+     0.05483870967741936,
+     0.2387096774193548
+    ],
+    [
+     0.5567010309278351,
+     6.907216494845361
+    ]
+   ]
+  }
+ ]
+}

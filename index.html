@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Derivaciones: guía de lectura de la solución</title>
+<style>
+:root{
+  color-scheme: light;
+  --bg:#f6f4ef; --surface:#ffffff; --soft:#efece5; --ink:#15171c; --muted:#5b6170; --line:#e2ded5;
+  --blue:#257de0;
+  --u:#b3261e; --u-bg:#fde8e6; --p:#8a5a00; --p-bg:#fff1d6; --r:#256c43; --r-bg:#e4f3ea; --h:#5136c9; --h-bg:#ece8fc;
+  --ud:#e0483f; --hd:#7a63e6; --gray:#8b919c;
+  --serif: "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans: system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono: ui-monospace,"Cascadia Code","SFMono-Regular",Consolas,monospace;
+  --shadow: 0 1px 2px rgba(20,20,30,.05), 0 8px 24px rgba(20,20,30,.06);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    color-scheme: dark;
+    --bg:#111316; --surface:#191b20; --soft:#20232a; --ink:#eceef2; --muted:#a3a9b5; --line:#2c3038;
+    --blue:#338ced;
+    --u:#ff9a91; --u-bg:#3b1e1c; --p:#f2be5c; --p-bg:#382c15; --r:#86d3a5; --r-bg:#18301f; --h:#b9abff; --h-bg:#28224a;
+    --ud:#ec6158; --hd:#8f7cf0; --gray:#7d838e;
+    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--blue)}
+code{font-family:var(--mono);font-size:.86em;background:var(--soft);padding:.1em .35em;border-radius:5px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.01em;line-height:1.15;margin:0}
+h1{font-size:clamp(36px,6vw,60px);max-width:16ch}
+h2{font-size:clamp(26px,3.4vw,36px)}
+h3{font:600 17px/1.3 var(--sans);letter-spacing:0}
+p{margin:.5em 0}
+.wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+.kicker{font:600 12.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.lead{font-size:20px;color:var(--muted);max-width:720px}
+.muted{color:var(--muted)}
+.small{font-size:14.5px}
+header{padding:72px 0 28px}
+header .wrap{display:grid;gap:18px}
+section{padding:44px 0 8px}
+.head{display:grid;gap:8px;margin-bottom:20px;max-width:760px}
+.head p{margin:0;color:var(--muted)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.btn{display:inline-flex;align-items:center;gap:8px;font:600 16px var(--sans);text-decoration:none;padding:12px 20px;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:var(--bg)}
+.btn.sec{background:transparent;color:var(--ink);border-color:var(--line)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;box-shadow:var(--shadow)}
+
+/* cifras */
+.cifras{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.cifras b{display:block;font:600 38px/1 var(--serif)}
+.cifras span{display:block;margin-top:8px;font-weight:600}
+.cifras small{display:block;margin-top:4px;color:var(--muted);font-size:14px;line-height:1.45}
+
+/* recorrido */
+.ruta{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.ruta li a{display:grid;grid-template-columns:86px 1fr auto;gap:6px 18px;align-items:center;text-decoration:none;color:inherit;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.ruta li a:hover{border-color:var(--ink)}
+.ruta .n{font:600 12.5px var(--mono);color:var(--blue);letter-spacing:.04em}
+.ruta h3{margin:0}
+.ruta p{margin:2px 0 0;color:var(--muted);font-size:15px}
+.ruta .ir{font:600 14px var(--sans);color:var(--blue);white-space:nowrap}
+.ruta li.anexo a{border-style:dashed;background:transparent}
+
+/* cómo se lee */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.grid2 > *,.grid3 > *{min-width:0}
+.card h3{margin-bottom:8px}
+.card p,.card li{color:var(--muted);font-size:15.5px}
+.card ul{margin:0;padding-left:18px;display:grid;gap:4px}
+.card strong{color:var(--ink)}
+.chips{display:flex;flex-direction:column;gap:8px;margin-top:4px}
+.chips div{display:grid;grid-template-columns:150px 1fr;gap:10px;align-items:center;font-size:15px;color:var(--muted)}
+.chip{display:inline-flex;align-items:center;gap:6px;font:600 13px/1 var(--sans);padding:6px 10px;border-radius:999px;white-space:nowrap;justify-self:start}
+.chip::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.c-U{color:var(--u);background:var(--u-bg)} .c-P{color:var(--p);background:var(--p-bg)} .c-R{color:var(--r);background:var(--r-bg)} .c-H{color:var(--h);background:var(--h-bg)}
+.puntos{display:grid;gap:8px;margin-top:4px}
+.puntos div{display:flex;align-items:center;gap:10px;font-size:15px;color:var(--muted)}
+.puntos svg{flex:none}
+
+/* costo */
+.costo{display:grid;gap:8px;margin-top:10px}
+.costo div{display:grid;grid-template-columns:1fr 44px;gap:10px;align-items:center;font-size:14.5px;color:var(--muted)}
+.costo .t{grid-column:1/-1;margin-bottom:-4px}
+.costo i{display:block;height:10px;border-radius:0 4px 4px 0;background:var(--gray);min-width:3px}
+.costo b{font:600 15px var(--mono);color:var(--ink);text-align:right}
+.costo .peor i{background:var(--ud)}
+
+/* rutas de lectura */
+.tiempos .card b{display:block;font:600 26px/1 var(--serif);margin-bottom:8px}
+footer{padding:44px 0 72px}
+footer .card{display:grid;gap:8px}
+@media (max-width: 800px){
+  body{font-size:16px}
+  .cifras,.grid2,.grid3{grid-template-columns:1fr}
+  .ruta li a{grid-template-columns:1fr;gap:2px}
+  .chips div{grid-template-columns:1fr;gap:4px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="kicker">Desafío Talento UC CHRISTUS · Problema 6 · Guía de lectura</div>
+    <h1>Antes de entrar: qué vas a ver y cómo leerlo.</h1>
+    <p class="lead">Esta página es la puerta de entrada. En cinco minutos explica, en simple, qué hay en la presentación de la solución, en qué orden conviene recorrerla y cómo interpretar sus gráficos y cifras.</p>
+    <div class="btns">
+      <a class="btn" href="presentacion.html">Abrir la presentación →</a>
+      <a class="btn sec" href="README.md">Leer el README</a>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker">La idea, en una frase</span>
+      <h2>Un asistente que lee derivaciones médicas y propone a qué especialista van y con cuánta urgencia.</h2>
+      <p>Una derivación es la nota con que un médico de atención primaria envía a una persona al especialista. El componente la lee, propone especialidad y urgencia, explica por qué citando el texto y, si duda, le pasa el caso a una persona. Nunca decide solo.</p>
+    </div>
+    <div class="cifras">
+      <div class="card"><b>0 de 24</b><span>urgencias tratadas como normales</span><small>Es el error que el desafío más castiga. No ocurre en ninguna.</small></div>
+      <div class="card"><b>0,025</b><span>de costo, contra 1,15 de una regla simple</span><small>El costo resume los errores: mientras más cerca de 0, mejor. Más abajo se explica.</small></div>
+      <div class="card"><b>78 de 80</b><span>sin clasificar reciben la urgencia esperada</span><small>Las otras 2 van a revisión humana. Ninguna recibe una urgencia más baja.</small></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker">Qué vas a encontrar</span>
+      <h2>Seis actos y un anexo, cada uno con una pregunta</h2>
+      <p>La presentación se lee de arriba hacia abajo, como una historia. Cada acto responde una pregunta; toca cualquiera para ir directo.</p>
+    </div>
+    <ol class="ruta">
+      <li><a href="presentacion.html#encargo"><span class="n">ACTO 1</span><div><h3>El encargo: ¿qué pidieron y cómo lo evalúan?</h3><p>Las reglas del desafío como un embudo de siete pasos, y la tabla que dice cuánto cuesta cada error.</p></div><span class="ir">Ver →</span></a></li>
+      <li><a href="presentacion.html#datos"><span class="n">ACTO 2</span><div><h3>Los datos: ¿qué nos entregaron de verdad?</h3><p>Una derivación coloreada frase por frase, y el hallazgo clave: las 80 sin clasificar repiten los casos de las 40 clasificadas.</p></div><span class="ir">Ver →</span></a></li>
+      <li><a href="presentacion.html#decisiones"><span class="n">ACTO 3</span><div><h3>Las decisiones: ¿por qué el diseño es así?</h3><p>Ocho tarjetas. Cada una parte de un dato y termina en una decisión.</p></div><span class="ir">Ver →</span></a></li>
+      <li><a href="presentacion.html#embudo"><span class="n">ACTO 4</span><div><h3>La construcción: ¿cómo se armó, paso a paso?</h3><p>Un diagrama que se va armando mientras bajas, y nueve casos reales para ver al componente funcionar etapa por etapa.</p></div><span class="ir">Ver →</span></a></li>
+      <li><a href="presentacion.html#resultados"><span class="n">ACTO 5</span><div><h3>Los resultados: ¿funciona?</h3><p>Tres niveles: las 40 clasificadas, las 80 sin clasificar y casos nuevos escritos para ponerlo a prueba.</p></div><span class="ir">Ver →</span></a></li>
+      <li><a href="presentacion.html#errores"><span class="n">ACTO 6</span><div><h3>Errores y límites: ¿qué falla y qué cambiaría?</h3><p>Tres errores explicados, cómo se cuidan los datos personales, cuánto cuesta y cómo volver a correr todo.</p></div><span class="ir">Ver →</span></a></li>
+      <li class="anexo"><a href="presentacion.html#anexo"><span class="n">ANEXO</span><div><h3>Todo lo que se probó, haya entrado o no</h3><p>La bitácora de experimentos. Es para quien quiera el detalle; no hace falta para entender la solución.</p></div><span class="ir">Ver →</span></a></li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker">Cómo se lee</span>
+      <h2>Cuatro colores, puntos y cosas que se pueden tocar</h2>
+    </div>
+    <div class="grid2">
+      <div class="card">
+        <h3>Los colores siempre significan lo mismo</h3>
+        <div class="chips">
+          <div><span class="chip c-U">Urgente</span><span>Hay que verla pronto.</span></div>
+          <div><span class="chip c-P">Preferente</span><span>Tiene prioridad, pero no es una urgencia.</span></div>
+          <div><span class="chip c-R">Regular</span><span>Puede esperar su turno normal.</span></div>
+          <div><span class="chip c-H">Revisión humana</span><span>El componente duda y lo deja a una persona.</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Un punto es una derivación</h3>
+        <div class="puntos">
+          <div><svg width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="var(--line)" stroke="var(--ink)" stroke-width="2.2"/></svg><span><strong>Con borde negro:</strong> una de las 40 que venían ya clasificadas. Es la base que entregaron.</span></div>
+          <div><svg width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="var(--line)"/></svg><span><strong>Sin borde:</strong> una de las 80 que había que clasificar.</span></div>
+        </div>
+        <p style="margin-top:10px">El color del punto es la urgencia que propone el sistema que estás mirando.</p>
+      </div>
+      <div class="card">
+        <h3>Casi todo se puede tocar</h3>
+        <ul>
+          <li><strong>Pasa el cursor</strong> por un punto o una celda para ver el texto y la explicación.</li>
+          <li><strong>Los botones</strong> sobre un gráfico cambian de sistema, para comparar.</li>
+          <li><strong>El signo «+»</strong> abre listas con más detalle.</li>
+          <li><strong>En el acto 4</strong> el diagrama cambia solo al bajar; no hay que apretar nada.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Tres sistemas que se comparan</h3>
+        <ul>
+          <li><strong>Regla simple:</strong> busca palabras sueltas, como «dolor». Es la comparación que pide el desafío.</li>
+          <li><strong>Regla de la guía:</strong> la guía de urgencia escrita como reglas. Entiende frases como «sin dolor».</li>
+          <li><strong>Componente:</strong> lo que se entrega. Suma a esa regla un modelo de lenguaje médico y la revisión humana.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker">Cómo se interpreta</span>
+      <h2>Las cuatro ideas que hacen falta para entender las cifras</h2>
+    </div>
+    <div class="grid2">
+      <div class="card">
+        <h3>El costo: no todos los errores pesan igual</h3>
+        <p>En vez de contar aciertos, cada resultado tiene un precio y se saca el promedio. <strong>0 es perfecto.</strong></p>
+        <div class="costo">
+          <div class="t">Acertar</div><div><i style="width:0"></i><b>0</b></div>
+          <div class="t">Pedir revisión humana</div><div><i style="width:1%"></i><b>1</b></div>
+          <div class="t">Una urgente propuesta como Preferente</div><div><i style="width:20%"></i><b>20</b></div>
+          <div class="t">Una urgente propuesta como Regular</div><div class="peor"><i style="width:100%"></i><b>100</b></div>
+        </div>
+        <p class="small" style="margin-top:10px">Por eso 0,025 es muy bueno y 1,15 no: la regla simple se equivoca más y más caro.</p>
+      </div>
+      <div class="card">
+        <h3>La revisión humana no es un error</h3>
+        <p>El desafío dice que, ante la duda, el caso debe ir a una persona, y que eso cuenta como resultado seguro. Cuesta poco (1) porque nadie queda en riesgo; solo ocupa tiempo.</p>
+        <p>Lo que no puede pasar es lo contrario: que una urgencia quede en la fila normal. Toda la solución está construida para que eso no ocurra.</p>
+      </div>
+      <div class="card">
+        <h3>Las «gemelas»: cómo se miden las 80 sin clasificar</h3>
+        <p>Las 80 no traen respuesta correcta. Pero cada una repite el motivo médico de una de las 40 clasificadas, con otras frases de relleno alrededor: es su <strong>gemela</strong>.</p>
+        <p>Se mide si el componente le da a cada una la misma urgencia que tiene su gemela. Es un supuesto razonable, pero no se puede comprobar.</p>
+      </div>
+      <div class="card">
+        <h3>Los «casos nuevos»: una prueba que hicimos nosotros</h3>
+        <p>Como las 80 son copias, no dicen si el componente sirve con un texto que nunca vio. Para saberlo se escribieron aparte cientos de casos nuevos: con otras palabras, errores de tipeo y jerga.</p>
+        <p>No vienen del desafío. En la presentación aparecen como «casos nuevos» o «sets v1 y v2».</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tiempos">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker">Según el tiempo que tengas</span>
+      <h2>Tres formas de recorrerla</h2>
+    </div>
+    <div class="grid3">
+      <div class="card"><b>2 minutos</b><p>El <a href="presentacion.html#inicio">inicio</a>: las cinco cifras y el gráfico con las 120 derivaciones. Después, la primera tabla de <a href="presentacion.html#resultados">resultados</a>.</p></div>
+      <div class="card"><b>10 minutos</b><p>El embudo de reglas del <a href="presentacion.html#encargo">acto 1</a>, la demostración <a href="presentacion.html#demo">«Míralo funcionar»</a>, los <a href="presentacion.html#resultados">resultados</a> y los <a href="presentacion.html#errores">tres errores</a>.</p></div>
+      <div class="card"><b>Completa</b><p>Los seis actos en orden, de arriba hacia abajo. El <a href="presentacion.html#anexo">anexo</a> queda para quien quiera ver cada experimento.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="card">
+      <h3>Si prefieres comprobarlo en vez de leerlo</h3>
+      <p>Todo se reproduce con Node 24, sin instalar nada: <code>npm test</code> corre las pruebas y <code>npm run evaluar</code> vuelve a medir el archivo entregado, <code>resultados/salida.csv</code>. Los pasos están en <a href="presentacion.html#reproducir">«Cómo reproducirlo»</a> y en el <a href="README.md">README</a>.</p>
+      <div class="btns"><a class="btn" href="presentacion.html">Abrir la presentación →</a></div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

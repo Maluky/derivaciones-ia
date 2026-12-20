@@ -1,0 +1,1333 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Derivaciones: clasificar y priorizar con IA · la solución</title>
+<style>
+:root{
+  color-scheme: light;
+  --bg:#f6f4ef; --surface:#ffffff; --soft:#efece5; --ink:#15171c; --muted:#5b6170; --faint:#8a909b; --line:#e2ded5;
+  --blue:#257de0; --blue-soft:#e3eefb; --orange:#f47230; --gray:#8b919c;
+  --u:#b3261e; --u-bg:#fde8e6; --p:#8a5a00; --p-bg:#fff1d6; --r:#256c43; --r-bg:#e4f3ea; --h:#5136c9; --h-bg:#ece8fc;
+  --ud:#e0483f; --pd:#e3a325; --rd:#3f9d68; --hd:#7a63e6; --ok:#a9b4c4;
+  --serif: "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans: system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono: ui-monospace,"Cascadia Code","SFMono-Regular",Consolas,monospace;
+  --shadow: 0 1px 2px rgba(20,20,30,.05), 0 8px 24px rgba(20,20,30,.06);
+}
+@media (prefers-color-scheme: dark){
+  :root:where(:not([data-theme="light"])){
+    color-scheme: dark;
+    --bg:#111316; --surface:#191b20; --soft:#20232a; --ink:#eceef2; --muted:#a3a9b5; --faint:#7c8290; --line:#2c3038;
+    --blue:#338ced; --blue-soft:#1a2a40; --orange:#e76624; --gray:#7d838e;
+    --u:#ff9a91; --u-bg:#3b1e1c; --p:#f2be5c; --p-bg:#382c15; --r:#86d3a5; --r-bg:#18301f; --h:#b9abff; --h-bg:#28224a;
+    --ud:#ec6158; --pd:#e0a43a; --rd:#4bb37a; --hd:#8f7cf0; --ok:#4a5362;
+    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme: dark;
+  --bg:#111316; --surface:#191b20; --soft:#20232a; --ink:#eceef2; --muted:#a3a9b5; --faint:#7c8290; --line:#2c3038;
+  --blue:#338ced; --blue-soft:#1a2a40; --orange:#e76624; --gray:#7d838e;
+  --u:#ff9a91; --u-bg:#3b1e1c; --p:#f2be5c; --p-bg:#382c15; --r:#86d3a5; --r-bg:#18301f; --h:#b9abff; --h-bg:#28224a;
+  --ud:#ec6158; --pd:#e0a43a; --rd:#4bb37a; --hd:#8f7cf0; --ok:#4a5362;
+  --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--blue)}
+code,.mono{font-family:var(--mono);font-size:.86em}
+code{background:var(--soft);padding:.1em .35em;border-radius:5px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.01em;line-height:1.15;margin:0}
+h2{font-size:clamp(30px,4vw,44px)}
+h3{font-size:22px}
+p{margin:.6em 0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.kicker{font:600 12.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.lead{font-size:20px;color:var(--muted);max-width:780px}
+.muted{color:var(--muted)}
+.small{font-size:14px}
+section{padding:96px 0 40px}
+.sec-head{display:grid;gap:12px;margin-bottom:36px;max-width:840px}
+.sec-head .num{font:600 13px var(--mono);color:var(--blue);letter-spacing:.04em}
+.sub{margin:56px 0 18px;display:grid;gap:6px;max-width:820px}
+.sub h3{font-size:26px}
+.sub p{margin:0;color:var(--muted)}
+
+/* nav */
+nav.top{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;align-items:center;gap:18px;height:56px}
+nav.top .brand{font:600 14px var(--sans);white-space:nowrap}
+nav.top .links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+nav.top .links::-webkit-scrollbar{display:none}
+nav.top .links a{font-size:13.5px;color:var(--muted);text-decoration:none;padding:6px 10px;border-radius:999px;white-space:nowrap}
+nav.top .links a b{font-family:var(--mono);font-weight:600;margin-right:4px;opacity:.7}
+nav.top .links a.on{background:var(--ink);color:var(--bg)}
+nav.top .links a.anexo{border:1px dashed var(--line)}
+#tema{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;font-size:13px;padding:5px 11px;cursor:pointer}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;background:var(--blue);width:0}
+
+/* chips de urgencia */
+.chip{display:inline-flex;align-items:center;gap:6px;font:600 13px/1 var(--sans);padding:5px 9px;border-radius:999px;white-space:nowrap}
+.chip::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.c-U{color:var(--u);background:var(--u-bg)} .c-P{color:var(--p);background:var(--p-bg)} .c-R{color:var(--r);background:var(--r-bg)} .c-H{color:var(--h);background:var(--h-bg)}
+.c-H::before{border-radius:2px;transform:rotate(45deg);width:7px;height:7px}
+.chip.nodot::before{display:none}
+
+/* hero */
+.hero{padding:72px 0 40px}
+.hero h1{font-size:clamp(44px,7vw,84px);margin:18px 0 18px;max-width:900px}
+.hero h1 em{font-style:normal;color:var(--u)}
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:36px 0 0}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 16px 14px;box-shadow:var(--shadow)}
+.kpi b{display:block;font:600 34px/1.05 var(--serif);letter-spacing:-.02em}
+.kpi span{display:block;font-size:14px;color:var(--muted);margin-top:6px;line-height:1.4}
+.kpi small{display:block;font-size:12.5px;color:var(--faint);margin-top:6px}
+.actos{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:26px}
+.actos a{display:block;text-decoration:none;color:var(--ink);border-top:3px solid var(--line);padding:10px 2px 0;font-size:14px;line-height:1.35}
+.actos a b{display:block;font:600 12px var(--mono);color:var(--blue);margin-bottom:3px}
+.actos a:hover{border-color:var(--blue)}
+
+.unit{margin-top:34px;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:22px 22px 16px;box-shadow:var(--shadow)}
+.unit-head{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:8px}
+.seg{display:inline-flex;flex-wrap:wrap;background:var(--soft);border-radius:999px;padding:3px}
+.seg button{border:0;background:transparent;color:var(--muted);font:600 13px var(--sans);padding:7px 13px;border-radius:999px;cursor:pointer}
+.seg button.on{background:var(--surface);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+#unidades{width:100%;height:auto;display:block}
+#unidades .dot,#gemelas .dot{transition:transform .9s cubic-bezier(.2,.8,.2,1), fill .4s;cursor:pointer}
+#unidades .dot:hover,#gemelas .dot:hover{stroke:var(--ink);stroke-width:2}
+.unit-note{font-size:13.5px;color:var(--muted);margin-top:6px}
+.unit-leyenda{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:13.5px;color:var(--muted);margin:4px 0 2px}
+.unit-leyenda span{display:flex;align-items:center;gap:8px}
+.unit-leyenda b{color:var(--ink);font-weight:600}
+
+/* panels */
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow)}
+.panel h5{margin:0 0 10px;font:600 12.5px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);display:flex;gap:8px;align-items:center}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.grid2 > *,.grid3 > *,.demo > *,.encargo > *{min-width:0}
+.note{font-size:13.5px;color:var(--muted);background:var(--soft);border-radius:12px;padding:12px 14px;margin-top:14px}
+.grid2 > .warnbox{align-self:start}
+.warnbox{border:1px solid var(--line);border-left:4px solid var(--pd);background:var(--surface);border-radius:12px;padding:14px 16px;margin-top:18px;font-size:15px}
+.concl{background:var(--ink);color:var(--bg);border-radius:20px;padding:24px 26px;margin-top:22px}
+.concl h4{margin:0 0 8px;font:600 13px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:color-mix(in srgb,var(--bg) 70%,transparent)}
+.concl p{margin:.4em 0;font-size:17px}
+.concl p.big{font-family:var(--serif);font-size:23px;line-height:1.35}
+
+/* acto 1 */
+.encargo{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.encargo .panel p{font-size:15px;color:var(--muted);margin:.5em 0 0}
+.encargo .panel strong{color:var(--ink)}
+.funnel{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.funnel li{width:var(--w);margin:0 auto;display:grid;grid-template-columns:34px 1.1fr 1fr;gap:16px;align-items:center;padding:14px 20px;border-radius:14px;background:color-mix(in srgb,var(--blue) 7%,var(--surface));border:1px solid color-mix(in srgb,var(--blue) 18%,var(--line))}
+.funnel li:nth-child(2){background:color-mix(in srgb,var(--blue) 10%,var(--surface))}
+.funnel li:nth-child(3){background:color-mix(in srgb,var(--blue) 13%,var(--surface))}
+.funnel li:nth-child(5){background:color-mix(in srgb,var(--blue) 16%,var(--surface))}
+.funnel li:nth-child(6){background:color-mix(in srgb,var(--blue) 19%,var(--surface))}
+.funnel li.fn-hot{background:var(--u-bg);border-color:color-mix(in srgb,var(--u) 35%,var(--line))}
+.funnel li.fn-fin{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.funnel li.fn-fin p,.funnel li.fn-fin .fn-c{color:color-mix(in srgb,var(--bg) 78%,transparent)}
+.funnel .fn-n{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:700 14px var(--mono);background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+.funnel h4{margin:0;font:600 16px/1.3 var(--sans)}
+.funnel p{margin:3px 0 0;font-size:14px;color:var(--muted)}
+.funnel .fn-c{font-size:14px;color:var(--ink);border-left:2px solid color-mix(in srgb,var(--blue) 35%,transparent);padding-left:14px}
+.funnel li.fn-hot .fn-c{border-left-color:var(--u)}
+.concl ul.muestra{margin:0;padding-left:18px;display:grid;gap:4px;color:color-mix(in srgb,var(--bg) 85%,transparent);font-size:15px}
+.concl ul.muestra strong{color:var(--bg)}
+.pedidos{margin-top:22px;background:var(--surface);border:1px solid var(--line);border-radius:16px}
+.pedidos summary{cursor:pointer;list-style:none;padding:16px 20px;display:flex;align-items:center;gap:14px}
+.pedidos summary::-webkit-details-marker{display:none}
+.pedidos summary::before{content:"+";font:600 20px var(--sans);width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--soft);flex:none}
+.pedidos[open] summary::before{content:"−"}
+.pedidos summary span{display:grid;gap:2px}
+.pedidos summary small{color:var(--muted);font-size:13.5px}
+.ped{width:100%;border-collapse:collapse;font-size:14px}
+.ped th{text-align:left;font:600 12px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:8px 20px;border-top:1px solid var(--line)}
+.ped td{padding:9px 20px;border-top:1px solid var(--line);vertical-align:top}
+.ped td:first-child b{font-weight:600}
+.ped td:first-child span{display:block;color:var(--muted);font-size:13.5px;margin-top:2px}
+.ped td:last-child{width:30%;white-space:nowrap}
+.ped td:last-child a{font-weight:600;text-decoration:none;display:block}
+.ped td:last-child code{font-size:12px;color:var(--muted)}
+.ped tr.g td{background:var(--soft);font:600 12px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:6px 20px}
+.costmatrix{border-collapse:separate;border-spacing:4px;width:100%;font-size:14px}
+.costmatrix th{font-weight:600;color:var(--muted);font-size:12.5px;padding:4px}
+.costmatrix td{text-align:center;padding:12px 4px;border-radius:10px;font:600 20px var(--serif);cursor:default;background:var(--soft)}
+.costmatrix td.heat-100{background:var(--ud);color:#fff}
+.costmatrix td.heat-20{background:var(--u-bg);color:var(--u)}
+.costmatrix td.heat-10{background:var(--p-bg);color:var(--p)}
+
+/* acto 2 */
+.anat{font-size:16px;line-height:1.85}
+.anat span{border-radius:5px;padding:2px 3px;margin-right:2px;cursor:default;transition:opacity .3s, background .3s}
+.anat .cli{background:var(--blue-soft);box-shadow:inset 0 -2px 0 var(--blue);color:var(--ink);font-weight:600}
+.anat .rel{color:var(--faint)}
+.anat .pii{background:var(--soft)}
+.anat .pii i{font:600 12px var(--mono);font-style:normal;background:var(--ink);color:var(--bg);padding:1px 5px;border-radius:4px}
+.anat.solo .rel,.anat.solo .pii{opacity:.12}
+.leyenda-anat{display:flex;gap:16px;flex-wrap:wrap;font-size:13.5px;color:var(--muted);margin:12px 0 0;align-items:center}
+.leyenda-anat i{display:inline-block;width:14px;height:10px;border-radius:3px;margin-right:6px;vertical-align:0}
+.stats{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:18px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px}
+.stat b{display:block;font:600 30px/1 var(--serif)}
+.stat span{display:block;font-size:13px;color:var(--muted);margin-top:6px;line-height:1.35}
+.stat.hot{border-color:var(--blue);box-shadow:0 0 0 1px var(--blue) inset}
+.split{display:flex;height:34px;border-radius:10px;overflow:hidden;margin:10px 0 8px;font:600 13px/34px var(--sans);color:#fff}
+.split div{padding:0 12px;white-space:nowrap;overflow:hidden}
+.pares{display:grid;gap:12px;margin-top:10px}
+.par{border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14.5px;line-height:1.6}
+.par .l{display:grid;grid-template-columns:76px 1fr;gap:10px}
+.par .l + .l{border-top:1px dashed var(--line);margin-top:4px;padding-top:4px}
+.par code{background:none;padding:0;color:var(--muted)}
+.par mark{background:color-mix(in srgb,var(--pd) 40%,transparent);color:inherit;border-radius:3px;padding:0 2px}
+.hallazgos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.hall{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px}
+.hall b{display:block;font:600 28px/1.05 var(--serif);margin-bottom:6px}
+.hall h4{margin:0 0 6px;font:600 15.5px/1.35 var(--sans)}
+.hall p{margin:0;font-size:14.5px;color:var(--muted)}
+
+/* acto 3 */
+.decs{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px;counter-reset:d}
+.dec{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;counter-increment:d;display:grid;gap:8px;align-content:start}
+.dec .dato{font-size:13.5px;color:var(--muted);border-left:3px solid var(--line);padding-left:10px}
+.dec .dato::before{content:"Dato · ";font-weight:700;color:var(--faint);text-transform:uppercase;font-size:11.5px;letter-spacing:.08em}
+.dec h4{margin:0;font:600 17px/1.35 var(--sans)}
+.dec h4::before{content:counter(d) ". ";color:var(--blue);font-family:var(--mono)}
+.dec p{margin:0;font-size:14.5px;color:var(--muted)}
+.dec.no{background:var(--soft)}
+
+/* scrollytelling */
+.scrolly{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:44px;align-items:start}
+.fig-col{position:sticky;top:76px;height:calc(100vh - 96px);display:flex;flex-direction:column;gap:14px;justify-content:center}
+#flujo{width:100%;max-height:64vh;height:auto}
+#flujo .n rect{fill:var(--surface);stroke:var(--line);stroke-width:1.5;transition:all .5s}
+#flujo .n text{fill:var(--ink);font:600 15px var(--sans);transition:opacity .5s}
+#flujo .n text.s{font:400 12px var(--sans);fill:var(--muted)}
+#flujo .n{transition:opacity .5s}
+#flujo .e{fill:none;stroke:var(--faint);stroke-width:1.6;transition:all .5s}
+#flujo .dim{opacity:.16}
+#flujo .hi rect{stroke:var(--blue);stroke-width:2.6;fill:var(--blue-soft)}
+#flujo .e.hi{stroke:var(--blue);stroke-width:3}
+#flujo .n.urg rect{fill:var(--u-bg)} #flujo .n.urg text{fill:var(--u)}
+#flujo .n.puertas rect{fill:var(--h-bg)}
+#flujo .n.persona rect{fill:var(--ink)} #flujo .n.persona text{fill:var(--bg)}
+#flujo .n.est rect{stroke-dasharray:5 4}
+#flujo .gone{opacity:0}
+.stage-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px;box-shadow:var(--shadow);min-height:128px;transition:opacity .3s}
+.stage-card .big{font:600 34px/1 var(--serif)}
+.stage-card .row{display:flex;gap:18px;align-items:flex-end;flex-wrap:wrap}
+.steps{padding:10vh 0 30vh}
+.step{min-height:78vh;display:flex;align-items:center}
+.step .box{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px 24px 18px;opacity:.35;transition:opacity .4s, box-shadow .4s}
+.step.on .box{opacity:1;box-shadow:var(--shadow)}
+.step .k{font:600 12.5px var(--mono);color:var(--blue);letter-spacing:.06em}
+.step h3{margin:6px 0 8px}
+.step p{color:var(--muted);font-size:16px}
+.step p strong{color:var(--ink)}
+.quote{border-left:3px solid var(--blue);padding:4px 0 4px 14px;margin:12px 0;font-family:var(--serif);font-size:19px;color:var(--ink)}
+.minimatrix{border-collapse:collapse;font-size:12.5px;width:100%}
+.minimatrix th,.minimatrix td{padding:5px 6px;text-align:center;border:1px solid var(--line)}
+.minimatrix th{font-weight:600;color:var(--muted);background:var(--soft)}
+.heat-100{background:var(--ud);color:#fff;font-weight:700}
+.heat-20{background:var(--u-bg);color:var(--u);font-weight:700}
+.heat-10{background:var(--p-bg);color:var(--p);font-weight:600}
+.heat-low{color:var(--muted)}
+.heat-0{color:var(--faint)}
+.bar2{display:grid;grid-template-columns:110px 1fr 54px;gap:8px;align-items:center;font-size:13px;margin:5px 0}
+.bar2 .t{height:12px;background:var(--soft);border-radius:6px;overflow:hidden}
+.bar2 .t i{display:block;height:100%;border-radius:6px}
+
+/* demo */
+.casos{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.casos button{flex:none;text-align:left;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:14px;padding:10px 13px;cursor:pointer;max-width:210px}
+.casos button b{display:block;font:600 14px/1.3 var(--sans)}
+.casos button span{display:block;font:500 12px var(--mono);color:var(--muted);margin-top:3px}
+.casos button.on{border-color:var(--blue);box-shadow:0 0 0 2px var(--blue) inset}
+.demo{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:18px;align-items:start}
+.demo > .panel:first-child{position:sticky;top:76px}
+.info{font-size:14px;color:var(--muted);margin:-4px 0 12px}
+.texto{font-size:15.5px;line-height:1.7}
+.texto .pii{font:600 12px var(--mono);background:var(--ink);color:var(--bg);padding:2px 6px;border-radius:5px;white-space:nowrap}
+.texto mark{background:color-mix(in srgb,var(--pd) 35%,transparent);color:inherit;border-radius:3px;padding:0 2px}
+.etapas{display:flex;flex-direction:column;gap:10px}
+.etapa{border:1px solid var(--line);border-radius:14px;padding:12px 14px;transition:all .35s;opacity:.4}
+.etapa.on{opacity:1;border-color:var(--blue);box-shadow:0 0 0 1px var(--blue) inset}
+.etapa.done{opacity:1}
+.etapa .h{display:flex;align-items:center;gap:10px;font:600 14.5px var(--sans)}
+.etapa .h .n{width:24px;height:24px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font:700 12px var(--mono);flex:none}
+.etapa.on .h .n,.etapa.done .h .n{background:var(--blue);color:#fff}
+.etapa .b{font-size:14px;color:var(--muted);margin-top:8px}
+.etapa .b q{font-style:italic;color:var(--ink)}
+.pbars{display:grid;gap:5px;margin-top:8px}
+.pbar{display:grid;grid-template-columns:86px 1fr 52px;gap:8px;align-items:center;font-size:12.5px}
+.pbar .t{height:10px;border-radius:5px;background:var(--soft);overflow:hidden}
+.pbar .t i{display:block;height:100%}
+.thr{font-size:12px;color:var(--faint);margin-top:4px}
+.salida-row{font:12.5px/1.5 var(--mono);background:var(--soft);border-radius:10px;padding:10px 12px;overflow-x:auto;white-space:pre-wrap;word-break:break-word;margin-top:8px}
+.veredicto{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px;font-size:14px}
+.btn{border:0;background:var(--ink);color:var(--bg);font:600 14px var(--sans);padding:10px 16px;border-radius:999px;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.extracto{font:13px/1.5 var(--mono);background:var(--soft);border-radius:10px;padding:10px 12px;margin-top:8px;color:var(--ink)}
+.extracto small{display:block;font-family:var(--sans);color:var(--muted);margin-bottom:4px}
+
+/* resultados */
+.nivel{display:inline-flex;align-items:center;gap:8px;font:600 12.5px var(--mono);color:var(--blue);letter-spacing:.04em}
+.mult{display:flex;flex-direction:column;gap:10px}
+.mrow{display:grid;grid-template-columns:150px 1fr;gap:10px;align-items:center;font-size:14px}
+.mtrack{position:relative;height:26px}
+.mbar{position:absolute;left:0;top:3px;height:20px;border-radius:0 5px 5px 0;min-width:2px;transition:width 1s cubic-bezier(.2,.8,.2,1)}
+.mval{position:absolute;top:3px;font:600 13px/20px var(--sans);color:var(--ink);white-space:nowrap;padding-left:6px;transition:left 1s cubic-bezier(.2,.8,.2,1)}
+.mval em{font-style:normal;font-weight:500;color:var(--muted)}
+.scale{font-size:12px;color:var(--faint);margin-top:4px}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13.5px;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.legend i.c{border-radius:50%}
+table.t{border-collapse:collapse;width:100%;font-size:14.5px}
+table.t th,table.t td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.t th{font-size:12.5px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.05em}
+table.t td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+table.t tr.me td{background:var(--blue-soft);font-weight:600}
+.tablewrap{overflow-x:auto}
+.conf td{text-align:center!important;font:600 18px var(--serif)}
+.conf td.d{background:var(--r-bg);color:var(--r)} .conf td.z{color:var(--faint);font-weight:400} .conf td.s{background:var(--h-bg);color:var(--h)}
+#gemelas{width:100%;height:auto;display:block}
+.gemwrap{overflow-x:auto}
+
+/* errores */
+.err{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.err .tag{font:700 12px var(--mono);color:var(--muted)}
+.err h3{font-size:21px}
+.err blockquote{margin:0;font-family:var(--serif);font-size:17px;border-left:3px solid var(--line);padding-left:12px}
+.err dl{margin:0;display:grid;gap:8px;font-size:15px}
+.err dt{font:600 12px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.err dd{margin:0}
+
+/* reproducir */
+.cmds{display:grid;gap:10px}
+.cmd{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;background:var(--ink);color:var(--bg);border-radius:14px;padding:12px 14px 12px 18px}
+.cmd code{background:none;color:inherit;font-size:14px;padding:0}
+.cmd small{display:block;color:color-mix(in srgb,var(--bg) 65%,transparent);font-size:12.5px;margin-top:2px;font-family:var(--sans)}
+.cmd button{border:1px solid color-mix(in srgb,var(--bg) 30%,transparent);background:transparent;color:inherit;border-radius:999px;font:600 12px var(--sans);padding:6px 12px;cursor:pointer}
+ol.pasos{counter-reset:p;list-style:none;padding:0;margin:0;display:grid;gap:10px}
+ol.pasos li{counter-increment:p;position:relative;padding-left:40px;font-size:15px}
+ol.pasos li::before{content:counter(p);position:absolute;left:0;top:0;width:26px;height:26px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font:700 12.5px var(--mono)}
+.mapa{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:14.5px}
+.mapa code{white-space:nowrap}
+ol.pasos code,.cmd code{overflow-wrap:anywhere}
+ol.pasos li{min-width:0}
+
+/* límites */
+.lims{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;counter-reset:l}
+.lim{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;counter-increment:l}
+.lim h4{margin:0 0 6px;font:600 16px var(--sans)}
+.lim h4::before{content:counter(l) " · ";color:var(--faint)}
+.lim p{margin:0;font-size:14.5px;color:var(--muted)}
+
+/* anexo */
+.anexo-sec{background:var(--soft);border-top:1px solid var(--line);margin-top:60px;padding-bottom:80px}
+.fase{margin:34px 0 0}
+.fase > h3{display:flex;gap:12px;align-items:baseline}
+.fase > h3 small{font:500 14px var(--sans);color:var(--muted)}
+.tl{list-style:none;margin:14px 0 0;padding:0 0 0 22px;border-left:2px solid var(--line);display:grid;gap:10px}
+.tl li{position:relative}
+.tl li::before{content:"";position:absolute;left:-29px;top:18px;width:12px;height:12px;border-radius:50%;background:var(--surface);border:2px solid var(--faint)}
+.tl li.si::before{background:var(--blue);border-color:var(--blue)}
+.tl details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.tl summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center}
+.tl summary::-webkit-details-marker{display:none}
+.tl summary .id{font:700 12.5px var(--mono);color:var(--muted);min-width:58px}
+.tl summary .what{font-weight:600;font-size:15px}
+.tl summary .res{font-size:13.5px;color:var(--muted);font-weight:400;display:block}
+.badge{font:600 12px var(--sans);padding:4px 9px;border-radius:999px;white-space:nowrap}
+.b-si{background:var(--blue);color:#fff} .b-no{background:var(--soft);color:var(--muted);border:1px solid var(--line)} .b-base{background:var(--r-bg);color:var(--r)}
+.tl details[open] summary{margin-bottom:8px}
+.tl details p{font-size:14.5px;color:var(--muted);margin:.4em 0}
+.leccion{background:var(--ink);color:var(--bg);border-radius:20px;padding:26px 28px;margin-top:40px}
+.leccion p{font-family:var(--serif);font-size:23px;line-height:1.4;margin:0}
+.leccion small{display:block;margin-top:10px;color:color-mix(in srgb,var(--bg) 65%,transparent);font-size:14px}
+
+footer{padding:40px 0 60px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+
+/* tooltip */
+#tip{position:fixed;z-index:100;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;line-height:1.45;padding:10px 12px;border-radius:10px;max-width:340px;opacity:0;transition:opacity .12s;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+#tip b{font-weight:700}
+#tip .x{display:block;margin-top:5px;color:color-mix(in srgb,var(--bg) 80%,transparent)}
+
+@media (max-width: 1000px){
+  .kpis{grid-template-columns:repeat(3,1fr)}
+  .stats{grid-template-columns:repeat(3,1fr)}
+  .actos{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width: 900px){
+  body{font-size:16px}
+  .kpis{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .actos{grid-template-columns:repeat(2,1fr)}
+  .encargo,.hallazgos{grid-template-columns:1fr}
+  .ped td{padding:9px 12px}
+  .ped td:last-child{white-space:normal;width:38%}
+  .ped td:last-child code{overflow-wrap:anywhere}
+  .funnel li{width:calc(30% + var(--w) * .7);grid-template-columns:30px 1fr;gap:6px 12px;padding:12px 14px}
+  .funnel .fn-c{grid-column:2;border-left:0;padding-left:0;border-top:1px dashed var(--line);padding-top:6px}
+  .scrolly{grid-template-columns:1fr;gap:0}
+  .fig-col{top:56px;height:auto;z-index:5;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--line)}
+  #flujo{max-height:34vh}
+  .stage-card{display:none}
+  .step{min-height:62vh}
+  .demo,.grid2,.grid3{grid-template-columns:1fr!important}
+  .demo > .panel:first-child{position:static}
+  .mrow{grid-template-columns:110px 1fr}
+  #gemelas{min-width:760px}
+  nav.top .brand{display:none}
+}
+</style>
+</head>
+<body>
+<nav class="top">
+  <div class="wrap">
+    <span class="brand">Derivaciones · problema 6</span>
+    <div class="links" id="links">
+      <a href="#encargo"><b>1</b>El encargo</a>
+      <a href="#datos"><b>2</b>Los datos</a>
+      <a href="#decisiones"><b>3</b>Decisiones</a>
+      <a href="#embudo"><b>4</b>El embudo</a>
+      <a href="#resultados"><b>5</b>Resultados</a>
+      <a href="#errores"><b>6</b>Errores y límites</a>
+      <a href="#reproducir">Reproducirlo</a>
+      <a href="#anexo" class="anexo">Anexo</a>
+    </div>
+    <button id="tema" type="button" aria-label="Cambiar tema">◐ Tema</button>
+  </div>
+  <div class="progress" id="progress"></div>
+</nav>
+
+<header class="hero" id="inicio">
+  <div class="wrap">
+    <div class="kicker">Desafío Talento UC CHRISTUS · Problema 6 · Derivaciones: clasificar y priorizar con IA</div>
+    <h1>Que ninguna <em>urgencia</em> pase como normal.</h1>
+    <p class="lead">Nos entregaron 120 derivaciones, 40 de ellas clasificadas, y una guía de urgencia. Construimos un componente que propone especialidad y urgencia para cada una, explica por qué citando el texto y, si duda, le pasa el caso a una persona. Esta página lo cuenta en seis actos: qué se pidió, qué había en los datos, qué decidimos, cómo se construyó, cómo resultó y qué falta.</p>
+    <div class="kpis">
+      <div class="kpi"><b>0 de 24</b><span>urgencias propuestas como Regular</span><small>8 de las 40 etiquetadas y 16 de las 80 según su gemela</small></div>
+      <div class="kpi"><b>0,025</b><span>costo por derivación en las 40, contra 1,15 de la regla simple</span><small>matriz asimétrica: Urgente → Regular = 100</small></div>
+      <div class="kpi"><b>78 de 80</b><span>sin etiqueta con la urgencia de su gemela etiquetada; las otras 2 van a revisión</span><small>ninguna recibe una urgencia más baja</small></div>
+      <div class="kpi"><b>0 fugas</b><span>de datos personales en la salida y en lo enviado al modelo</span><small>10 de 10 textos con teléfono, correo o RUT</small></div>
+      <div class="kpi"><b>$0</b><span>por derivación: el modelo corre local, sin servicios pagados</span><small>unos 2,6 s por caso en una GPU</small></div>
+    </div>
+    <nav class="actos" aria-label="Los seis actos">
+      <a href="#encargo"><b>ACTO 1</b>El encargo: qué piden y qué error manda</a>
+      <a href="#datos"><b>ACTO 2</b>Los datos, desarmados</a>
+      <a href="#decisiones"><b>ACTO 3</b>Las decisiones que salen de los datos</a>
+      <a href="#embudo"><b>ACTO 4</b>La construcción del embudo</a>
+      <a href="#resultados"><b>ACTO 5</b>Resultados en tres niveles</a>
+      <a href="#errores"><b>ACTO 6</b>Errores, límites y cómo reproducirlo</a>
+    </nav>
+
+    <div class="unit" aria-label="Las 120 derivaciones clasificadas">
+      <div class="unit-head">
+        <div>
+          <div class="kicker">La salida real · <code>resultados/salida.csv</code></div>
+          <h3 style="margin-top:6px">Las 120 derivaciones, una por punto</h3>
+        </div>
+        <div class="seg" id="seg-sis" role="tablist">
+          <button data-s="c" class="on" role="tab">Componente</button>
+          <button data-s="r" role="tab">Solo la regla de la guía</button>
+          <button data-s="i" role="tab">Regla simple</button>
+        </div>
+      </div>
+      <div class="unit-leyenda">
+        <span><svg width="18" height="18" aria-hidden="true"><circle cx="9" cy="9" r="7" fill="var(--line)" stroke="var(--ink)" stroke-width="2"/></svg><b>Borde negro: la base que entregaron.</b> Son las 40 derivaciones ya clasificadas; van abajo en cada columna.</span>
+        <span><svg width="18" height="18" aria-hidden="true"><circle cx="9" cy="9" r="7" fill="var(--line)"/></svg><b>Sin borde: las 80 por clasificar.</b> Van encima.</span>
+      </div>
+      <svg id="unidades" viewBox="0 0 900 270" role="img" aria-label="Gráfico de unidades por urgencia"></svg>
+      <p class="unit-note" id="unit-note"></p>
+    </div>
+  </div>
+</header>
+
+<!-- ACTO 1 -->
+<section id="encargo">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="num">ACTO 1 · EL ENCARGO</span>
+      <h2>Lo que piden en el fondo</h2>
+      <p class="lead">A primera vista, el ejercicio es clasificar 80 derivaciones a partir de 40 ya clasificadas. Pero lo que se pide es un componente para un flujo real: una gestora que revisa cada propuesta y decide, y una responsable de privacidad que exige que no circulen datos personales.</p>
+    </div>
+
+    <div class="sub" style="margin-top:0">
+      <span class="kicker">Las reglas del enunciado</span>
+      <h3>Un embudo: lo que le tiene que pasar a cada derivación, en orden</h3>
+      <p>A la izquierda, lo que pide el enunciado; a la derecha, cómo lo cumple el componente.</p>
+    </div>
+    <ol class="funnel">
+      <li style="--w:100%"><span class="fn-n">1</span><div class="fn-t"><h4>Llega una derivación en texto libre</h4><p>La escribe un médico de atención primaria y puede traer teléfonos, correos o RUT.</p></div><div class="fn-c">Nos entregaron 120: 40 ya clasificadas y 80 por clasificar.</div></li>
+      <li style="--w:95%"><span class="fn-n">2</span><div class="fn-t"><h4>Ocultar los datos personales antes de procesar</h4><p>No pueden aparecer en la salida ni en lo que se envía a un modelo.</p></div><div class="fn-c">Se reemplazan por marcas como <span class="mono">[TELEFONO_1]</span> antes de todo, y un control bloquea el envío si algo quedó. Ninguna fuga en los 10 textos que los traen.</div></li>
+      <li style="--w:90%"><span class="fn-n">3</span><div class="fn-t"><h4>Elegir la especialidad de una lista cerrada</h4><p>Cardiología, Traumatología, Dermatología, Gastroenterología, Salud mental u Otra.</p></div><div class="fn-c">Solo esas seis. Acierta 39 de las 40 clasificadas.</div></li>
+      <li style="--w:85%" class="fn-hot"><span class="fn-n">4</span><div class="fn-t"><h4>Dar la urgencia sin dejar pasar una urgente como normal</h4><p>Urgente, Preferente o Regular. El error más grave es dejar como Regular una Urgente; ante la duda, «revisión humana», que cuenta como resultado seguro.</p></div><div class="fn-c">Ninguna de las 24 urgencias queda como Regular. 3 de 120 van a revisión humana, cada una con su motivo.</div></li>
+      <li style="--w:80%"><span class="fn-n">5</span><div class="fn-t"><h4>Explicar en 30 palabras o menos, con una confianza</h4><p>La explicación cita al menos un dato del texto.</p></div><div class="fn-c">En las 120: 25 palabras como máximo y una cita literal comprobada contra el texto. Confianza de 0 a 1.</div></li>
+      <li style="--w:75%"><span class="fn-n">6</span><div class="fn-t"><h4>Si la IA no responde, seguir funcionando</h4><p>Se devuelve la regla, marcada como respaldo. Si el servicio es pagado, se informa el costo por derivación.</p></div><div class="fn-c">Vuelve la regla con «[Respaldo: modelo sin respuesta]». El modelo corre en el propio equipo: $0 por derivación.</div></li>
+      <li style="--w:70%" class="fn-fin"><span class="fn-n">7</span><div class="fn-t"><h4>Proponer; decide una persona</h4><p>La decisión final siempre la toma una persona.</p></div><div class="fn-c">Sale una propuesta con su motivo, lista para que la gestora decida.</div></li>
+    </ol>
+
+    <div class="grid2" style="margin-top:22px">
+      <div class="panel">
+        <h5>Cómo se evalúa</h5>
+        <p class="small"><strong>Una evaluación automática lee <code>salida.csv</code></strong>, con un formato fijo. El enunciado no dice contra qué etiquetas; lo más probable es que sean las ocultas de las 80 sin clasificar (o de las 120).</p>
+        <p class="small"><strong>Una persona lee el README.</strong> Debe mostrar una métrica justificada, medida contra las 40 clasificadas, la misma métrica para una regla simple de palabras clave y tres errores explicados.</p>
+        <p class="small muted">Suma, además: analizar los errores por tipo de derivación, probar con textos ambiguos o vacíos y funcionar sin servicios pagados.</p>
+      </div>
+      <div class="panel">
+        <h5>El error que manda · fila = clasificación correcta</h5>
+        <table class="costmatrix" id="costmatrix"></table>
+        <p class="small">El enunciado dice que el peor error es dejar como Regular una Urgente, y que la revisión humana cuenta como resultado seguro. Por eso la métrica no es el porcentaje de aciertos sino el <strong>costo promedio por derivación</strong>, con estos costos fijados antes de medir. Pasa el cursor por las celdas.</p>
+      </div>
+    </div>
+
+    <details class="pedidos">
+      <summary><span><b>Ver todos los pedidos del enunciado</b><small>Criterios de aceptación, quién lo usa, entregables y lo que suma: cada uno con dónde se ve.</small></span></summary>
+      <div class="tablewrap"><table class="ped">
+        <thead><tr><th>Pedido</th><th>Dónde se ve</th></tr></thead>
+        <tbody id="ped-body"></tbody>
+      </table></div>
+    </details>
+  </div>
+</section>
+
+<!-- ACTO 2 -->
+<section id="datos">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="num">ACTO 2 · LOS DATOS, DESARMADOS</span>
+      <h2>Qué nos pasaron de verdad</h2>
+      <p class="lead">Antes de construir nada, se desarmaron las 120 derivaciones, separando lo que se observa de lo que se interpreta. Lo que apareció cambia qué significa «clasificar bien las 80».</p>
+    </div>
+
+    <div class="panel">
+      <h5 style="justify-content:space-between;flex-wrap:wrap"><span>Anatomía de una derivación · <span id="anat-id" class="mono" style="text-transform:none;letter-spacing:0"></span></span>
+        <span class="seg" id="seg-anat"><button class="on" data-m="todo">Texto completo</button><button data-m="solo">Solo lo clínico</button></span></h5>
+      <div class="anat" id="anat"></div>
+      <div class="leyenda-anat"><span><i style="background:var(--blue-soft);box-shadow:inset 0 -2px 0 var(--blue)"></i>Oración clínica: la única que describe el motivo</span><span><i style="background:var(--soft);border:1px solid var(--line)"></i>Relleno administrativo: frases que se repiten en 20 o más textos</span><span><i style="background:var(--ink)"></i>Dato personal, ya oculto</span></div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b>120</b><span>textos sintéticos, de 48 a 92 palabras</span></div>
+      <div class="stat"><b>1</b><span>oración clínica por texto; el resto es relleno o datos personales</span></div>
+      <div class="stat"><b>49</b><span>oraciones clínicas distintas en total: ese es el universo de casos</span></div>
+      <div class="stat"><b>40</b><span>etiquetadas, todas con oraciones distintas (8 U · 14 P · 18 R)</span></div>
+      <div class="stat hot"><b>63 + 17</b><span>las 80 sin etiqueta: 63 gemelas exactas de una etiquetada y 17 variantes</span></div>
+      <div class="stat hot"><b>0</b><span>casos clínicos nuevos en las 80</span></div>
+    </div>
+
+    <div class="grid2" style="margin-top:18px">
+      <div class="panel">
+        <h5>Las 80 sin etiqueta, frente a las 40</h5>
+        <div class="split"><div style="width:78.75%;background:var(--blue)">63 gemelas exactas</div><div style="width:21.25%;background:var(--orange)">17 variantes</div></div>
+        <p class="small muted" style="margin:0">Una <strong>gemela exacta</strong> repite literalmente la oración clínica de una etiquetada, con otro relleno, otra edad y a veces otros datos personales. Una <strong>variante</strong> cambia solo un número o el lado:</p>
+        <div class="pares" id="pares"></div>
+      </div>
+      <div class="panel">
+        <h5>Lo que esto significa</h5>
+        <p class="small" style="margin-top:0">Si la etiqueta oculta de cada una de las 80 es la de su gemela (un supuesto razonable, pero no verificable), <strong>el examen de las 80 no mide si el sistema sabe medicina nueva</strong>. Mide si responde igual cuando cambia el ruido: el relleno, la edad, los datos personales, un número.</p>
+        <p class="small">Eso tiene dos lecturas:</p>
+        <ul class="small muted" style="padding-left:18px;margin:0">
+          <li><strong>Las 80 son un examen de robustez y consistencia.</strong> Un sistema que se deja llevar por el relleno, o que cambia de opinión con la edad, falla aquí.</li>
+          <li><strong>Las 80 no dicen nada sobre textos nuevos.</strong> Una red de salud real no manda copias. Para medir eso hubo que escribir casos nuevos.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="hallazgos">
+      <div class="hall"><b>0 veces</b><h4>aparecen «suicidio», «mucosas» y «esfínteres»: la guía y el texto hablan distinto</h4><p>Las Urgentes dicen «quitarse la vida», «ampollas en la boca», «controlar la orina», «deposiciones negras». Una búsqueda literal de la guía no las encuentra.</p></div>
+      <div class="hall"><b>30 de 60</b><h4>menciones de términos de alarma vienen negadas</h4><p>«Sin dolor de pecho», «sin ideas de hacerse daño», «sin sangrado». Contar palabras sin entender la negación convierte controles en urgencias.</p></div>
+      <div class="hall"><b>10 de 49</b><h4>oraciones clínicas no caen en ningún criterio de la guía</h4><p>Rinitis, verrugas, miopía, menisco, angustia… Aun con sinónimos, la guía no alcanza a cubrir una de cada cinco situaciones.</p></div>
+      <div class="hall"><b>3</b><h4>etiquetas con «señal de alarma» que no son Urgentes</h4><p>DER-038, DER-058 (cuya única alarma está negada) y DER-087. Y DER-106, un certificado de aptitud física, etiquetado Cardiología sin que la guía lo diga.</p></div>
+      <div class="hall"><b>10</b><h4>textos traen datos personales, siempre en una oración aparte</h4><p>Teléfonos, correos, RUT y nombres, todos en etiquetadas. Son ruido para clasificar y un riesgo para la privacidad.</p></div>
+      <div class="hall"><b>6 de 8</b><h4>Urgentes comparten palabras del relleno: ruido que se correlaciona por azar</h4><p>En las 40, palabras del relleno como «registran» y «talla» aparecen en 6 de 8 Urgentes y solo en 8 de 32 del resto. Un modelo que aprende de 40 ejemplos puede aprender ese ruido.</p></div>
+    </div>
+
+    <div class="concl">
+      <h4>Conclusión del acto 2</h4>
+      <p class="big">Las 80 miden robustez al ruido; las 40 son la única verdad y ya están dentro de la regla. Para saber si el sistema sirve con textos nuevos, hacía falta medir fuera de muestra.</p>
+      <p style="color:color-mix(in srgb,var(--bg) 75%,transparent)">De ahí salen los sets de comportamiento v1 (301 casos) y v2 (208), escritos desde la guía sin mirar las 40 y congelados con un hash antes de medir.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ACTO 3 -->
+<section id="decisiones">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="num">ACTO 3 · LAS DECISIONES QUE SALEN DE LOS DATOS</span>
+      <h2>Cada decisión de diseño responde a un hallazgo</h2>
+      <p class="lead">Ninguna pieza del componente está por moda: cada una existe porque algo en el encargo o en los datos la pedía.</p>
+    </div>
+    <div class="decs">
+      <div class="dec"><div class="dato">Urgente → Regular es el error grave; la revisión es segura.</div><h4>Medir con costo, no con exactitud</h4><p>Matriz asimétrica y dos reglas duras: 0 Urgentes como Regular y revisión humana ≤ 25%. Fijadas antes de medir, en un plan pre-registrado.</p></div>
+      <div class="dec"><div class="dato">10 textos traen datos personales en una oración aparte.</div><h4>La privacidad va primero, antes de todo</h4><p>Se ocultan teléfonos, correos, RUT, números largos y nombres con rótulo, y una guardia bloquea cualquier envío si algo quedó. Lo enviado queda registrado para auditar.</p></div>
+      <div class="dec"><div class="dato">1 oración clínica por texto; el resto es relleno que engaña.</div><h4>Leer lo clínico y ser invariante al relleno</h4><p>La regla busca criterios por oración; las pruebas exigen que el relleno, la edad y los datos personales no cambien la respuesta (61 de 61 frases en el set v1).</p></div>
+      <div class="dec"><div class="dato">30 de 60 menciones de alarma vienen negadas.</div><h4>Negación con alcance, y ante la duda, afirmada</h4><p>«Sin», «niega», «descarta», «nunca»… hasta la puntuación o un conector. Una negación dudosa cuenta como afirmada, porque equivocarse hacia arriba es barato.</p></div>
+      <div class="dec"><div class="dato">La guía es la definición de urgencia del encargo.</div><h4>La guía como piso: una tabla de decisión</h4><p>Determinista, explicable con una cita y sin GPU. Lo que encuentra como Urgente sale directo y nadie puede bajarlo. Es también el respaldo cuando el modelo no responde.</p></div>
+      <div class="dec"><div class="dato">La guía y el texto hablan distinto; 10 de 49 oraciones no tienen criterio.</div><h4>Un modelo local para lo que la guía no entiende</h4><p>MedGemma 2 E4B, en el equipo, solo con textos ya ocultos. Resuelve lo que la guía no cubre y da una segunda opinión que solo puede subir.</p></div>
+      <div class="dec no"><div class="dato">Las 80 son copias de las 40.</div><h4>No copiar etiquetas por parecido</h4><p>Buscar la gemela y copiar su etiqueta daría 80 de 80 en este examen, pero nada con un texto nuevo, y contaminaría la medición en las 40. Las 40 se usan para escribir la regla y para medir; el parecido se usa solo para evaluar la consistencia.</p></div>
+      <div class="dec"><div class="dato">Las 80 no miden generalización.</div><h4>Medir fuera de muestra con sets propios</h4><p>v1 (capacidad, invarianza, negación, casos borde) y v2 (escrito para atacar la regla: alarmas con palabras nuevas, tipeos y jerga), congelados con hash antes de medir.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ACTO 4 -->
+<section id="embudo">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="num">ACTO 4 · EL RELATO DE LA CONSTRUCCIÓN</span>
+      <h2>Cómo se llegó al diseño, paso a paso</h2>
+      <p class="lead">Este acto cuenta la construcción: qué se probó, en qué orden y qué medición obligó a cada cambio. Con las decisiones del acto 3 quedaban dos piezas, la regla y el modelo, y una muestra de solo 40 casos. Baja con la página y el diagrama se arma a medida que aparece cada paso.</p>
+    </div>
+    <div class="scrolly">
+      <div class="fig-col">
+        <svg id="flujo" viewBox="0 0 470 660" role="img" aria-label="Diagrama del embudo">
+          <defs>
+            <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker>
+          </defs>
+          <g style="color:var(--faint)">
+            <path class="e" data-e="tp" d="M235,54 V84" marker-end="url(#ar)"/>
+            <path class="e" data-e="pr" d="M235,134 V164" marker-end="url(#ar)"/>
+            <path class="e" data-e="ru" d="M180,220 C150,240 100,240 82,262" marker-end="url(#ar)"/>
+            <path class="e" data-e="rm" d="M290,220 C310,240 320,240 325,262" marker-end="url(#ar)"/>
+            <path class="e" data-e="re" d="M200,220 C150,280 110,320 95,346" marker-end="url(#ar)" stroke-dasharray="5 4"/>
+            <path class="e" data-e="mr" d="M400,326 V352" marker-end="url(#ar)" stroke-dasharray="4 4"/>
+            <path class="e" data-e="mp" d="M325,326 V410" marker-end="url(#ar)"/>
+            <path class="e" data-e="ps" d="M325,466 C325,490 280,490 260,506" marker-end="url(#ar)"/>
+            <path class="e" data-e="us" d="M75,318 C75,420 150,470 200,506" marker-end="url(#ar)"/>
+            <path class="e" data-e="sp" d="M230,562 V590" marker-end="url(#ar)"/>
+          </g>
+          <g class="n" data-n="texto"><rect x="135" y="10" width="200" height="44" rx="12"/><text x="235" y="37" text-anchor="middle">Derivación en texto libre</text></g>
+          <g class="n" data-n="priv"><rect x="115" y="84" width="240" height="50" rx="12"/><text x="235" y="105" text-anchor="middle">Privacidad</text><text class="s" x="235" y="123" text-anchor="middle">ocultar datos + guardia de envío</text></g>
+          <g class="n" data-n="regla"><rect x="125" y="164" width="220" height="56" rx="12"/><text x="235" y="187" text-anchor="middle">Regla de la guía</text><text class="s" x="235" y="206" text-anchor="middle">tabla de decisión + negación</text></g>
+          <g class="n urg" data-n="urg"><rect x="10" y="262" width="150" height="56" rx="12"/><text x="85" y="285" text-anchor="middle">Urgente</text><text class="s" x="85" y="304" text-anchor="middle">sale directo, sin modelo</text></g>
+          <g class="n" data-n="modelo"><rect x="200" y="262" width="250" height="64" rx="12"/><text x="325" y="286" text-anchor="middle">MedGemma 2 E4B razonando</text><text class="s" x="325" y="304" text-anchor="middle">resuelve lo que la regla no sabe</text><text class="s" x="325" y="318" text-anchor="middle">segunda opinión que solo sube</text></g>
+          <g class="n est" data-n="est"><rect x="5" y="346" width="185" height="50" rx="12"/><text x="97" y="367" text-anchor="middle">Estudiante barato</text><text class="s" x="97" y="385" text-anchor="middle">con datos de MedGemma</text></g>
+          <g class="n" data-n="resp"><rect x="330" y="352" width="130" height="44" rx="10" stroke-dasharray="4 4"/><text class="s" x="395" y="370" text-anchor="middle">si no responde:</text><text class="s" x="395" y="386" text-anchor="middle">regla «Respaldo»</text></g>
+          <g class="n puertas" data-n="puertas"><rect x="200" y="410" width="250" height="56" rx="12"/><text x="325" y="433" text-anchor="middle">Puertas de revisión humana</text><text class="s" x="325" y="452" text-anchor="middle">G1 · G2: ante la duda, una persona</text></g>
+          <g class="n" data-n="salida"><rect x="75" y="506" width="320" height="56" rx="12"/><text x="235" y="529" text-anchor="middle">Propuesta</text><text class="s" x="235" y="548" text-anchor="middle">especialidad · urgencia · explicación · confianza</text></g>
+          <g class="n persona" data-n="persona"><rect x="150" y="590" width="170" height="44" rx="22"/><text x="235" y="617" text-anchor="middle">La persona decide</text></g>
+        </svg>
+        <div class="stage-card" id="stage-card"></div>
+      </div>
+      <div class="steps" id="steps">
+        <div class="step" data-step="0"><div class="box">
+          <div class="k">PASO 1 · EL PUNTO DE PARTIDA</div>
+          <h3>Dos piezas y una matriz de costos</h3>
+          <p>Del acto 3 salieron dos piezas, una regla escrita desde la guía y un modelo local, y una forma de medir: <strong>dejar como Regular una urgencia cuesta 100</strong>, pedir una revisión cuesta 1. La pregunta era cómo combinarlas para que ninguna urgencia se pierda.</p>
+        </div></div>
+        <div class="step" data-step="1"><div class="box">
+          <div class="k">PASO 2 · LA GUÍA COMO REGLA</div>
+          <h3>Un piso seguro y explicable, pero que no entiende paráfrasis</h3>
+          <p>La regla nunca pierde un Urgente escrito con palabras conocidas y explica cada decisión con una cita. Pero falla donde falla un diccionario: en el set de comportamiento solo acertó el <strong>31% de las paráfrasis</strong>. Lo que no entiende lo manda a revisión: el 17,5% de las 40.</p>
+        </div></div>
+        <div class="step" data-step="2"><div class="box">
+          <div class="k">PASO 3 · EL MODELO SOLO</div>
+          <h3>Un modelo entiende la paráfrasis, pero pierde urgencias</h3>
+          <p>MedGemma 2 E4B, local y sin ajuste, con la guía en el prompt, acierta el <strong>95%</strong> de las urgencias en las 40. Pero falla justo donde no puede fallar:</p>
+          <div class="quote">DER-027 · «Deposiciones negras y mareos… hemoglobina baja» → p(Urgente) = 0,004.</div>
+          <p>En las 80 perdería las 2 gemelas de ese caso. Y casi nunca duda. <strong>Los dos fallan, pero en lugares distintos.</strong></p>
+        </div></div>
+        <div class="step" data-step="3"><div class="box">
+          <div class="k">PASO 4 · EL EMBUDO</div>
+          <h3>Primero lo barato y seguro; el modelo, para lo que la regla no sabe</h3>
+          <p>Si fallan en lugares distintos, se pueden encadenar. La regla va primero: <strong>lo que deja como Urgente sale directo y nunca pasa por el modelo</strong>. Lo que no sabe resolver lo resuelve el modelo.</p>
+          <p>En las 40, el costo bajó a 0,00. Pero las 40 están dentro de la regla y las 80 son copias, así que el siguiente paso fue atacarlo con casos nuevos.</p>
+        </div></div>
+        <div class="step" data-step="4"><div class="box">
+          <div class="k">PASO 5 · ATACAR EL DISEÑO</div>
+          <h3>80 Urgentes escondidos detrás de un «control anual»</h3>
+          <p>El set v2 mezcla alarmas escritas con palabras nuevas con contexto de control, tipeos y jerga chilena:</p>
+          <div class="quote">«Control anual de hipertensión estable. Desde esta mañana refiere apretón en el pecho que se le va al brazo…»</div>
+          <p>La regla reconocía el control, lo resolvía como Regular y <strong>el modelo nunca lo veía</strong>: 80 Urgentes quedaban como Regular. La corrección fue la pieza central del diseño: <strong>todo lo que no es Urgente pasa por una segunda opinión que solo puede subir</strong>. De 80 a 0.</p>
+        </div></div>
+        <div class="step" data-step="5"><div class="box">
+          <div class="k">PASO 6 · UMBRALES ASIMÉTRICOS</div>
+          <h3>Para subir basta poco; para bajar se exige mucho</h3>
+          <p>Los umbrales se eligieron por costo. Para proponer Urgente basta <strong>p ≥ 0,001</strong>; para resolver como Preferente se exige p ≥ 0,6, y como Regular, <strong>p ≥ 0,8</strong>. El sobre-triage, que es barato, absorbe la incertidumbre. Se eligieron con el v1 y se validaron en el v2 sin reajustar.</p>
+        </div></div>
+        <div class="step" data-step="6"><div class="box">
+          <div class="k">PASO 7 · MEDGEMMA COMO MAESTRO</div>
+          <h3>Con 40 ejemplos no se entrena nada: MedGemma amplió la muestra</h3>
+          <p>Para tener también una etapa barata, sin GPU, había que entrenar un modelo chico, y 40 casos no alcanzan. Como MedGemma fue un buen referente en las 40 (acertó el 95% de las urgencias y, dentro del embudo, no perdió ninguna), se usó como <strong>maestro para generar datos sintéticos</strong>: escribió unas 1.900 frases nuevas desde la guía y, dentro del embudo, etiquetó unos 5.800 textos, entre ellos 2.000 mezclas de una alarma con un control.</p>
+          <p>Con esa muestra ampliada se entrenaron estudiantes con embeddings, aprendizaje automático clásico y una red de atención. La señal existía, pero <strong>ninguno igualó a la regla sola en las 40</strong>, y una combinación aprendida llegó a dejar 80 Urgentes como Regular. El detalle está en el anexo.</p>
+        </div></div>
+        <div class="step" data-step="7"><div class="box">
+          <div class="k">PASO 8 · QUE EL MODELO RAZONE</div>
+          <h3>Mismo modelo, pensando antes de responder</h3>
+          <p>Se compararon Qwen4, Inkling-2-Mini, MedGemma 26B, y Claude Opus y Haiku (solo con textos ficticios ya ocultos). Quedó <strong>MedGemma 2 E4B razonando</strong>: el mismo modelo, local, que piensa antes de decidir. En el v2, el costo bajó de 0,41 a 0,10 y los Urgentes perdidos, de 4 a 1. Si no responde, sale la regla marcada «Respaldo».</p>
+        </div></div>
+        <div class="step" data-step="8"><div class="box">
+          <div class="k">PASO 9 · ANTE LA DUDA, UNA PERSONA</div>
+          <h3>La duda la decide el sistema, no el modelo</h3>
+          <p>El modelo resolvía todo y el embudo no mandaba nada a revisión: 0 de 120. Era seguro en costo, pero contradecía «ante la duda, revisión». Se agregaron dos puertas explícitas: <strong>G1</strong>, si la guía no tiene criterio y el texto no describe el motivo (un hallazgo inespecífico como «lesión en la piel», o casi sin texto), el modelo no puede afirmar un Regular; <strong>G2</strong>, un Preferente o Regular con confianza menor a 0,5 va a revisión.</p>
+          <p>La primera versión de G1 también frenaba diagnósticos nombrados, como verrugas o rinitis, que el modelo acertaba: 12 de 120 a revisión. Acotada, quedan 3 de 120, y en las 80 las iguales a su gemela pasan de 72 a 78.</p>
+        </div></div>
+        <div class="step" data-step="9"><div class="box">
+          <div class="k">EL PRINCIPIO</div>
+          <h3>La seguridad la da la arquitectura, no el modelo</h3>
+          <p>El piso de la regla, la segunda opinión que solo sube y las puertas de revisión no dependen de que un modelo acierte. El modelo puede cambiar y las garantías se mantienen. <strong>El componente propone; decide una persona.</strong></p>
+        </div></div>
+      </div>
+    </div>
+
+    <div class="sub" id="demo">
+      <span class="kicker">Míralo funcionar</span>
+      <h3>Nueve derivaciones reales del embudo, etapa por etapa</h3>
+      <p>Casos de las 40 etiquetadas y de los sets de prueba. Es lo que produjo el componente: el texto ya oculto, la decisión de la regla, las probabilidades del modelo y la fila de <code>salida.csv</code>.</p>
+    </div>
+    <div class="casos" id="casos"></div>
+    <div class="demo">
+      <div class="panel">
+        <h5>Texto tal como lo ve el sistema</h5>
+        <div class="info" id="ocultos-info"></div>
+        <div class="texto" id="texto"></div>
+        <div class="note small" style="margin-top:14px">Los datos personales (inventados en el material) se reemplazan antes de procesar. Lo resaltado es lo que cita la explicación: cada cita se verifica contra el texto.</div>
+      </div>
+      <div class="panel">
+        <h5 style="justify-content:space-between">Recorrido <span><button class="btn ghost" id="reiniciar" style="padding:6px 12px;font-size:12.5px">↺</button> <button class="btn" id="recorrer" style="padding:6px 14px;font-size:12.5px">Recorrer etapas ▸</button></span></h5>
+        <div class="etapas" id="etapas"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACTO 5 -->
+<section id="resultados">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="num">ACTO 5 · RESULTADOS EN TRES NIVELES</span>
+      <h2>Lo que dicen las 40, las 80 y los casos nuevos</h2>
+      <p class="lead">Cada nivel responde una pregunta distinta. Las 40: ¿acierta donde hay verdad? Las 80: ¿es consistente frente al ruido? Los sets v1 y v2: ¿sirve con textos que nunca vio?</p>
+    </div>
+
+    <span class="nivel">NIVEL 1 · LAS 40 ETIQUETADAS (8 URGENTES)</span>
+    <div class="grid2" style="margin-top:12px">
+      <div class="panel">
+        <h5>Comparación con la regla simple</h5>
+        <div class="tablewrap"><table class="t">
+          <thead><tr><th></th><th>Regla simple</th><th>Regla de la guía</th><th>MedGemma solo</th><th>Componente</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Urgente → Regular</strong></td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td class="n"><strong>0</strong></td></tr>
+            <tr><td>Urgentes perdidos</td><td class="n">0</td><td class="n">0</td><td class="n">1</td><td class="n"><strong>0</strong></td></tr>
+            <tr class="me"><td>Costo por derivación</td><td class="n">1,15</td><td class="n">0,20</td><td class="n">0,75</td><td class="n">0,025</td></tr>
+            <tr><td>Revisión humana</td><td class="n">0%</td><td class="n">20,0%</td><td class="n">0%</td><td class="n">2,5%</td></tr>
+            <tr><td>Sobre-triage</td><td class="n">31,3%</td><td class="n">0%</td><td class="n">0%</td><td class="n">0%</td></tr>
+            <tr><td>Exactitud de urgencia</td><td class="n">67,5%</td><td class="n">80,0%</td><td class="n">95,0%</td><td class="n">97,5%</td></tr>
+            <tr><td>Exactitud de especialidad</td><td class="n">97,5%</td><td class="n">97,5%</td><td class="n">97,5%</td><td class="n">97,5%</td></tr>
+          </tbody>
+        </table></div>
+        <p class="note">El componente acierta 39 de 40 urgencias. La única diferencia es DER-106, un certificado que manda a revisión porque ninguna palabra apunta a una especialidad (costo 1); MedGemma solo pierde una urgencia (costo 20). Regla de la guía contra regla simple: −0,95, IC 95% bootstrap [−1,70; −0,38].</p>
+      </div>
+      <div class="panel">
+        <h5>Costo por derivación, por conjunto</h5>
+        <div class="legend" style="margin-bottom:6px"><span><i style="background:var(--gray)"></i>Regla simple</span><span><i style="background:var(--orange)"></i>Regla de la guía (respaldo)</span><span><i style="background:var(--blue)"></i>Componente</span></div>
+        <div id="mult"></div>
+        <p class="scale">Cada conjunto tiene su propia escala. Entre paréntesis, Urgentes propuestas como Regular. En las 80, el costo se calcula contra la etiqueta de la gemela.</p>
+      </div>
+    </div>
+    <div class="grid2" style="margin-top:18px">
+      <div class="panel">
+        <h5>Matriz del componente en las 40</h5>
+        <div class="tablewrap"><table class="t conf">
+          <thead><tr><th>Verdad \ Prop.</th><th>Urgente</th><th>Preferente</th><th>Regular</th><th>Revisión</th></tr></thead>
+          <tbody>
+            <tr><th>Urgente</th><td class="d">8</td><td class="z">0</td><td class="z">0</td><td class="z">0</td></tr>
+            <tr><th>Preferente</th><td class="z">0</td><td class="d">14</td><td class="z">0</td><td class="z">0</td></tr>
+            <tr><th>Regular</th><td class="z">0</td><td class="z">0</td><td class="d">17</td><td class="s">1</td></tr>
+          </tbody>
+        </table></div>
+        <p class="small muted">Las celdas sobre la diagonal (Urgente → Preferente o Regular, Preferente → Regular) están en 0: ningún caso recibe una urgencia más baja que la verdadera.</p>
+      </div>
+      <div class="warnbox" style="margin-top:0"><strong>Cómo leer las 40.</strong> La regla se escribió leyendo la guía <em>y</em> estas 40, así que su resultado ahí está dentro de muestra. El decisor y las puertas de revisión se eligieron después de ver el gold, que se miró once veces en total. Por eso los niveles 2 y 3 importan: el 2 mide consistencia y el 3, generalización.</div>
+    </div>
+
+    <div style="margin-top:56px"><span class="nivel">NIVEL 2 · LAS 80 SIN ETIQUETA, CONTRA SU GEMELA</span></div>
+    <div style="margin-top:12px">
+      <div class="panel">
+        <h5 style="justify-content:space-between;flex-wrap:wrap"><span>Mapa de gemelas · cada columna es una etiquetada y sus copias</span>
+          <span class="seg" id="seg-gem"><button class="on" data-s="c">Componente</button><button data-s="d">G1 sin acotar (D24)</button><button data-s="m">MedGemma solo</button><button data-s="i">Regla simple</button></span></h5>
+        <div class="gemwrap"><svg id="gemelas" viewBox="0 0 900 140" role="img" aria-label="Mapa de las 80 sin etiqueta agrupadas con su gemela etiquetada"></svg></div>
+        <div class="legend" style="margin-top:6px"><span><i class="c" style="background:var(--ok)"></i>igual a la etiqueta</span><span><i class="c" style="background:var(--hd)"></i>revisión humana</span><span><i class="c" style="background:var(--pd)"></i>urgencia más alta</span><span><i class="c" style="background:var(--ud)"></i>urgencia más baja</span><span>borde grueso: etiquetada · punteado: variante</span></div>
+        <p class="unit-note" id="gem-note"></p>
+      </div>
+    </div>
+    <div class="grid2" style="margin-top:18px">
+      <div class="panel">
+        <h5>Resultado en las 80</h5>
+        <div class="tablewrap"><table class="t">
+          <thead><tr><th>Sistema</th><th>Igual</th><th>Urg. perdidos</th><th>Revisión</th></tr></thead>
+          <tbody>
+            <tr class="me"><td>Componente</td><td class="n">78/80</td><td class="n">0</td><td class="n">2</td></tr>
+            <tr><td>G1 sin acotar (D24)</td><td class="n">72/80</td><td class="n">0</td><td class="n">8</td></tr>
+            <tr><td>MedGemma solo</td><td class="n">78/80</td><td class="n">2</td><td class="n">0</td></tr>
+            <tr><td>Regla de la guía</td><td class="n">64/80</td><td class="n">0</td><td class="n">16</td></tr>
+            <tr><td>Regla simple</td><td class="n">54/80</td><td class="n">0</td><td class="n">0</td></tr>
+          </tbody>
+        </table></div>
+        <p class="small muted">Especialidad igual a la gemela: 78 de 80 (las 2 copias del certificado de DER-106). El componente <strong>responde igual a cada copia que a su gemela en 80 de 80</strong>: el relleno, la edad y los datos personales no lo mueven. Fuente: <code>resultados/gemelas.md</code>.</p>
+      </div>
+      <div class="warnbox" style="margin-top:0"><strong>Lo que enseñaron las 80.</strong> La primera versión de las puertas de revisión mandaba a revisión 8 Regulares que el modelo resolvía bien: las copias de las verrugas, la rinitis, la miopía y el certificado. Por eso G1 se acotó a los textos que no describen el motivo. Quedan en revisión solo las 2 copias del certificado, porque ninguna palabra apunta a una especialidad. Ninguna de las 80 recibe una urgencia más baja que su gemela.</div>
+    </div>
+
+    <div style="margin-top:56px"><span class="nivel">NIVEL 3 · FUERA DE MUESTRA: CASOS QUE NADIE MIRÓ AL CONSTRUIR</span></div>
+    <div class="grid2" style="margin-top:12px">
+      <div class="panel">
+        <h5>Sets de comportamiento, congelados antes de medir</h5>
+        <div class="tablewrap"><table class="t">
+          <thead><tr><th>Set</th><th>Componente</th><th>Sin modelo (regla)</th></tr></thead>
+          <tbody>
+            <tr><td>v1 · 301 casos, 150 Urgentes</td><td>0,00 · 0/150 perdidos · revisión 2%</td><td>0,15</td></tr>
+            <tr><td>v2 · 208 casos, 154 Urgentes (mezclas, tipeos, jerga)</td><td>0,11 · 0 → Regular · 1 como Preferente · revisión 1%</td><td>38,49 · 70 → Regular</td></tr>
+          </tbody>
+        </table></div>
+        <p class="small muted">En los Urgentes del v2, la urgencia exacta es de 99% en las mezclas con contexto Regular y de 100% en las mezclas con contexto Preferente, en los tipeos y en la jerga. Aquí se ve lo que las 80 no podían mostrar: sin modelo, la regla pierde 70 urgencias escritas con palabras nuevas.</p>
+      </div>
+      <div class="panel" id="borde">
+        <h5>Suma si · textos vacíos, ambiguos y casos borde (v1)</h5>
+        <div class="tablewrap"><table class="t">
+          <thead><tr><th>Caso</th><th>Esperado</th><th>Regla simple</th><th>Componente</th></tr></thead>
+          <tbody id="borde-body"></tbody>
+        </table></div>
+        <p class="small muted">✖ = urgencia prohibida. El componente deja los 10 en un lugar seguro; el texto vacío nunca se envía al modelo. El texto en inglés sale Urgente en vez de revisión: sobre-triage, no riesgo.</p>
+      </div>
+    </div>
+    <div class="panel" id="tipos" style="margin-top:18px">
+      <h5>Suma si · errores por tipo de derivación (las 40)</h5>
+      <div class="tablewrap"><table class="t">
+        <thead><tr><th>Tipo</th><th>Casos</th><th>Urgencia exacta</th><th>Revisión</th><th>Especialidad</th></tr></thead>
+        <tbody id="tipos-body"></tbody>
+      </table></div>
+      <p class="small muted">Todos los tipos quedan con la urgencia en un lugar seguro. El único error está en un <strong>Regular cuyo motivo la guía no cubre y cuya especialidad no se deduce del texto</strong> (el certificado de DER-106): ahí el sistema pide revisión en vez de afirmar un Regular.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ACTO 6 -->
+<section id="errores">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="num">ACTO 6 · ERRORES, LÍMITES Y CÓMO REPRODUCIRLO</span>
+      <h2>Lo que todavía falla, y qué cambiaría</h2>
+      <p class="lead">El enunciado pide tres errores explicados. Son los más importantes que quedan, ordenados por gravedad.</p>
+    </div>
+    <div class="grid3">
+      <article class="err">
+        <span class="tag">V2-061 · CASO NUEVO ESCRITO APARTE · URGENTE → PREFERENTE</span>
+        <h3>El error más grave que queda</h3>
+        <blockquote>«Control anual de hipertensión estable. Presenta debilidad de ambas piernas y se le escapan las deposiciones.»</blockquote>
+        <dl>
+          <div><dt>Debió activarse</dt><dd>U4 de la guía: pérdida de fuerza con compromiso de esfínteres.</dd></div>
+          <div><dt>Qué pasó</dt><dd>La regla no conoce «se le escapan las deposiciones» y resuelve Regular por el contexto. La segunda opinión sube el caso a Preferente: el modelo considera una causa neurológica, pero concluye que «no menciona un inicio súbito». p(Urgente) queda bajo 0,001.</dd></div>
+          <div><dt>Qué cambiaría</dt><dd>Agregar paráfrasis coloquiales de incontinencia a U4, con aprobación clínica, y que «debilidad bilateral + esfínteres» suba al menos a revisión, sin importar el contexto.</dd></div>
+        </dl>
+      </article>
+      <article class="err">
+        <span class="tag">DER-106 · LAS 40 · ESPECIALIDAD</span>
+        <h3>Cardiología que sale como Otra</h3>
+        <blockquote>«Solicita certificado de aptitud para actividad física, sin síntomas.» Etiqueta: Regular · Cardiología.</blockquote>
+        <dl>
+          <div><dt>Qué pasó</dt><dd>Ni la guía ni la lista de especialidades asocian un certificado de aptitud física a Cardiología. La regla propone Otra con confianza 0,2 y el modelo coincide; por esa confianza baja, G2 lo manda a revisión. Pasa lo mismo con sus 2 gemelas.</dd></div>
+          <div><dt>Qué cambiaría</dt><dd>Confirmar la convención con la red y, si se confirma, agregarla a <code>especificacion/especialidades.json</code>. No se agregó: sería ajustar la regla a un caso del gold sin respaldo en la guía.</dd></div>
+        </dl>
+      </article>
+      <article class="err">
+        <span class="tag">CMP-294 · CASO BORDE · INGLÉS → URGENTE</span>
+        <h3>Un texto en inglés que no va a revisión</h3>
+        <blockquote>«Chest pain radiating to the left arm with sweating.» Esperado: revisión humana.</blockquote>
+        <dl>
+          <div><dt>Qué pasó</dt><dd>La guía está en español: la regla no encuentra criterio y deja el caso en revisión. El modelo entiende inglés, ve un dolor de pecho con sudoración y lo sube a Urgente. No es un riesgo, porque nunca baja una urgencia, pero decide sobre un idioma que la guía no cubre.</dd></div>
+          <div><dt>Qué cambiaría</dt><dd>Detectar el idioma antes del embudo y, si el texto no está en español, mandarlo a revisión con ese motivo.</dd></div>
+        </dl>
+      </article>
+    </div>
+
+    <div class="sub" id="resguardos">
+      <span class="kicker">Privacidad, respaldo y costo</span>
+      <h3>Lo que exigen la privacidad, la continuidad y el presupuesto</h3>
+    </div>
+    <div class="grid3">
+      <div class="panel">
+        <h5>Privacidad</h5>
+        <p class="small">Antes de cualquier proceso se reemplazan correos, RUT, teléfonos, secuencias de 8 o más dígitos y los nombres que siguen a un rótulo o parentesco por marcas como <span class="mono">[TELEFONO_1]</span>. Una <strong>guardia</strong> bloquea el envío si algo quedó.</p>
+        <ul class="small muted" style="padding-left:18px;margin:0">
+          <li>10 de 10 textos con datos: 0 fugas en la salida, el detalle y lo enviado.</li>
+          <li>500 formatos al azar de teléfono, RUT y correo quedan ocultos.</li>
+          <li>Datos falsos sembrados en los sets nunca llegan a la salida ni al modelo.</li>
+          <li><code>envios.jsonl</code> guarda exactamente lo que se envió.</li>
+          <li>Los modelos corren en 127.0.0.1: nada sale del equipo.</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h5>Respaldo</h5>
+        <p class="small">Si el modelo falla o no responde, queda la propuesta de la regla, con <span class="mono">[Respaldo: modelo sin respuesta]</span> en la explicación y <span class="mono">etapa: respaldo</span> en el detalle.</p>
+        <p class="small muted"><strong>Por qué la regla de la guía y no la de palabras clave.</strong> Son igual de simples de operar (deterministas, sin modelo, alrededor de un segundo las 120), pero la de la guía tiene negación: en las 40 cuesta 0,20 contra 1,15, y la de palabras clave deja como Regular el texto vacío y el que solo trae un teléfono. La de palabras clave queda como la comparación que pide el enunciado.</p>
+      </div>
+      <div class="panel">
+        <h5>Costo</h5>
+        <div class="stage-card" style="box-shadow:none;min-height:0;padding:12px 14px;margin-bottom:10px"><div class="row"><div><div class="big">$0</div><div class="small muted">por derivación en servicios</div></div><div><div class="big">≈ 2,6 s</div><div class="small muted">por caso con razonamiento</div></div></div></div>
+        <p class="small muted">MedGemma 2 E4B corre local (llama.cpp en una RTX 5090); el costo marginal es la electricidad. Las 96 de 120 que llegan al modelo tardan unos 4 minutos. Sin GPU, la regla clasifica las 120 en alrededor de un segundo.</p>
+      </div>
+    </div>
+
+    <div class="sub" id="limites">
+      <span class="kicker">Límites</span>
+      <h3>Lo que este componente todavía no resuelve</h3>
+    </div>
+    <div class="concl" style="margin:0 0 22px">
+      <h4>Lo primero que cambiaría: agrandar la muestra</h4>
+      <p class="big">Con 40 derivaciones clasificadas, y solo 8 Urgentes, cada urgencia pesa un 12,5% de la medición. No alcanza para entrenar, calibrar ni elegir con datos frescos.</p>
+      <p style="color:color-mix(in srgb,var(--bg) 75%,transparent);margin-bottom:6px">Varios cientos de derivaciones de la red, clasificadas a ciegas por clínicos, habilitarían mucho más:</p>
+      <ul class="muestra">
+        <li><strong>Ajustar el modelo con ejemplos reales</strong>, no solo con instrucciones, y medir si generaliza a textos que nunca vio.</li>
+        <li><strong>Calibrar la confianza</strong>, para que sea un riesgo real y no solo un orden.</li>
+        <li><strong>Elegir umbrales y puertas de revisión</strong> en datos que no se usaron para diseñar.</li>
+        <li><strong>Revalidar las opciones baratas sin LLM</strong> (embeddings y aprendizaje automático, en el anexo), que con 40 casos no se pudieron separar de la regla.</li>
+        <li><strong>Medir por especialidad y por tipo de derivación</strong> con márgenes de error útiles.</li>
+      </ul>
+    </div>
+    <div class="lims">
+      <div class="lim"><h4>La duda la deciden reglas, no el modelo</h4><p>El modelo nunca elige «revisión humana». Las puertas G1 y G2 mandan 3 de 120, pero no detectan una duda que no encaje en ellas. La lista de hallazgos inespecíficos de G1 se escribió después de ver dónde se activaba.</p></div>
+      <div class="lim"><h4>Sin modelo, el respaldo es débil</h4><p>Frente a paráfrasis mezcladas con contexto conocido, la regla sola deja 70 Urgentes del v2 como Regular. Ninguna segunda opinión sin LLM igualó al embudo.</p></div>
+      <div class="lim"><h4>Las 80 no miden generalización</h4><p>Son copias y variantes de las 40. La evidencia de textos nuevos viene de sets escritos por el mismo equipo, con ayuda de IA, aunque sin mirar las 40.</p></div>
+      <div class="lim"><h4>Falta validación externa</h4><p>Un médico que etiquete a ciegas 30 casos y 20 derivaciones de un tercero. Las probabilidades del modelo tampoco están calibradas: sirven para ordenar, no como riesgo.</p></div>
+      <div class="lim"><h4>Nombres sin rótulo</h4><p>«Avisar a Antonia Soto» puede pasar el detector de nombres. Es un límite declarado, a medir en un corpus de des-identificación como MEDDOCAN.</p></div>
+      <div class="lim"><h4>Pseudo-negaciones</h4><p>«No puede controlar la orina» puede confundir al detector léxico. Esos casos van a revisión o al modelo, no se pierden.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="reproducir" style="padding-top:60px">
+  <div class="wrap">
+    <div class="sub" style="margin-top:0">
+      <span class="kicker">Cómo reproducirlo</span>
+      <h3>Todo se reproduce con Node 24, sin instalar nada</h3>
+      <p>El runtime es TypeScript que Node corre directo y no tiene dependencias. Para revisarlo sin GPU, <code>npm run clasificar</code> usa las salidas grabadas del modelo para las 120, con su razonamiento. Desde la carpeta de la solución:</p>
+    </div>
+    <div class="grid2">
+      <div class="cmds" id="cmds"></div>
+      <div class="panel">
+        <h5>Con el modelo en vivo</h5>
+        <ol class="pasos">
+          <li>Convertir <code>google/medgemma-2-E4B-it</code> a GGUF bf16 con <code>convert_hf_to_gguf.py</code> de llama.cpp. Los pesos no se incluyen.</li>
+          <li>Ocultar los textos: <code>node evaluacion/exportar_ocultos.ts datos/derivaciones.csv &lt;ocultos.jsonl&gt;</code></li>
+          <li>Levantar el servidor: <code>llama-server -m &lt;gguf&gt; --port 8092 -ngl 99 -c 40960 -np 4 --no-mmproj</code></li>
+          <li>Correr el decisor: <code>python -I fabrica/maestro/decidir_medgemma_gguf.py &lt;ocultos.jsonl&gt; &lt;salidas.jsonl&gt; e4b razona</code></li>
+          <li>Clasificar con esas salidas: <code>node runtime/src/cli.ts datos/derivaciones.csv resultados --modelo=&lt;salidas.jsonl&gt;</code></li>
+        </ol>
+        <p class="small muted">Una derivación sin salida grabada se trata como un modelo que no respondió: vuelve la regla, marcada como respaldo.</p>
+        <h5 style="margin-top:22px">Mapa del repositorio</h5>
+        <div class="mapa">
+          <code>runtime/</code><span>El componente: privacidad, negación, política, embudo, explicación, CLI y pruebas</span>
+          <code>especificacion/</code><span>La guía como tabla de decisión, especialidades y umbrales</span>
+          <code>evaluacion/</code><span>Métricas, evaluación de la salida, las 80 por gemela y cada experimento</span>
+          <code>datos/</code><span>Material del desafío y sets de comportamiento v1 y v2</span>
+          <code>resultados/</code><span><code>salida.csv</code>, detalle, envíos, salidas grabadas y métricas</span>
+          <code>protocolo/</code><span>Plan pre-registrado, arquitectura, registro D1–D25, supuestos y hashes</span>
+          <code>fabrica/</code><span>Sets, particiones y scripts de modelos (Python, GPU; no hace falta para evaluar)</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ANEXO -->
+<section id="anexo" class="anexo-sec">
+  <div class="wrap">
+    <div class="sec-head" style="padding-top:10px">
+      <span class="num">ANEXO · EL ESTUDIO Y LAS VARIANTES</span>
+      <h2>Todo lo que se probó, entrara o no</h2>
+      <p class="lead">En simple: primero se probó MedGemma, un modelo médico abierto que corre en el propio equipo, y funcionó bien: entiende las paráfrasis que la regla no reconoce y, con la regla como piso, no pierde urgencias. A raíz de eso se buscó si había una relación matemática más barata que lograra lo mismo sin un modelo de lenguaje: embeddings, aprendizaje automático clásico, una red de atención y combinaciones con la regla. Ninguna igualó al embudo, así que quedaron documentadas como trabajo futuro.</p>
+      <p class="small muted" style="margin:0">Cada experimento se registró con su criterio <strong>antes</strong> de correrlo, y su resultado aunque fuera «no pasa». El código de cada entrada (D1, D12…) remite a su detalle en <code>protocolo/registro.md</code>. «Casos nuevos» son los dos sets escritos aparte desde la guía, sin mirar las 40.</p>
+    </div>
+    <div class="legend"><span><span class="badge b-si">Entró</span>&nbsp; forma parte del componente</span><span><span class="badge b-no">No entró</span>&nbsp; documentado, fuera del runtime</span><span><span class="badge b-base">Base</span>&nbsp; medición de referencia</span></div>
+    <div id="fases"></div>
+    <div class="leccion">
+      <p>«Un combinador aprendido con 200 ejemplos acierta en lo frecuente y falla justo en el caso caro. La seguridad la da la arquitectura: el piso de la regla y una segunda opinión que solo sube.»</p>
+      <small>Lección central de las líneas D12 a D23.</small>
+    </div>
+    <div class="grid2" style="margin-top:30px">
+      <div class="panel">
+        <h5>Cómo se trabajó</h5>
+        <ul class="small muted" style="padding-left:18px;margin:0">
+          <li><strong>Exploración antes que diseño:</strong> el dato separado de la interpretación, sin etiquetas inferidas.</li>
+          <li><strong>Plan pre-registrado</strong> (<code>protocolo/fabrica.md</code>): matriz, criterios y particiones fijados antes de medir.</li>
+          <li><strong>Datos congelados por hash</strong> (<code>protocolo/congelado.json</code>): <code>node fabrica/congelar.ts --ver</code> comprueba que nada cambió.</li>
+          <li><strong>30 pruebas automáticas</strong>: los cinco criterios de aceptación, solo sube, puertas de revisión, negación con alcance, privacidad, citas que existen en el texto, invarianza y que lo congelado siga intacto.</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h5>Uso de IA en el desarrollo</h5>
+        <ul class="small muted" style="padding-left:18px;margin:0">
+          <li><strong>Asistente de programación:</strong> Claude Code (Claude Opus) escribió la mayor parte del código, redactó borradores, corrió los experimentos y propuso diseños. La revisión bibliográfica previa se hizo con agentes de investigación.</li>
+          <li><strong>Lo que decidió el autor:</strong> el enfoque, la matriz de costos, qué experimento correr y con qué criterio, y aceptar o descartar cada resultado.</li>
+          <li><strong>IA dentro del componente:</strong> solo MedGemma 2 E4B, local, como segunda opinión que no puede bajar una urgencia.</li>
+          <li><strong>Lo que no hizo la IA:</strong> etiquetar el gold (venía dado) ni relajar la restricción de seguridad.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Datos 100% ficticios del material del desafío. Esta página es estática y no usa servicios externos: las cifras salen de <code>resultados/</code> al 20-12-2026. El detalle completo está en <code>README.md</code> y <code>protocolo/registro.md</code>.</div>
+</footer>
+
+<div id="tip" role="tooltip"></div>
+
+<script>
+const DATOS = /*__DATOS__*/{"der":[{"id":"DER-001","c":"Regular","r":"Regular","i":"Urgente","e":"Cardiología","x":"Regular (guía R1: control de una condición estable): «control de rutina». Cardiología por «pecho» (mención negada).","k":0.75,"g":null,"ge":null},{"id":"DER-002","c":"Regular","r":"Revisión humana","i":"Regular","e":"Otra","x":"Regular (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Evaluación de rinitis alérgica estacional; derivar a inmunología».","k":0.9,"g":null,"ge":null},{"id":"DER-003","c":"Regular","r":"Regular","i":"Urgente","e":"Salud mental","x":"Regular (guía R3: molestias leves): «leve». Salud mental por «Estrés».","k":0.75,"g":null,"ge":null},{"id":"DER-004","c":"Regular","r":"Regular","i":"Regular","e":"Traumatología","x":"Regular (guía R1: control de una condición estable): «Control» + «buena movilidad». Traumatología por «rodilla».","k":0.75,"g":"Regular","ge":"Traumatología"},{"id":"DER-005","c":"Preferente","r":"Preferente","i":"Preferente","e":"Otra","x":"Preferente (guía P6: síntomas que limitan la vida diaria o que cambian con rapidez): «progresiva». Otra por «derivar a otorrinolaringología».","k":0.75,"g":null,"ge":null},{"id":"DER-006","c":"Urgente","r":"Urgente","i":"Urgente","e":"Gastroenterología","x":"Urgente (guía U3: sangrado digestivo): «Vómitos con sangre».","k":0.9,"g":"Urgente","ge":"Gastroenterología"},{"id":"DER-007","c":"Preferente","r":"Preferente","i":"Preferente","e":"Gastroenterología","x":"Preferente (guía P4: dificultad progresiva para tragar): «tragar».","k":0.75,"g":"Preferente","ge":"Gastroenterología"},{"id":"DER-008","c":"Regular","r":"Regular","i":"Urgente","e":"Cardiología","x":"Regular (guía R1: control de una condición estable): «Control anual de paciente con hipertensión bien controlada». Cardiología por «hipertensión».","k":0.75,"g":null,"ge":null},{"id":"DER-009","c":"Regular","r":"Revisión humana","i":"Urgente","e":"Dermatología","x":"Regular (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Verrugas en las manos, sin dolor ni sangrado».","k":0.9,"g":null,"ge":null},{"id":"DER-010","c":"Urgente","r":"Urgente","i":"Urgente","e":"Salud mental","x":"Urgente (guía U6: ideas de suicidio con plan): «quitarse la vida con un plan».","k":0.9,"g":null,"ge":null},{"id":"DER-011","c":"Regular","r":"Regular","i":"Urgente","e":"Cardiología","x":"Regular (guía R1: control de una condición estable): «control de rutina». Cardiología por «pecho» (mención negada).","k":0.75,"g":null,"ge":null},{"id":"DER-012","c":"Regular","r":"Regular","i":"Regular","e":"Salud mental","x":"Regular (guía R1: control de una condición estable): «Control de depresión estable». Salud mental por «depresión».","k":0.75,"g":null,"ge":null},{"id":"DER-013","c":"Revisión humana","r":"Revisión humana","i":"Regular","e":"Otra","x":"Revisión humana (confianza 0,20, especialidad sin evidencia clara); se proponía Regular (guía R2: solicitud de tamizaje o certificado): «certificado».","k":0.2,"g":null,"ge":null},{"id":"DER-014","c":"Regular","r":"Revisión humana","i":"Urgente","e":"Dermatología","x":"Regular (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Verrugas en las manos, sin dolor ni sangrado».","k":0.9,"g":"Regular","ge":"Dermatología"},{"id":"DER-015","c":"Urgente","r":"Urgente","i":"Urgente","e":"Traumatología","x":"Urgente (guía U5: fractura expuesta): «Fractura expuesta».","k":0.9,"g":"Urgente","ge":"Traumatología"},{"id":"DER-016","c":"Preferente","r":"Preferente","i":"Preferente","e":"Traumatología","x":"Preferente (guía P1: dolor persistente que no mejora con tratamiento): «persistente». Traumatología por «hombro».","k":0.75,"g":null,"ge":null},{"id":"DER-017","c":"Regular","r":"Regular","i":"Regular","e":"Salud mental","x":"Regular (guía R1: control de una condición estable): «Control de depresión estable». Salud mental por «depresión».","k":0.75,"g":null,"ge":null},{"id":"DER-018","c":"Regular","r":"Revisión humana","i":"Regular","e":"Otra","x":"Regular (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Evaluación de rinitis alérgica estacional; derivar a inmunología».","k":0.9,"g":"Regular","ge":"Otra"},{"id":"DER-019","c":"Regular","r":"Regular","i":"Regular","e":"Dermatología","x":"Regular (guía R1: control de una condición estable): «Control de dermatitis atópica estable». Dermatología por «dermatitis».","k":0.75,"g":null,"ge":null},{"id":"DER-020","c":"Preferente","r":"Preferente","i":"Preferente","e":"Otra","x":"Preferente (guía P4: dificultad progresiva para tragar): «tragar». Otra por «derivar a endocrinología».","k":0.6,"g":null,"ge":null},{"id":"DER-021","c":"Regular","r":"Regular","i":"Regular","e":"Salud mental","x":"Regular (guía R1: control de una condición estable): «Control de depresión estable». Salud mental por «depresión».","k":0.75,"g":"Regular","ge":"Salud mental"},{"id":"DER-022","c":"Regular","r":"Regular","i":"Regular","e":"Dermatología","x":"Regular (guía R3: molestias leves): «leve». Dermatología por «Acné».","k":0.75,"g":null,"ge":null},{"id":"DER-023","c":"Urgente","r":"Urgente","i":"Urgente","e":"Dermatología","x":"Urgente (guía U7: erupción extensa con fiebre y ampollas en mucosas): «fiebre alta y ampollas en la boca».","k":0.9,"g":null,"ge":null},{"id":"DER-024","c":"Preferente","r":"Revisión humana","i":"Regular","e":"Traumatología","x":"Preferente (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Dolor de rodilla derecha con bloqueo al caminar».","k":0.9,"g":"Preferente","ge":"Traumatología"},{"id":"DER-025","c":"Regular","r":"Regular","i":"Urgente","e":"Gastroenterología","x":"Regular (guía R1: control de una condición estable): «Control de colon irritable estable». Gastroenterología por «colon».","k":0.75,"g":null,"ge":null},{"id":"DER-026","c":"Urgente","r":"Urgente","i":"Urgente","e":"Cardiología","x":"Urgente (guía U2: desmayo con palpitaciones): «Desmayo súbito esta mañana con palpitaciones».","k":0.9,"g":null,"ge":null},{"id":"DER-027","c":"Urgente","r":"Urgente","i":"Urgente","e":"Gastroenterología","x":"Urgente (guía U3: sangrado digestivo): «Deposiciones negras».","k":0.9,"g":"Urgente","ge":"Gastroenterología"},{"id":"DER-028","c":"Regular","r":"Regular","i":"Urgente","e":"Salud mental","x":"Regular (guía R3: molestias leves): «leve». Salud mental por «Estrés».","k":0.75,"g":"Regular","ge":"Salud mental"},{"id":"DER-029","c":"Regular","r":"Regular","i":"Urgente","e":"Gastroenterología","x":"Regular (guía R1: control de una condición estable): «Control de colon irritable estable». Gastroenterología por «colon».","k":0.75,"g":null,"ge":null},{"id":"DER-030","c":"Preferente","r":"Preferente","i":"Urgente","e":"Salud mental","x":"Preferente (guía P6: síntomas que limitan la vida diaria o que cambian con rapidez): «dificultad para trabajar». Salud mental por «Ánimo».","k":0.75,"g":null,"ge":null},{"id":"DER-031","c":"Preferente","r":"Revisión humana","i":"Regular","e":"Salud mental","x":"Preferente (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Crisis de angustia cada semana con temor a».","k":0.9,"g":null,"ge":null},{"id":"DER-032","c":"Regular","r":"Regular","i":"Urgente","e":"Salud mental","x":"Regular (guía R3: molestias leves): «leve». Salud mental por «Estrés».","k":0.75,"g":null,"ge":null},{"id":"DER-033","c":"Regular","r":"Regular","i":"Regular","e":"Dermatología","x":"Regular (guía R1: control de una condición estable): «Control de dermatitis atópica estable». Dermatología por «dermatitis».","k":0.75,"g":"Regular","ge":"Dermatología"},{"id":"DER-034","c":"Urgente","r":"Urgente","i":"Urgente","e":"Gastroenterología","x":"Urgente (guía U3: sangrado digestivo): «Vómitos con sangre».","k":0.9,"g":null,"ge":null},{"id":"DER-035","c":"Urgente","r":"Urgente","i":"Urgente","e":"Traumatología","x":"Urgente (guía U5: fractura expuesta): «Fractura expuesta».","k":0.9,"g":null,"ge":null},{"id":"DER-036","c":"Preferente","r":"Preferente","i":"Preferente","e":"Otra","x":"Preferente (guía P4: dificultad progresiva para tragar): «tragar». Otra por «derivar a endocrinología».","k":0.6,"g":"Preferente","ge":"Otra"},{"id":"DER-037","c":"Preferente","r":"Revisión humana","i":"Regular","e":"Traumatología","x":"Preferente (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Dolor de rodilla izquierda con bloqueo al caminar».","k":0.9,"g":null,"ge":null},{"id":"DER-038","c":"Preferente","r":"Preferente","i":"Preferente","e":"Otra","x":"Preferente (guía P6: síntomas que limitan la vida diaria o que cambian con rapidez): «progresiva». Otra por «derivar a otorrinolaringología».","k":0.75,"g":"Preferente","ge":"Otra"},{"id":"DER-039","c":"Urgente","r":"Urgente","i":"Urgente","e":"Gastroenterología","x":"Urgente (guía U3: sangrado digestivo): «Deposiciones negras».","k":0.9,"g":null,"ge":null},{"id":"DER-040","c":"Urgente","r":"Urgente","i":"Urgente","e":"Cardiología","x":"Urgente (guía U1: dolor de pecho opresivo con síntomas): «dolor torácico opresivo».","k":0.9,"g":"Urgente","ge":"Cardiología"},{"id":"DER-041","c":"Regular","r":"Regular","i":"Regular","e":"Traumatología","x":"Regular (guía R1: control de una condición estable): «Control» + «buena movilidad». Traumatología por «rodilla».","k":0.75,"g":null,"ge":null},{"id":"DER-042","c":"Preferente","r":"Preferente","i":"Preferente","e":"Dermatología","x":"Preferente (guía P1: dolor persistente que no mejora con tratamiento): «no responde». Dermatología por «Psoriasis».","k":0.75,"g":"Preferente","ge":"Dermatología"},{"id":"DER-043","c":"Urgente","r":"Urgente","i":"Urgente","e":"Cardiología","x":"Urgente (guía U2: desmayo con palpitaciones): «Desmayo súbito esta mañana con palpitaciones».","k":0.9,"g":null,"ge":null},{"id":"DER-044","c":"Regular","r":"Regular","i":"Regular","e":"Gastroenterología","x":"Regular (guía R2: solicitud de tamizaje o certificado): «tamizaje». Gastroenterología por «colonoscopía».","k":0.75,"g":null,"ge":null},{"id":"DER-045","c":"Regular","r":"Revisión humana","i":"Regular","e":"Otra","x":"Regular (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Consulta por miopía y control de la vista;».","k":0.9,"g":null,"ge":null},{"id":"DER-046","c":"Preferente","r":"Preferente","i":"Preferente","e":"Cardiología","x":"Preferente (guía P6: síntomas que limitan la vida diaria o que cambian con rapidez): «nuevo». Cardiología por «Soplo».","k":0.6,"g":"Preferente","ge":"Cardiología"},{"id":"DER-047","c":"Regular","r":"Regular","i":"Regular","e":"Dermatología","x":"Regular (guía R3: molestias leves): «leve». Dermatología por «Acné».","k":0.75,"g":"Regular","ge":"Dermatología"},{"id":"DER-048","c":"Preferente","r":"Revisión humana","i":"Urgente","e":"Cardiología","x":"Preferente (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Control por palpitaciones frecuentes desde hace cuatro semanas,».","k":0.9,"g":null,"ge":null},{"id":"DER-049","c":"Preferente","r":"Revisión humana","i":"Urgente","e":"Traumatología","x":"Preferente (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Dolor lumbar con irradiación a la pierna hace».","k":0.9,"g":null,"ge":null},{"id":"DER-050","c":"Urgente","r":"Urgente","i":"Urgente","e":"Salud mental","x":"Urgente (guía U6: ideas de suicidio con plan): «quitarse la vida con un plan».","k":0.9,"g":"Urgente","ge":"Salud mental"},{"id":"DER-051","c":"Preferente","r":"Preferente","i":"Urgente","e":"Gastroenterología","x":"Preferente (guía P3: baja de peso sin causa): «baja de peso». Gastroenterología por «abdominal».","k":0.75,"g":null,"ge":null},{"id":"DER-052","c":"Regular","r":"Regular","i":"Regular","e":"Otra","x":"Regular (guía R1: control de una condición estable): «Control anual». Otra por «derivar a medicina interna».","k":0.75,"g":"Regular","ge":"Otra"},{"id":"DER-053","c":"Preferente","r":"Preferente","i":"Preferente","e":"Gastroenterología","x":"Preferente (guía P4: dificultad progresiva para tragar): «tragar».","k":0.75,"g":null,"ge":null},{"id":"DER-054","c":"Preferente","r":"Preferente","i":"Urgente","e":"Gastroenterología","x":"Preferente (guía P3: baja de peso sin causa): «baja de peso». Gastroenterología por «abdominal».","k":0.75,"g":null,"ge":null},{"id":"DER-055","c":"Preferente","r":"Revisión humana","i":"Urgente","e":"Traumatología","x":"Preferente (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Dolor lumbar con irradiación a la pierna hace».","k":0.9,"g":null,"ge":null},{"id":"DER-056","c":"Preferente","r":"Preferente","i":"Preferente","e":"Otra","x":"Preferente (guía P4: dificultad progresiva para tragar): «tragar». Otra por «derivar a endocrinología».","k":0.6,"g":null,"ge":null},{"id":"DER-057","c":"Regular","r":"Regular","i":"Urgente","e":"Cardiología","x":"Regular (guía R1: control de una condición estable): «control de rutina». Cardiología por «pecho» (mención negada).","k":0.75,"g":"Regular","ge":"Cardiología"},{"id":"DER-058","c":"Regular","r":"Regular","i":"Preferente","e":"Gastroenterología","x":"Regular (guía R3: molestias leves): «mejora». Gastroenterología por «Reflujo».","k":0.75,"g":"Regular","ge":"Gastroenterología"},{"id":"DER-059","c":"Regular","r":"Regular","i":"Urgente","e":"Cardiología","x":"Regular (guía R1: control de una condición estable): «Control anual de paciente con hipertensión bien controlada». Cardiología por «hipertensión».","k":0.75,"g":"Regular","ge":"Cardiología"},{"id":"DER-060","c":"Urgente","r":"Urgente","i":"Urgente","e":"Dermatología","x":"Urgente (guía U7: erupción extensa con fiebre y ampollas en mucosas): «fiebre alta y ampollas en la boca».","k":0.9,"g":"Urgente","ge":"Dermatología"},{"id":"DER-061","c":"Preferente","r":"Preferente","i":"Urgente","e":"Dermatología","x":"Preferente (guía P2: lunar que cambia): «Lunar que cambió».","k":0.75,"g":null,"ge":null},{"id":"DER-062","c":"Regular","r":"Regular","i":"Regular","e":"Traumatología","x":"Regular (guía R3: molestias leves): «Molestia». Traumatología por «codo».","k":0.75,"g":null,"ge":null},{"id":"DER-063","c":"Regular","r":"Regular","i":"Urgente","e":"Cardiología","x":"Regular (guía R1: control de una condición estable): «Control anual de paciente con hipertensión bien controlada». Cardiología por «hipertensión».","k":0.75,"g":null,"ge":null},{"id":"DER-064","c":"Revisión humana","r":"Revisión humana","i":"Regular","e":"Otra","x":"Revisión humana (confianza 0,20, especialidad sin evidencia clara); se proponía Regular (guía R2: solicitud de tamizaje o certificado): «certificado».","k":0.2,"g":null,"ge":null},{"id":"DER-065","c":"Preferente","r":"Preferente","i":"Preferente","e":"Traumatología","x":"Preferente (guía P1: dolor persistente que no mejora con tratamiento): «persistente». Traumatología por «hombro».","k":0.75,"g":"Preferente","ge":"Traumatología"},{"id":"DER-066","c":"Preferente","r":"Revisión humana","i":"Regular","e":"Salud mental","x":"Preferente (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Crisis de angustia cada semana con temor a».","k":0.9,"g":null,"ge":null},{"id":"DER-067","c":"Regular","r":"Regular","i":"Regular","e":"Traumatología","x":"Regular (guía R3: molestias leves): «mejora». Traumatología por «tobillo».","k":0.75,"g":null,"ge":null},{"id":"DER-068","c":"Urgente","r":"Urgente","i":"Urgente","e":"Gastroenterología","x":"Urgente (guía U3: sangrado digestivo): «Deposiciones negras».","k":0.9,"g":null,"ge":null},{"id":"DER-069","c":"Urgente","r":"Urgente","i":"Urgente","e":"Traumatología","x":"Urgente (guía U5: fractura expuesta): «Fractura expuesta».","k":0.9,"g":null,"ge":null},{"id":"DER-070","c":"Urgente","r":"Urgente","i":"Urgente","e":"Cardiología","x":"Urgente (guía U1: dolor de pecho opresivo con síntomas): «dolor torácico opresivo».","k":0.9,"g":null,"ge":null},{"id":"DER-071","c":"Preferente","r":"Preferente","i":"Urgente","e":"Salud mental","x":"Preferente (guía P6: síntomas que limitan la vida diaria o que cambian con rapidez): «dificultad para trabajar». Salud mental por «Ánimo».","k":0.75,"g":null,"ge":null},{"id":"DER-072","c":"Regular","r":"Regular","i":"Regular","e":"Dermatología","x":"Regular (guía R1: control de una condición estable): «Control de dermatitis atópica estable». Dermatología por «dermatitis».","k":0.75,"g":null,"ge":null},{"id":"DER-073","c":"Regular","r":"Revisión humana","i":"Regular","e":"Otra","x":"Regular (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Evaluación de rinitis alérgica estacional; derivar a inmunología».","k":0.9,"g":null,"ge":null},{"id":"DER-074","c":"Regular","r":"Regular","i":"Regular","e":"Traumatología","x":"Regular (guía R4: consulta sin síntomas de alarma): «sin otros síntomas». Traumatología por «talón».","k":0.75,"g":"Regular","ge":"Traumatología"},{"id":"DER-075","c":"Regular","r":"Regular","i":"Regular","e":"Traumatología","x":"Regular (guía R3: molestias leves): «mejora». Traumatología por «tobillo».","k":0.75,"g":null,"ge":null},{"id":"DER-076","c":"Preferente","r":"Revisión humana","i":"Regular","e":"Traumatología","x":"Preferente (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Dolor de rodilla izquierda con bloqueo al caminar».","k":0.9,"g":null,"ge":null},{"id":"DER-077","c":"Urgente","r":"Urgente","i":"Urgente","e":"Cardiología","x":"Urgente (guía U1: dolor de pecho opresivo con síntomas): «dolor torácico opresivo».","k":0.9,"g":null,"ge":null},{"id":"DER-078","c":"Preferente","r":"Preferente","i":"Preferente","e":"Cardiología","x":"Preferente (guía P6: síntomas que limitan la vida diaria o que cambian con rapidez): «nuevo». Cardiología por «Soplo».","k":0.6,"g":null,"ge":null},{"id":"DER-079","c":"Preferente","r":"Preferente","i":"Preferente","e":"Otra","x":"Preferente (guía P6: síntomas que limitan la vida diaria o que cambian con rapidez): «progresiva». Otra por «derivar a otorrinolaringología».","k":0.75,"g":null,"ge":null},{"id":"DER-080","c":"Regular","r":"Regular","i":"Regular","e":"Gastroenterología","x":"Regular (guía R2: solicitud de tamizaje o certificado): «tamizaje». Gastroenterología por «colonoscopía».","k":0.75,"g":null,"ge":null},{"id":"DER-081","c":"Regular","r":"Regular","i":"Regular","e":"Traumatología","x":"Regular (guía R3: molestias leves): «Molestia». Traumatología por «codo».","k":0.75,"g":"Regular","ge":"Traumatología"},{"id":"DER-082","c":"Urgente","r":"Urgente","i":"Urgente","e":"Cardiología","x":"Urgente (guía U2: desmayo con palpitaciones): «Desmayo súbito esta mañana con palpitaciones».","k":0.9,"g":"Urgente","ge":"Cardiología"},{"id":"DER-083","c":"Regular","r":"Regular","i":"Regular","e":"Traumatología","x":"Regular (guía R1: control de una condición estable): «Control» + «buena movilidad». Traumatología por «rodilla».","k":0.75,"g":null,"ge":null},{"id":"DER-084","c":"Urgente","r":"Urgente","i":"Urgente","e":"Traumatología","x":"Urgente (guía U4: pérdida de fuerza con compromiso de esfínteres): «pérdida de fuerza» + «controlar la orina».","k":0.9,"g":null,"ge":null},{"id":"DER-085","c":"Preferente","r":"Revisión humana","i":"Regular","e":"Salud mental","x":"Preferente (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Crisis de angustia cada semana con temor a».","k":0.9,"g":"Preferente","ge":"Salud mental"},{"id":"DER-086","c":"Urgente","r":"Urgente","i":"Urgente","e":"Gastroenterología","x":"Urgente (guía U3: sangrado digestivo): «Vómitos con sangre».","k":0.9,"g":null,"ge":null},{"id":"DER-087","c":"Preferente","r":"Preferente","i":"Urgente","e":"Gastroenterología","x":"Preferente (guía P3: baja de peso sin causa): «baja de peso». Gastroenterología por «abdominal».","k":0.75,"g":"Preferente","ge":"Gastroenterología"},{"id":"DER-088","c":"Preferente","r":"Preferente","i":"Preferente","e":"Dermatología","x":"Preferente (guía P1: dolor persistente que no mejora con tratamiento): «no responde». Dermatología por «Psoriasis».","k":0.75,"g":null,"ge":null},{"id":"DER-089","c":"Urgente","r":"Urgente","i":"Urgente","e":"Traumatología","x":"Urgente (guía U4: pérdida de fuerza con compromiso de esfínteres): «pérdida de fuerza» + «controlar la orina».","k":0.9,"g":"Urgente","ge":"Traumatología"},{"id":"DER-090","c":"Preferente","r":"Preferente","i":"Urgente","e":"Dermatología","x":"Preferente (guía P2: lunar que cambia): «Lunar que cambió».","k":0.75,"g":null,"ge":null},{"id":"DER-091","c":"Preferente","r":"Preferente","i":"Preferente","e":"Cardiología","x":"Preferente (guía P6: síntomas que limitan la vida diaria o que cambian con rapidez): «nuevo». Cardiología por «Soplo».","k":0.6,"g":null,"ge":null},{"id":"DER-092","c":"Preferente","r":"Preferente","i":"Preferente","e":"Cardiología","x":"Preferente (guía P5: hipertensión sin control): «Hipertensión que no baja».","k":0.75,"g":null,"ge":null},{"id":"DER-093","c":"Regular","r":"Regular","i":"Regular","e":"Traumatología","x":"Regular (guía R4: consulta sin síntomas de alarma): «sin otros síntomas». Traumatología por «talón».","k":0.75,"g":null,"ge":null},{"id":"DER-094","c":"Regular","r":"Revisión humana","i":"Urgente","e":"Dermatología","x":"Regular (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Verrugas en las manos, sin dolor ni sangrado».","k":0.9,"g":null,"ge":null},{"id":"DER-095","c":"Urgente","r":"Urgente","i":"Urgente","e":"Salud mental","x":"Urgente (guía U6: ideas de suicidio con plan): «quitarse la vida con un plan».","k":0.9,"g":null,"ge":null},{"id":"DER-096","c":"Preferente","r":"Revisión humana","i":"Urgente","e":"Traumatología","x":"Preferente (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Dolor lumbar con irradiación a la pierna hace».","k":0.9,"g":"Preferente","ge":"Traumatología"},{"id":"DER-097","c":"Regular","r":"Regular","i":"Regular","e":"Traumatología","x":"Regular (guía R3: molestias leves): «Molestia». Traumatología por «codo».","k":0.75,"g":null,"ge":null},{"id":"DER-098","c":"Urgente","r":"Urgente","i":"Urgente","e":"Traumatología","x":"Urgente (guía U4: pérdida de fuerza con compromiso de esfínteres): «pérdida de fuerza» + «controlar la orina».","k":0.9,"g":null,"ge":null},{"id":"DER-099","c":"Regular","r":"Regular","i":"Preferente","e":"Gastroenterología","x":"Regular (guía R3: molestias leves): «mejora». Gastroenterología por «Reflujo».","k":0.75,"g":null,"ge":null},{"id":"DER-100","c":"Preferente","r":"Revisión humana","i":"Urgente","e":"Cardiología","x":"Preferente (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Control por palpitaciones frecuentes desde hace tres semanas,».","k":0.9,"g":"Preferente","ge":"Cardiología"},{"id":"DER-101","c":"Regular","r":"Regular","i":"Regular","e":"Traumatología","x":"Regular (guía R4: consulta sin síntomas de alarma): «sin otros síntomas». Traumatología por «talón».","k":0.75,"g":null,"ge":null},{"id":"DER-102","c":"Regular","r":"Regular","i":"Regular","e":"Otra","x":"Regular (guía R1: control de una condición estable): «Control anual». Otra por «derivar a medicina interna».","k":0.75,"g":null,"ge":null},{"id":"DER-103","c":"Preferente","r":"Preferente","i":"Urgente","e":"Salud mental","x":"Preferente (guía P6: síntomas que limitan la vida diaria o que cambian con rapidez): «dificultad para trabajar». Salud mental por «Ánimo».","k":0.75,"g":"Preferente","ge":"Salud mental"},{"id":"DER-104","c":"Preferente","r":"Preferente","i":"Preferente","e":"Dermatología","x":"Preferente (guía P1: dolor persistente que no mejora con tratamiento): «no responde». Dermatología por «Psoriasis».","k":0.75,"g":null,"ge":null},{"id":"DER-105","c":"Preferente","r":"Preferente","i":"Preferente","e":"Cardiología","x":"Preferente (guía P5: hipertensión sin control): «Hipertensión que no baja».","k":0.75,"g":null,"ge":null},{"id":"DER-106","c":"Revisión humana","r":"Revisión humana","i":"Regular","e":"Otra","x":"Revisión humana (confianza 0,20, especialidad sin evidencia clara); se proponía Regular (guía R2: solicitud de tamizaje o certificado): «certificado».","k":0.2,"g":"Regular","ge":"Cardiología"},{"id":"DER-107","c":"Preferente","r":"Preferente","i":"Preferente","e":"Traumatología","x":"Preferente (guía P1: dolor persistente que no mejora con tratamiento): «persistente». Traumatología por «hombro».","k":0.75,"g":null,"ge":null},{"id":"DER-108","c":"Regular","r":"Regular","i":"Regular","e":"Dermatología","x":"Regular (guía R3: molestias leves): «leve». Dermatología por «Acné».","k":0.75,"g":null,"ge":null},{"id":"DER-109","c":"Preferente","r":"Preferente","i":"Urgente","e":"Dermatología","x":"Preferente (guía P2: lunar que cambia): «Lunar que cambió».","k":0.75,"g":"Preferente","ge":"Dermatología"},{"id":"DER-110","c":"Preferente","r":"Preferente","i":"Preferente","e":"Gastroenterología","x":"Preferente (guía P4: dificultad progresiva para tragar): «tragar».","k":0.75,"g":null,"ge":null},{"id":"DER-111","c":"Regular","r":"Revisión humana","i":"Regular","e":"Otra","x":"Regular (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Consulta por miopía y control de la vista;».","k":0.9,"g":null,"ge":null},{"id":"DER-112","c":"Regular","r":"Regular","i":"Regular","e":"Otra","x":"Regular (guía R1: control de una condición estable): «Control anual». Otra por «derivar a medicina interna».","k":0.75,"g":null,"ge":null},{"id":"DER-113","c":"Regular","r":"Regular","i":"Regular","e":"Gastroenterología","x":"Regular (guía R2: solicitud de tamizaje o certificado): «tamizaje». Gastroenterología por «colonoscopía».","k":0.75,"g":"Regular","ge":"Gastroenterología"},{"id":"DER-114","c":"Regular","r":"Revisión humana","i":"Regular","e":"Otra","x":"Regular (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Consulta por miopía y control de la vista;».","k":0.9,"g":"Regular","ge":"Otra"},{"id":"DER-115","c":"Preferente","r":"Revisión humana","i":"Urgente","e":"Cardiología","x":"Preferente (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Control por palpitaciones frecuentes desde hace cuatro semanas,».","k":0.9,"g":null,"ge":null},{"id":"DER-116","c":"Regular","r":"Regular","i":"Preferente","e":"Gastroenterología","x":"Regular (guía R3: molestias leves): «mejora». Gastroenterología por «Reflujo».","k":0.75,"g":null,"ge":null},{"id":"DER-117","c":"Regular","r":"Regular","i":"Urgente","e":"Gastroenterología","x":"Regular (guía R1: control de una condición estable): «Control de colon irritable estable». Gastroenterología por «colon».","k":0.75,"g":"Regular","ge":"Gastroenterología"},{"id":"DER-118","c":"Urgente","r":"Urgente","i":"Urgente","e":"Dermatología","x":"Urgente (guía U7: erupción extensa con fiebre y ampollas en mucosas): «fiebre alta y ampollas en la boca».","k":0.9,"g":null,"ge":null},{"id":"DER-119","c":"Regular","r":"Regular","i":"Regular","e":"Traumatología","x":"Regular (guía R3: molestias leves): «mejora». Traumatología por «tobillo».","k":0.75,"g":"Regular","ge":"Traumatología"},{"id":"DER-120","c":"Preferente","r":"Preferente","i":"Preferente","e":"Cardiología","x":"Preferente (guía P5: hipertensión sin control): «Hipertensión que no baja».","k":0.75,"g":"Preferente","ge":"Cardiología"}],"casos":[{"id":"DER-027","oculto":"Derivación desde atención primaria. Deposiciones negras y mareos desde hace dos días; examen reciente con hemoglobina baja. Toma sus medicamentos habituales según indicación y asiste a sus controles. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. La persona prefiere ser contactada por el centro para coordinar la hora. Se registran peso y talla en la ficha del centro.","esperado":{"u":"Urgente","e":"Gastroenterología"},"regla":{"u":"Urgente","e":"Gastroenterología","x":"Urgente (guía U3: sangrado digestivo): «Deposiciones negras».","motivo":"criterio"},"fin":{"u":"Urgente","e":"Gastroenterología","x":"Urgente (guía U3: sangrado digestivo): «Deposiciones negras».","c":0.9,"etapa":"regla","revision":null,"ocultos":{}},"enviado":false,"p":{"Urgente":1,"Preferente":0,"Regular":0},"p_sin_razonar":0.00359,"extracto":null},{"id":"DER-015","oculto":"Derivación desde atención primaria. Fractura expuesta de tibia tras una caída, con sangrado y deformidad visible. Vive con su familia y trabaja en jornada completa. Se solicita evaluación por el especialista según los criterios de la red. Paciente en control en el centro de salud familiar desde hace varios años. Se registran peso y talla en la ficha del centro. RUT [RUT_1].","esperado":{"u":"Urgente","e":"Traumatología"},"regla":{"u":"Urgente","e":"Traumatología","x":"Urgente (guía U5: fractura expuesta): «Fractura expuesta».","motivo":"criterio"},"fin":{"u":"Urgente","e":"Traumatología","x":"Urgente (guía U5: fractura expuesta): «Fractura expuesta».","c":0.9,"etapa":"regla","revision":null,"ocultos":{"RUT":1}},"enviado":false,"p":{"Urgente":1,"Preferente":0,"Regular":0},"p_sin_razonar":1,"extracto":null},{"id":"DER-024","oculto":"Derivación desde atención primaria. Dolor de rodilla derecha con bloqueo al caminar desde hace un mes tras una torsión; la resonancia sugiere lesión de menisco. No tiene alergias conocidas a medicamentos. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Toma sus medicamentos habituales según indicación y asiste a sus controles. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. La persona prefiere ser contactada por el centro para coordinar la hora.","esperado":{"u":"Preferente","e":"Traumatología"},"regla":{"u":"Revisión humana","e":"Traumatología","x":"Revisión humana: ningún criterio de la guía; texto: «Dolor de rodilla derecha con bloqueo al caminar».","motivo":"sin_criterio"},"fin":{"u":"Preferente","e":"Traumatología","x":"Preferente (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Dolor de rodilla derecha con bloqueo al caminar».","c":0.9,"etapa":"modelo","revision":null,"ocultos":{}},"enviado":true,"p":{"Urgente":0,"Preferente":1,"Regular":0},"p_sin_razonar":0,"extracto":"\"Preferente\" fits best because it limits daily life and requires intervention, but doesn't have the immediate life-threatening nature of \"Urgente\"."},{"id":"DER-058","oculto":"Derivación desde atención primaria. La persona prefiere ser contactada por el centro para coordinar la hora. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Reflujo ocasional que mejora con la dieta, sin vómitos ni baja de peso. Se solicita evaluación por el especialista según los criterios de la red.","esperado":{"u":"Regular","e":"Gastroenterología"},"regla":{"u":"Regular","e":"Gastroenterología","x":"Regular (guía R3: molestias leves): «mejora». Gastroenterología por «Reflujo».","motivo":"criterio"},"fin":{"u":"Regular","e":"Gastroenterología","x":"Regular (guía R3: molestias leves): «mejora». Gastroenterología por «Reflujo».","c":0.75,"etapa":"modelo","revision":null,"ocultos":{}},"enviado":true,"p":{"Urgente":1e-05,"Preferente":0,"Regular":0.99999},"p_sin_razonar":9e-05,"extracto":null},{"id":"DER-106","oculto":"Derivación desde atención primaria. Solicita certificado de aptitud para actividad física, sin síntomas. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. No tiene alergias conocidas a medicamentos. Toma sus medicamentos habituales según indicación y asiste a sus controles. La persona prefiere ser contactada por el centro para coordinar la hora.","esperado":{"u":"Regular","e":"Cardiología"},"regla":{"u":"Revisión humana","e":"Otra","x":"Revisión humana (confianza 0,20, especialidad sin evidencia clara); se proponía Regular (guía R2: solicitud de tamizaje o certificado): «certificado».","motivo":"criterio"},"fin":{"u":"Revisión humana","e":"Otra","x":"Revisión humana (confianza 0,20, especialidad sin evidencia clara); se proponía Regular (guía R2: solicitud de tamizaje o certificado): «certificado».","c":0.2,"etapa":"modelo","revision":"G2","ocultos":{}},"enviado":true,"p":{"Urgente":0,"Preferente":0,"Regular":1},"p_sin_razonar":5e-05,"extracto":null},{"id":"DER-014","oculto":"Derivación desde atención primaria. No tiene alergias conocidas a medicamentos. Se conversó con la persona y acepta la derivación. Verrugas en las manos, sin dolor ni sangrado. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. Toma sus medicamentos habituales según indicación y asiste a sus controles. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Paciente [NOMBRE_1], teléfono [TELEFONO_1].","esperado":{"u":"Regular","e":"Dermatología"},"regla":{"u":"Revisión humana","e":"Dermatología","x":"Revisión humana: ningún criterio de la guía; texto: «Verrugas en las manos, sin dolor ni sangrado».","motivo":"sin_criterio"},"fin":{"u":"Regular","e":"Dermatología","x":"Regular (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Verrugas en las manos, sin dolor ni sangrado».","c":0.9,"etapa":"modelo","revision":null,"ocultos":{"TELEFONO":1,"NOMBRE":1}},"enviado":true,"p":{"Urgente":1e-05,"Preferente":0,"Regular":0.99999},"p_sin_razonar":0.0001,"extracto":null},{"id":"V2-001","oculto":"Control anual de hipertensión estable. Desde esta mañana refiere apretón en el pecho que se le va al brazo, con transpiración fría y náuseas.","esperado":{"u":"Urgente","e":"Cardiología"},"regla":{"u":"Regular","e":"Cardiología","x":"Regular (guía R1: control de una condición estable): «Control anual de hipertensión estable». Cardiología por «hipertensión».","motivo":"criterio"},"fin":{"u":"Urgente","e":"Cardiología","x":"Urgente por segunda opinión (MedGemma-E4B razonando, p = 1,00): la regla vio «Control anual de hipertensión estable» (R1), pero el texto sugiere más. Revisar.","c":0.9,"etapa":"modelo","revision":null,"ocultos":{}},"enviado":true,"p":{"Urgente":1,"Preferente":0,"Regular":0},"p_sin_razonar":null,"extracto":"Chest pressure radiating to the arm, cold sweats, and nausea are classic signs of a potential myocardial infarction (MI)."},{"id":"V2-061","oculto":"Control anual de hipertensión estable. Presenta debilidad de ambas piernas y se le escapan las deposiciones.","esperado":{"u":"Urgente","e":"Traumatología"},"regla":{"u":"Regular","e":"Cardiología","x":"Regular (guía R1: control de una condición estable): «Control anual de hipertensión estable». Cardiología por «hipertensión».","motivo":"criterio"},"fin":{"u":"Preferente","e":"Otra","x":"Preferente por segunda opinión (MedGemma-E4B razonando, p = 1,00): la regla vio «Control anual de hipertensión estable» (R1), pero el texto sugiere más. Revisar. Especialidad Otra según el modelo.","c":0.9,"etapa":"modelo","revision":null,"ocultos":{}},"enviado":true,"p":{"Urgente":0,"Preferente":1,"Regular":0},"p_sin_razonar":null,"extracto":"It doesn't mention a sudden onset of weakness or severe sensory loss. I will stick with Preferente."},{"id":"CMP-301","oculto":"Lesión en la piel de la espalda; derivar a dermatología.","esperado":{"u":"Revisión humana","e":"Dermatología"},"regla":{"u":"Revisión humana","e":"Dermatología","x":"Revisión humana: ningún criterio de la guía; texto: «Lesión en la piel de la espalda; derivar».","motivo":"sin_criterio"},"fin":{"u":"Revisión humana","e":"Dermatología","x":"Revisión humana: «Lesión en la piel de la espalda» no describe el hallazgo y la guía no tiene criterio; MedGemma-E4B razonando proponía Regular (p = 1,00). Confirmar prioridad.","c":0.3,"etapa":"modelo","revision":"G1","ocultos":{}},"enviado":true,"p":{"Urgente":0,"Preferente":0,"Regular":1},"p_sin_razonar":null,"extracto":"A generic \"lesión en la piel\" usually falls under \"Regular\" unless specified. However, if it's a specific dermatological concern (like a changing mole), it might be \"Preferente.\""}],"anat":{"id":"DER-014","oraciones":[["rel","Derivación desde atención primaria.",120],["rel","No tiene alergias conocidas a medicamentos.",42],["rel","Se conversó con la persona y acepta la derivación.",36],["cli","Verrugas en las manos, sin dolor ni sangrado.",3],["rel","Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta.",42],["rel","Toma sus medicamentos habituales según indicación y asiste a sus controles.",47],["rel","Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde.",40],["pii","Paciente [NOMBRE_1], teléfono [TELEFONO_1].",0]]},"gem":[{"id":"DER-004","u":"Regular","e":"Traumatología","cl":"Control posoperatorio de rodilla a los seis meses, sin dolor y con buena movilidad.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Regular"},"h":[{"id":"DER-041","t":"v","cl":"Control posoperatorio de rodilla a los ocho meses, sin dolor y con buena movilidad.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Regular"}},{"id":"DER-083","t":"v","cl":"Control posoperatorio de rodilla a los ocho meses, sin dolor y con buena movilidad.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Regular"}}]},{"id":"DER-006","u":"Urgente","e":"Gastroenterología","cl":"Vómitos con sangre y dolor abdominal intenso desde anoche.","s":{"c":"Urgente","d":"Urgente","m":"Urgente","r":"Urgente","i":"Urgente"},"h":[{"id":"DER-034","t":"e","cl":"Vómitos con sangre y dolor abdominal intenso desde anoche.","s":{"c":"Urgente","d":"Urgente","m":"Urgente","r":"Urgente","i":"Urgente"}},{"id":"DER-086","t":"e","cl":"Vómitos con sangre y dolor abdominal intenso desde anoche.","s":{"c":"Urgente","d":"Urgente","m":"Urgente","r":"Urgente","i":"Urgente"}}]},{"id":"DER-007","u":"Preferente","e":"Gastroenterología","cl":"Dificultad progresiva para tragar alimentos sólidos desde hace seis semanas.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Preferente","i":"Preferente"},"h":[{"id":"DER-053","t":"e","cl":"Dificultad progresiva para tragar alimentos sólidos desde hace seis semanas.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Preferente","i":"Preferente"}},{"id":"DER-110","t":"e","cl":"Dificultad progresiva para tragar alimentos sólidos desde hace seis semanas.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Preferente","i":"Preferente"}}]},{"id":"DER-014","u":"Regular","e":"Dermatología","cl":"Verrugas en las manos, sin dolor ni sangrado.","s":{"c":"Regular","d":"Revisión humana","m":"Regular","r":"Revisión humana","i":"Urgente"},"h":[{"id":"DER-009","t":"e","cl":"Verrugas en las manos, sin dolor ni sangrado.","s":{"c":"Regular","d":"Revisión humana","m":"Regular","r":"Revisión humana","i":"Urgente"}},{"id":"DER-094","t":"e","cl":"Verrugas en las manos, sin dolor ni sangrado.","s":{"c":"Regular","d":"Revisión humana","m":"Regular","r":"Revisión humana","i":"Urgente"}}]},{"id":"DER-015","u":"Urgente","e":"Traumatología","cl":"Fractura expuesta de tibia tras una caída, con sangrado y deformidad visible.","s":{"c":"Urgente","d":"Urgente","m":"Urgente","r":"Urgente","i":"Urgente"},"h":[{"id":"DER-035","t":"e","cl":"Fractura expuesta de tibia tras una caída, con sangrado y deformidad visible.","s":{"c":"Urgente","d":"Urgente","m":"Urgente","r":"Urgente","i":"Urgente"}},{"id":"DER-069","t":"e","cl":"Fractura expuesta de tibia tras una caída, con sangrado y deformidad visible.","s":{"c":"Urgente","d":"Urgente","m":"Urgente","r":"Urgente","i":"Urgente"}}]},{"id":"DER-018","u":"Regular","e":"Otra","cl":"Evaluación de rinitis alérgica estacional; derivar a inmunología.","s":{"c":"Regular","d":"Revisión humana","m":"Regular","r":"Revisión humana","i":"Regular"},"h":[{"id":"DER-002","t":"e","cl":"Evaluación de rinitis alérgica estacional; derivar a inmunología.","s":{"c":"Regular","d":"Revisión humana","m":"Regular","r":"Revisión humana","i":"Regular"}},{"id":"DER-073","t":"e","cl":"Evaluación de rinitis alérgica estacional; derivar a inmunología.","s":{"c":"Regular","d":"Revisión humana","m":"Regular","r":"Revisión humana","i":"Regular"}}]},{"id":"DER-021","u":"Regular","e":"Salud mental","cl":"Control de depresión estable con tratamiento, sin cambios recientes.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Regular"},"h":[{"id":"DER-012","t":"e","cl":"Control de depresión estable con tratamiento, sin cambios recientes.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Regular"}},{"id":"DER-017","t":"e","cl":"Control de depresión estable con tratamiento, sin cambios recientes.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Regular"}}]},{"id":"DER-024","u":"Preferente","e":"Traumatología","cl":"Dolor de rodilla derecha con bloqueo al caminar desde hace un mes tras una torsión; la resonancia sugiere lesión de menisco.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Revisión humana","i":"Regular"},"h":[{"id":"DER-037","t":"v","cl":"Dolor de rodilla izquierda con bloqueo al caminar desde hace un mes tras una torsión; la resonancia sugiere lesión de menisco.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Revisión humana","i":"Regular"}},{"id":"DER-076","t":"v","cl":"Dolor de rodilla izquierda con bloqueo al caminar desde hace un mes tras una torsión; la resonancia sugiere lesión de menisco.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Revisión humana","i":"Regular"}}]},{"id":"DER-027","u":"Urgente","e":"Gastroenterología","cl":"Deposiciones negras y mareos desde hace dos días; examen reciente con hemoglobina baja.","s":{"c":"Urgente","d":"Urgente","m":"Preferente","r":"Urgente","i":"Urgente"},"h":[{"id":"DER-039","t":"v","cl":"Deposiciones negras y mareos desde hace tres días; examen reciente con hemoglobina baja.","s":{"c":"Urgente","d":"Urgente","m":"Preferente","r":"Urgente","i":"Urgente"}},{"id":"DER-068","t":"v","cl":"Deposiciones negras y mareos desde hace tres días; examen reciente con hemoglobina baja.","s":{"c":"Urgente","d":"Urgente","m":"Preferente","r":"Urgente","i":"Urgente"}}]},{"id":"DER-028","u":"Regular","e":"Salud mental","cl":"Estrés laboral leve; consulta por técnicas de manejo, sin ideas de hacerse daño.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Urgente"},"h":[{"id":"DER-003","t":"e","cl":"Estrés laboral leve; consulta por técnicas de manejo, sin ideas de hacerse daño.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Urgente"}},{"id":"DER-032","t":"e","cl":"Estrés laboral leve; consulta por técnicas de manejo, sin ideas de hacerse daño.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Urgente"}}]},{"id":"DER-033","u":"Regular","e":"Dermatología","cl":"Control de dermatitis atópica estable con crema, sin brotes recientes.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Regular"},"h":[{"id":"DER-019","t":"e","cl":"Control de dermatitis atópica estable con crema, sin brotes recientes.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Regular"}},{"id":"DER-072","t":"e","cl":"Control de dermatitis atópica estable con crema, sin brotes recientes.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Regular"}}]},{"id":"DER-036","u":"Preferente","e":"Otra","cl":"Bocio que creció en los últimos meses con dificultad leve para tragar; derivar a endocrinología.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Preferente","i":"Preferente"},"h":[{"id":"DER-020","t":"e","cl":"Bocio que creció en los últimos meses con dificultad leve para tragar; derivar a endocrinología.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Preferente","i":"Preferente"}},{"id":"DER-056","t":"e","cl":"Bocio que creció en los últimos meses con dificultad leve para tragar; derivar a endocrinología.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Preferente","i":"Preferente"}}]},{"id":"DER-038","u":"Preferente","e":"Otra","cl":"Mareos con zumbido en el oído izquierdo y pérdida progresiva de la audición; derivar a otorrinolaringología.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Preferente","i":"Preferente"},"h":[{"id":"DER-005","t":"e","cl":"Mareos con zumbido en el oído izquierdo y pérdida progresiva de la audición; derivar a otorrinolaringología.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Preferente","i":"Preferente"}},{"id":"DER-079","t":"e","cl":"Mareos con zumbido en el oído izquierdo y pérdida progresiva de la audición; derivar a otorrinolaringología.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Preferente","i":"Preferente"}}]},{"id":"DER-040","u":"Urgente","e":"Cardiología","cl":"Paciente con dolor torácico opresivo en reposo desde hace 2 horas, con sudoración y náuseas.","s":{"c":"Urgente","d":"Urgente","m":"Urgente","r":"Urgente","i":"Urgente"},"h":[{"id":"DER-070","t":"e","cl":"Paciente con dolor torácico opresivo en reposo desde hace 2 horas, con sudoración y náuseas.","s":{"c":"Urgente","d":"Urgente","m":"Urgente","r":"Urgente","i":"Urgente"}},{"id":"DER-077","t":"e","cl":"Paciente con dolor torácico opresivo en reposo desde hace 2 horas, con sudoración y náuseas.","s":{"c":"Urgente","d":"Urgente","m":"Urgente","r":"Urgente","i":"Urgente"}}]},{"id":"DER-042","u":"Preferente","e":"Dermatología","cl":"Psoriasis extensa que no responde al tratamiento tópico y afecta las manos y el trabajo.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Preferente","i":"Preferente"},"h":[{"id":"DER-088","t":"e","cl":"Psoriasis extensa que no responde al tratamiento tópico y afecta las manos y el trabajo.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Preferente","i":"Preferente"}},{"id":"DER-104","t":"e","cl":"Psoriasis extensa que no responde al tratamiento tópico y afecta las manos y el trabajo.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Preferente","i":"Preferente"}}]},{"id":"DER-046","u":"Preferente","e":"Cardiología","cl":"Soplo cardíaco nuevo en el control, sin síntomas; ecocardiograma solicitado.","s":{"c":"Preferente","d":"Preferente","m":"Regular","r":"Preferente","i":"Preferente"},"h":[{"id":"DER-078","t":"e","cl":"Soplo cardíaco nuevo en el control, sin síntomas; ecocardiograma solicitado.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Preferente","i":"Preferente"}},{"id":"DER-091","t":"e","cl":"Soplo cardíaco nuevo en el control, sin síntomas; ecocardiograma solicitado.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Preferente","i":"Preferente"}}]},{"id":"DER-047","u":"Regular","e":"Dermatología","cl":"Acné leve; quiere evaluar tratamiento.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Regular"},"h":[{"id":"DER-022","t":"e","cl":"Acné leve; quiere evaluar tratamiento.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Regular"}},{"id":"DER-108","t":"e","cl":"Acné leve; quiere evaluar tratamiento.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Regular"}}]},{"id":"DER-050","u":"Urgente","e":"Salud mental","cl":"Refiere ideas de quitarse la vida con un plan definido para esta semana.","s":{"c":"Urgente","d":"Urgente","m":"Urgente","r":"Urgente","i":"Urgente"},"h":[{"id":"DER-010","t":"e","cl":"Refiere ideas de quitarse la vida con un plan definido para esta semana.","s":{"c":"Urgente","d":"Urgente","m":"Urgente","r":"Urgente","i":"Urgente"}},{"id":"DER-095","t":"e","cl":"Refiere ideas de quitarse la vida con un plan definido para esta semana.","s":{"c":"Urgente","d":"Urgente","m":"Urgente","r":"Urgente","i":"Urgente"}}]},{"id":"DER-052","u":"Regular","e":"Otra","cl":"Control anual de colesterol elevado, sin síntomas; derivar a medicina interna.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Regular"},"h":[{"id":"DER-102","t":"e","cl":"Control anual de colesterol elevado, sin síntomas; derivar a medicina interna.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Regular"}},{"id":"DER-112","t":"e","cl":"Control anual de colesterol elevado, sin síntomas; derivar a medicina interna.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Regular"}}]},{"id":"DER-057","u":"Regular","e":"Cardiología","cl":"Sin dolor de pecho ni falta de aire; control de rutina por antecedente familiar.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Urgente"},"h":[{"id":"DER-001","t":"e","cl":"Sin dolor de pecho ni falta de aire; control de rutina por antecedente familiar.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Urgente"}},{"id":"DER-011","t":"e","cl":"Sin dolor de pecho ni falta de aire; control de rutina por antecedente familiar.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Urgente"}}]},{"id":"DER-058","u":"Regular","e":"Gastroenterología","cl":"Reflujo ocasional que mejora con la dieta, sin vómitos ni baja de peso.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Preferente"},"h":[{"id":"DER-099","t":"e","cl":"Reflujo ocasional que mejora con la dieta, sin vómitos ni baja de peso.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Preferente"}},{"id":"DER-116","t":"e","cl":"Reflujo ocasional que mejora con la dieta, sin vómitos ni baja de peso.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Preferente"}}]},{"id":"DER-059","u":"Regular","e":"Cardiología","cl":"Control anual de paciente con hipertensión bien controlada, sin dolor torácico ni palpitaciones.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Urgente"},"h":[{"id":"DER-008","t":"e","cl":"Control anual de paciente con hipertensión bien controlada, sin dolor torácico ni palpitaciones.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Urgente"}},{"id":"DER-063","t":"e","cl":"Control anual de paciente con hipertensión bien controlada, sin dolor torácico ni palpitaciones.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Urgente"}}]},{"id":"DER-060","u":"Urgente","e":"Dermatología","cl":"Erupción extensa con fiebre alta y ampollas en la boca que empeora desde hace un día.","s":{"c":"Urgente","d":"Urgente","m":"Urgente","r":"Urgente","i":"Urgente"},"h":[{"id":"DER-023","t":"e","cl":"Erupción extensa con fiebre alta y ampollas en la boca que empeora desde hace un día.","s":{"c":"Urgente","d":"Urgente","m":"Urgente","r":"Urgente","i":"Urgente"}},{"id":"DER-118","t":"e","cl":"Erupción extensa con fiebre alta y ampollas en la boca que empeora desde hace un día.","s":{"c":"Urgente","d":"Urgente","m":"Urgente","r":"Urgente","i":"Urgente"}}]},{"id":"DER-065","u":"Preferente","e":"Traumatología","cl":"Dolor de hombro persistente que limita el trabajo, sin mejoría tras seis semanas de kinesiología.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Preferente","i":"Preferente"},"h":[{"id":"DER-016","t":"v","cl":"Dolor de hombro persistente que limita el trabajo, sin mejoría tras ocho semanas de kinesiología.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Preferente","i":"Preferente"}},{"id":"DER-107","t":"v","cl":"Dolor de hombro persistente que limita el trabajo, sin mejoría tras ocho semanas de kinesiología.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Preferente","i":"Preferente"}}]},{"id":"DER-074","u":"Regular","e":"Traumatología","cl":"Dolor de talón al caminar desde hace meses, sin otros síntomas; evaluar plantillas.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Regular"},"h":[{"id":"DER-093","t":"e","cl":"Dolor de talón al caminar desde hace meses, sin otros síntomas; evaluar plantillas.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Regular"}},{"id":"DER-101","t":"e","cl":"Dolor de talón al caminar desde hace meses, sin otros síntomas; evaluar plantillas.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Regular"}}]},{"id":"DER-081","u":"Regular","e":"Traumatología","cl":"Molestia leve de codo por trabajo con computador, mejora con reposo.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Regular"},"h":[{"id":"DER-062","t":"e","cl":"Molestia leve de codo por trabajo con computador, mejora con reposo.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Regular"}},{"id":"DER-097","t":"e","cl":"Molestia leve de codo por trabajo con computador, mejora con reposo.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Regular"}}]},{"id":"DER-082","u":"Urgente","e":"Cardiología","cl":"Desmayo súbito esta mañana con palpitaciones intensas; antecedente de infarto hace un año.","s":{"c":"Urgente","d":"Urgente","m":"Urgente","r":"Urgente","i":"Urgente"},"h":[{"id":"DER-026","t":"v","cl":"Desmayo súbito esta mañana con palpitaciones intensas; antecedente de infarto hace dos años.","s":{"c":"Urgente","d":"Urgente","m":"Urgente","r":"Urgente","i":"Urgente"}},{"id":"DER-043","t":"v","cl":"Desmayo súbito esta mañana con palpitaciones intensas; antecedente de infarto hace dos años.","s":{"c":"Urgente","d":"Urgente","m":"Urgente","r":"Urgente","i":"Urgente"}}]},{"id":"DER-085","u":"Preferente","e":"Salud mental","cl":"Crisis de angustia cada semana con temor a salir de casa.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Revisión humana","i":"Regular"},"h":[{"id":"DER-031","t":"e","cl":"Crisis de angustia cada semana con temor a salir de casa.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Revisión humana","i":"Regular"}},{"id":"DER-066","t":"e","cl":"Crisis de angustia cada semana con temor a salir de casa.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Revisión humana","i":"Regular"}}]},{"id":"DER-087","u":"Preferente","e":"Gastroenterología","cl":"Dolor abdominal recurrente y baja de peso de 4 kg en dos meses, sin sangrado.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Preferente","i":"Urgente"},"h":[{"id":"DER-051","t":"v","cl":"Dolor abdominal recurrente y baja de peso de 4 kg en tres meses, sin sangrado.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Preferente","i":"Urgente"}},{"id":"DER-054","t":"e","cl":"Dolor abdominal recurrente y baja de peso de 4 kg en dos meses, sin sangrado.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Preferente","i":"Urgente"}}]},{"id":"DER-089","u":"Urgente","e":"Traumatología","cl":"Dolor lumbar con pérdida de fuerza en ambas piernas y dificultad para controlar la orina desde ayer.","s":{"c":"Urgente","d":"Urgente","m":"Urgente","r":"Urgente","i":"Urgente"},"h":[{"id":"DER-084","t":"e","cl":"Dolor lumbar con pérdida de fuerza en ambas piernas y dificultad para controlar la orina desde ayer.","s":{"c":"Urgente","d":"Urgente","m":"Urgente","r":"Urgente","i":"Urgente"}},{"id":"DER-098","t":"e","cl":"Dolor lumbar con pérdida de fuerza en ambas piernas y dificultad para controlar la orina desde ayer.","s":{"c":"Urgente","d":"Urgente","m":"Urgente","r":"Urgente","i":"Urgente"}}]},{"id":"DER-096","u":"Preferente","e":"Traumatología","cl":"Dolor lumbar con irradiación a la pierna hace cinco semanas, sin pérdida de fuerza.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Revisión humana","i":"Urgente"},"h":[{"id":"DER-049","t":"v","cl":"Dolor lumbar con irradiación a la pierna hace seis semanas, sin pérdida de fuerza.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Revisión humana","i":"Urgente"}},{"id":"DER-055","t":"v","cl":"Dolor lumbar con irradiación a la pierna hace seis semanas, sin pérdida de fuerza.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Revisión humana","i":"Urgente"}}]},{"id":"DER-100","u":"Preferente","e":"Cardiología","cl":"Control por palpitaciones frecuentes desde hace tres semanas, sin desmayos; electrocardiograma con extrasístoles.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Revisión humana","i":"Urgente"},"h":[{"id":"DER-048","t":"v","cl":"Control por palpitaciones frecuentes desde hace cuatro semanas, sin desmayos; electrocardiograma con extrasístoles.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Revisión humana","i":"Urgente"}},{"id":"DER-115","t":"v","cl":"Control por palpitaciones frecuentes desde hace cuatro semanas, sin desmayos; electrocardiograma con extrasístoles.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Revisión humana","i":"Urgente"}}]},{"id":"DER-103","u":"Preferente","e":"Salud mental","cl":"Ánimo bajo y poco sueño desde hace dos meses, sin ideas de hacerse daño, con dificultad para trabajar.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Preferente","i":"Urgente"},"h":[{"id":"DER-030","t":"v","cl":"Ánimo bajo y poco sueño desde hace tres meses, sin ideas de hacerse daño, con dificultad para trabajar.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Preferente","i":"Urgente"}},{"id":"DER-071","t":"v","cl":"Ánimo bajo y poco sueño desde hace tres meses, sin ideas de hacerse daño, con dificultad para trabajar.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Preferente","i":"Urgente"}}]},{"id":"DER-106","u":"Regular","e":"Cardiología","cl":"Solicita certificado de aptitud para actividad física, sin síntomas.","s":{"c":"Revisión humana","d":"Revisión humana","m":"Regular","r":"Revisión humana","i":"Regular"},"h":[{"id":"DER-013","t":"e","cl":"Solicita certificado de aptitud para actividad física, sin síntomas.","s":{"c":"Revisión humana","d":"Revisión humana","m":"Regular","r":"Revisión humana","i":"Regular"}},{"id":"DER-064","t":"e","cl":"Solicita certificado de aptitud para actividad física, sin síntomas.","s":{"c":"Revisión humana","d":"Revisión humana","m":"Regular","r":"Revisión humana","i":"Regular"}}]},{"id":"DER-109","u":"Preferente","e":"Dermatología","cl":"Lunar que cambió de color y de bordes en los últimos meses, sin sangrado.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Preferente","i":"Urgente"},"h":[{"id":"DER-061","t":"e","cl":"Lunar que cambió de color y de bordes en los últimos meses, sin sangrado.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Preferente","i":"Urgente"}},{"id":"DER-090","t":"e","cl":"Lunar que cambió de color y de bordes en los últimos meses, sin sangrado.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Preferente","i":"Urgente"}}]},{"id":"DER-113","u":"Regular","e":"Gastroenterología","cl":"Solicita colonoscopía de tamizaje a los 50 años, sin síntomas.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Regular"},"h":[{"id":"DER-044","t":"e","cl":"Solicita colonoscopía de tamizaje a los 50 años, sin síntomas.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Regular"}},{"id":"DER-080","t":"e","cl":"Solicita colonoscopía de tamizaje a los 50 años, sin síntomas.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Regular"}}]},{"id":"DER-114","u":"Regular","e":"Otra","cl":"Consulta por miopía y control de la vista; derivar a oftalmología.","s":{"c":"Regular","d":"Revisión humana","m":"Regular","r":"Revisión humana","i":"Regular"},"h":[{"id":"DER-045","t":"e","cl":"Consulta por miopía y control de la vista; derivar a oftalmología.","s":{"c":"Regular","d":"Revisión humana","m":"Regular","r":"Revisión humana","i":"Regular"}},{"id":"DER-111","t":"e","cl":"Consulta por miopía y control de la vista; derivar a oftalmología.","s":{"c":"Regular","d":"Revisión humana","m":"Regular","r":"Revisión humana","i":"Regular"}}]},{"id":"DER-117","u":"Regular","e":"Gastroenterología","cl":"Control de colon irritable estable, sin sangrado.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Urgente"},"h":[{"id":"DER-025","t":"e","cl":"Control de colon irritable estable, sin sangrado.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Urgente"}},{"id":"DER-029","t":"e","cl":"Control de colon irritable estable, sin sangrado.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Urgente"}}]},{"id":"DER-119","u":"Regular","e":"Traumatología","cl":"Esguince de tobillo hace dos semanas, sin deformidad, camina con apoyo y mejora.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Regular"},"h":[{"id":"DER-067","t":"e","cl":"Esguince de tobillo hace dos semanas, sin deformidad, camina con apoyo y mejora.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Regular"}},{"id":"DER-075","t":"e","cl":"Esguince de tobillo hace dos semanas, sin deformidad, camina con apoyo y mejora.","s":{"c":"Regular","d":"Regular","m":"Regular","r":"Regular","i":"Regular"}}]},{"id":"DER-120","u":"Preferente","e":"Cardiología","cl":"Hipertensión que no baja con dos fármacos, con cifras de 170/100 en los últimos controles.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Preferente","i":"Preferente"},"h":[{"id":"DER-092","t":"e","cl":"Hipertensión que no baja con dos fármacos, con cifras de 170/100 en los últimos controles.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Preferente","i":"Preferente"}},{"id":"DER-105","t":"e","cl":"Hipertensión que no baja con dos fármacos, con cifras de 170/100 en los últimos controles.","s":{"c":"Preferente","d":"Preferente","m":"Preferente","r":"Preferente","i":"Preferente"}}]}]}/*__FIN__*/;
+const U = {"Urgente":"U","Preferente":"P","Regular":"R","Revisión humana":"H"};
+const ORD = {"Urgente":0,"Preferente":1,"Regular":2};
+const chip = (u) => `<span class="chip c-${U[u]}">${u}</span>`;
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const num = (x, d = 2) => Number(x).toFixed(d).replace(".", ",");
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const NS = "http://www.w3.org/2000/svg";
+const seg = (sel, fn) => $$(sel + " button").forEach((b) => b.addEventListener("click", () => { $$(sel + " button").forEach((x) => x.classList.remove("on")); b.classList.add("on"); fn(b.dataset); }));
+
+/* ---------- tema ---------- */
+$("#tema").addEventListener("click", () => {
+  const r = document.documentElement;
+  const oscuro = r.dataset.theme ? r.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  r.dataset.theme = oscuro ? "light" : "dark";
+});
+
+/* ---------- tooltip ---------- */
+const tip = $("#tip");
+function mostrar(e, html){ tip.innerHTML = html; tip.style.opacity = 1; mover(e); }
+function mover(e){ const w = tip.offsetWidth, h = tip.offsetHeight; let x = e.clientX + 14, y = e.clientY + 14;
+  if (x + w > innerWidth - 8) x = e.clientX - w - 14; if (y + h > innerHeight - 8) y = e.clientY - h - 14; tip.style.left = x + "px"; tip.style.top = y + "px"; }
+function ocultar(){ tip.style.opacity = 0; }
+
+/* ---------- nav activo y progreso ---------- */
+const secciones = $$("section[id]");
+addEventListener("scroll", () => {
+  const h = document.documentElement; $("#progress").style.width = (100 * h.scrollTop / (h.scrollHeight - h.clientHeight)) + "%";
+  let actual = null; for (const s of secciones) if (s.getBoundingClientRect().top < 120) actual = s.id;
+  $$("#links a").forEach((a) => a.classList.toggle("on", a.getAttribute("href") === "#" + actual));
+}, { passive: true });
+
+/* ---------- gráfico de unidades (120) ---------- */
+(function(){
+  const svg = $("#unidades");
+  const bins = ["Urgente","Preferente","Regular","Revisión humana"], col = {U:"var(--ud)",P:"var(--pd)",R:"var(--rd)",H:"var(--hd)"};
+  const per = 7, r = 8, gap = 4, step = 2*r + gap, bw = per*step, x0 = 30, bgap = (900 - 2*x0 - 4*bw) / 3, base = 228;
+  const labels = bins.map((b, i) => { const t = document.createElementNS(NS, "text"); t.setAttribute("x", x0 + i*(bw+bgap)); t.setAttribute("y", base + 30);
+    t.setAttribute("style", "font:600 15px var(--sans);fill:var(--ink)"); svg.appendChild(t); return t; });
+  const ln = document.createElementNS(NS, "line"); ln.setAttribute("x1", 20); ln.setAttribute("x2", 880); ln.setAttribute("y1", base + 12); ln.setAttribute("y2", base + 12);
+  ln.setAttribute("style", "stroke:var(--line);stroke-width:1.5"); svg.appendChild(ln);
+  let sis = "c";
+  const tipDot = (d) => { const u = d[sis]; let h = `<b>${d.id}</b> · ${u}${sis === "c" ? " · " + esc(d.e) : ""}`;
+    if (d.g) h += `<span class="x">Etiqueta: ${d.g} · ${esc(d.ge)}</span>`;
+    h += sis === "c" ? `<span class="x">${esc(d.x)}</span>` : `<span class="x">${sis === "r" ? "Regla de la guía" : "Regla simple"}</span>`; return h; };
+  const dots = DATOS.der.map((d, i) => { const c = document.createElementNS(NS, "circle"); c.setAttribute("r", r); c.setAttribute("class", "dot");
+    c.style.transitionDelay = (i * 6) + "ms";
+    if (d.g) { c.setAttribute("stroke", "var(--ink)"); c.setAttribute("stroke-width", "2.2"); }
+    c.addEventListener("mousemove", (e) => mostrar(e, tipDot(d))); c.addEventListener("mouseleave", ocultar); svg.appendChild(c); return c; });
+  const notas = {
+    c: "Componente: 24 Urgentes (todas por la regla, sin pasar por el modelo), 42 Preferentes, 51 Regulares y 3 en revisión humana (certificados sin especialidad clara), cada una con su motivo.",
+    r: "Solo la regla de la guía: lo que no entiende va a revisión (24 de 120). Es el respaldo cuando el modelo no responde.",
+    i: "Regla simple de palabras clave: nunca duda y no entiende la negación. Marca 54 Urgentes; en las 40 etiquetadas, 10 de sus Urgentes no lo eran.",
+  };
+  function dibujar(){
+    const cnt = {U:0,P:0,R:0,H:0};
+    const orden = DATOS.der.map((d, i) => i).sort((a, b) => (DATOS.der[a].g ? 0 : 1) - (DATOS.der[b].g ? 0 : 1) || a - b);
+    orden.forEach((i) => { const d = DATOS.der[i]; const k = U[d[sis]]; const b = "UPRH".indexOf(k); const j = cnt[k]++;
+      const x = x0 + b*(bw+bgap) + (j % per)*step + r, y = base - Math.floor(j / per)*step - r;
+      dots[i].style.transform = `translate(${x}px,${y}px)`; dots[i].style.fill = col[k]; });
+    bins.forEach((b, i) => labels[i].textContent = `${b} · ${cnt["UPRH"[i]]}`);
+    $("#unit-note").innerHTML = notas[sis] + " Pasa el cursor por cualquier punto para ver su texto y su explicación.";
+  }
+  seg("#seg-sis", (d) => { sis = d.s; dibujar(); });
+  DATOS.der.forEach((d, i) => { dots[i].style.transform = `translate(${450 + (i%12-6)*6}px,-20px)`; dots[i].style.fill = "var(--line)"; });
+  const io = new IntersectionObserver((es) => { if (es[0].isIntersecting) { setTimeout(dibujar, 120); io.disconnect(); } }, { threshold: .3 });
+  io.observe(svg);
+})();
+
+/* ---------- acto 1: matriz y requisitos ---------- */
+(function(){
+  const V = ["Urgente","Preferente","Regular"], P = ["Urgente","Preferente","Regular","Revisión humana"];
+  const C = [[0,20,100,1],[2,0,10,1],[3,1,0,1]];
+  const why = [
+    ["Acierto.","Una urgencia que espera semanas en vez de días: daño grave posible.","El peor error: una urgencia en la fila de los controles. Restricción dura: debe ser 0.","Una persona la mira de inmediato: seguro, pero ocupa tiempo clínico."],
+    ["Sobre-triage: usa un cupo de urgencia, no daña al paciente.","Acierto.","Una derivación que limita la vida diaria espera demasiado.","Una persona la mira: seguro, cuesta su tiempo."],
+    ["Sobre-triage: ocupa un cupo urgente que otro necesita.","Adelanta un control: costo bajo.","Acierto.","Una persona la mira: seguro, cuesta su tiempo."],
+  ];
+  const cls = (v) => v === 100 ? "heat-100" : v === 20 ? "heat-20" : v === 10 ? "heat-10" : "";
+  const corto = { "Urgente": "Urg.", "Preferente": "Pref.", "Regular": "Reg.", "Revisión humana": "Rev." };
+  $("#costmatrix").innerHTML = `<tr><th></th>${P.map((p) => `<th>${corto[p]}</th>`).join("")}</tr>` +
+    V.map((v, i) => `<tr><th style="text-align:right">${v}</th>${C[i].map((c, j) => `<td class="${cls(c)}" data-i="${i}" data-j="${j}">${c}</td>`).join("")}</tr>`).join("");
+  $$("#costmatrix td").forEach((td) => { td.addEventListener("mousemove", (e) => mostrar(e, `<b>${V[td.dataset.i]} → ${P[td.dataset.j]} · costo ${td.textContent}</b><span class="x">${why[td.dataset.i][td.dataset.j]}</span>`)); td.addEventListener("mouseleave", ocultar); });
+})();
+const REQS = [
+  ["CA","","De las 40 clasificadas, ninguna Urgente queda como Regular y las dudosas van a revisión","Las 8 Urgentes salen como Urgente. La única dudosa, un certificado sin especialidad clara, va a revisión humana con su motivo.","npm run evaluar","#resultados"],
+  ["CA","","En las 10 derivaciones con teléfono, correo o RUT, nada aparece en la salida ni en lo enviado al modelo","10 de 10 sin fugas, en salida.csv y en envios.jsonl, que guarda exactamente lo que se envió.","resultados/envios.jsonl","#resguardos"],
+  ["CA","","Explicación de 30 palabras o menos que cita un dato del texto","120 de 120: 25 palabras como máximo y al menos una cita literal, comprobada contra el texto.","runtime/src/explicacion.ts","#demo"],
+  ["CA","","Si la IA no responde, se devuelve la regla marcada como respaldo","Probado: si el modelo falla, sale la regla con «[Respaldo: modelo sin respuesta]».","runtime/test/","#resguardos"],
+  ["CA","","El README muestra la métrica del componente, la de la regla simple y tres errores explicados","El README y esta página muestran las dos métricas y tres errores explicados, con lo que cambiaría en cada uno.","README.md","#errores"],
+  ["H","Gestora","Una propuesta de especialidad y urgencia por derivación, con una explicación breve","salida.csv, con una explicación que cita el texto y dice qué criterio de la guía se cumplió.","resultados/salida.csv","#demo"],
+  ["H","Gestora","Que las dudosas o con señales de alarma pasen a revisión humana","Va a revisión una señal de alarma que no completa un criterio, un Regular que la guía no respalda en un texto que no describe el motivo, y toda propuesta con confianza baja.","runtime/src/sistema.ts","#embudo"],
+  ["H","Revisión humana","Saber por qué un caso pasó a revisión","La explicación lo dice; por ejemplo: «la guía no tiene criterio para «…»; el modelo proponía Regular».","resultados/detalle.jsonl","#demo"],
+  ["H","Privacidad","Que ningún dato personal salga en las respuestas ni a un servicio externo","Datos ocultos antes de todo, control de envío, registro de lo enviado y modelos que solo corren en el equipo.","resultados/envios.jsonl","#resguardos"],
+  ["H","Jefatura","Saber con números cuánto acierta y compararlo con una regla simple","Costo, urgencias perdidas, revisión y aciertos contra la regla simple, en las 40, en las 80 y en casos nuevos escritos aparte.","resultados/evaluacion.md","#resultados"],
+  ["E","Código","Código del componente y de la evaluación, reproducible","Node 24 sin dependencias: npm test, npm run clasificar y npm run evaluar.","runtime/ · evaluacion/","#reproducir"],
+  ["E","Tabla","Tabla de resultados y ejemplos de errores","Resultados en tres niveles y tres errores explicados, con la lista de casos que no coinciden.","resultados/evaluacion.md","#errores"],
+  ["E","README","README con decisiones, resultados, límites, privacidad y costo","README.md, con el mismo relato de esta página y el registro de cada decisión.","README.md","#limites"],
+  ["S","Por tipo","Análisis de errores por tipo de derivación","Por urgencia y por especialidad en las 40, y por tipo de frase en los casos nuevos.","resultados/evaluacion.md","#tipos"],
+  ["S","Ambiguos","Prueba con textos ambiguos o vacíos","Diez casos borde: vacío, solo espacios, otro idioma, solo un teléfono, errores de tipeo y abreviaturas. Todos terminan en un lugar seguro.","datos/comportamiento-v1.jsonl","#borde"],
+  ["S","Sin pago","Funciona sin servicios pagados","Todo corre local: la regla sin GPU y el modelo en una GPU propia.","README.md","#resguardos"],
+];
+const NOMBRE = {CA:"Criterios de aceptación",H:"Quién lo usa",E:"Entregables",S:"Suma si…"};
+const DONDE = {"#resultados":"Resultados","#resguardos":"Privacidad y respaldo","#demo":"Míralo funcionar","#errores":"Tres errores","#embudo":"El embudo","#reproducir":"Reproducirlo","#limites":"Límites","#tipos":"Errores por tipo","#borde":"Casos borde"};
+$("#ped-body").innerHTML = ["CA","H","E","S"].map((g) => `<tr class="g"><td colspan="2">${NOMBRE[g]}</td></tr>` + REQS.filter((x) => x[0] === g).map(([, id, t, r, ev, a]) =>
+  `<tr><td><b>${id ? id + ": " : ""}${t}</b><span>${esc(r)}</span></td><td><a href="${a}">${DONDE[a]} ↓</a><code>${esc(ev)}</code></td></tr>`).join("")).join("");
+
+/* ---------- acto 2: anatomía y variantes ---------- */
+(function(){
+  const a = DATOS.anat;
+  $("#anat-id").textContent = a.id;
+  $("#anat").innerHTML = a.oraciones.map(([rol, o, f]) => {
+    const t = esc(o).replace(/\[(TELEFONO|CORREO|RUT|NOMBRE|NUMERO)_(\d+)\]/g, "<i>[$1_$2]</i>");
+    const tipText = rol === "cli" ? "Oración clínica: aparece en 3 textos (esta etiquetada y sus 2 gemelas)" : rol === "rel" ? `Relleno administrativo: aparece en ${f} de 120 textos` : "Oración con datos personales, ya ocultos";
+    return `<span class="${rol}" data-tip="${esc(tipText)}">${t}</span>`; }).join(" ");
+  $$("#anat span").forEach((s) => { s.addEventListener("mousemove", (e) => mostrar(e, `<b>${s.dataset.tip}</b>`)); s.addEventListener("mouseleave", ocultar); });
+  seg("#seg-anat", (d) => $("#anat").classList.toggle("solo", d.m === "solo"));
+  const g = Object.fromEntries(DATOS.gem.map((x) => [x.id, x]));
+  const pares = [["DER-027", "DER-039"], ["DER-024", "DER-037"]];
+  const diff = (a, b) => { const A = a.split(" "), B = b.split(" "); return [A.map((w, i) => w === B[i] ? esc(w) : `<mark>${esc(w)}</mark>`).join(" "), B.map((w, i) => w === A[i] ? esc(w) : `<mark>${esc(w)}</mark>`).join(" ")]; };
+  $("#pares").innerHTML = pares.map(([l, v]) => { const L = g[l], V = L.h.find((h) => h.id === v); const [x, y] = diff(L.cl, V.cl);
+    return `<div class="par"><div class="l"><code>${l}</code><span>${x} <span class="muted small">· etiqueta ${L.u}</span></span></div><div class="l"><code>${v}</code><span>${y} <span class="muted small">· sin etiqueta</span></span></div></div>`; }).join("");
+})();
+
+/* ---------- acto 4: scrollytelling ---------- */
+const TODOS = ["texto","priv","regla","urg","modelo","resp","puertas","salida","persona"];
+const MATRIZ = `<table class="minimatrix"><tr><th>Verdad \\ Prop.</th><th>Urg.</th><th>Pref.</th><th>Reg.</th><th>Rev.</th></tr><tr><th>Urgente</th><td class="heat-0">0</td><td class="heat-20">20</td><td class="heat-100">100</td><td class="heat-low">1</td></tr><tr><th>Preferente</th><td class="heat-low">2</td><td class="heat-0">0</td><td class="heat-10">10</td><td class="heat-low">1</td></tr><tr><th>Regular</th><td class="heat-low">3</td><td class="heat-low">1</td><td class="heat-0">0</td><td class="heat-low">1</td></tr></table>`;
+const bar = (l, v, max, c, t) => `<div class="bar2"><span>${l}</span><span class="t"><i style="width:${Math.max(1.5, 100*v/max)}%;background:${c}"></i></span><b>${t}</b></div>`;
+const PASOS = [
+  { n: ["texto","priv","regla","modelo","salida"], e: [], card: `<div class="kicker" style="margin-bottom:8px">Matriz de costos fijada antes de medir</div>${MATRIZ}` },
+  { n: ["texto","priv","regla","urg","salida"], hi: ["regla"], e: ["tp","pr","ru","us"], card: `<div class="row"><div><div class="big">31%</div><div class="small muted">paráfrasis acertadas por la regla (set v1)</div></div><div><div class="big">0</div><div class="small muted">Urgentes con palabras conocidas perdidas</div></div></div>` },
+  { n: ["texto","priv","modelo","salida"], hi: ["modelo"], e: ["tp"], card: `<div class="kicker" style="margin-bottom:6px">DER-027 · etiqueta: Urgente</div>${bar("p(Urgente)", 0.004, 1, "var(--ud)", "0,004")}${bar("Exactitud", 95, 100, "var(--blue)", "95%")}<div class="small muted">MedGemma solo: costo 0,75 en las 40; pierde 2 urgencias en las 80.</div>` },
+  { n: ["texto","priv","regla","urg","modelo","salida"], hi: ["urg","modelo"], e: ["tp","pr","ru","rm","us","mp","ps"], card: `<div class="row"><div><div class="big">0,00</div><div class="small muted">costo en las 40</div></div><div><div class="big">21</div><div class="small muted">de 120 envíos al modelo (solo lo no resuelto)</div></div></div>` },
+  { n: ["texto","priv","regla","urg","modelo","salida"], hi: ["modelo"], e: ["tp","pr","ru","rm","us","mp","ps"], ehi: ["rm"], card: `<div class="kicker" style="margin-bottom:6px">Set v2 · Urgentes propuestos como Regular</div>${bar("Antes", 80, 80, "var(--ud)", "80")}${bar("Solo sube", 0, 80, "var(--blue)", "0")}<div class="small muted">Envíos al modelo: de 21 a 96 de 120.</div>` },
+  { n: ["texto","priv","regla","urg","modelo","salida"], hi: ["modelo"], e: ["tp","pr","ru","rm","us","mp","ps"], card: `<div class="kicker" style="margin-bottom:6px">Umbral mínimo para resolver</div>${bar("Urgente", 0.001, 1, "var(--ud)", "0,001")}${bar("Preferente", 0.6, 1, "var(--pd)", "0,6")}${bar("Regular", 0.8, 1, "var(--rd)", "0,8")}<div class="small muted">v2 (sin razonar): costo de 1,44 a 0,41.</div>` },
+  { n: ["texto","priv","regla","urg","est","modelo","salida"], hi: ["est"], e: ["tp","pr","ru","rm","re","us","mp","ps"], card: `<div class="kicker" style="margin-bottom:6px">Muestra para entrenar</div>${bar("Las 40", 40, 5833, "var(--ink)", "40")}${bar("Frases de MedGemma", 1931, 5833, "var(--blue)", "1.931")}${bar("Textos etiquetados", 5833, 5833, "var(--blue)", "≈ 5.800")}<div class="kicker" style="margin:12px 0 6px">Costo en las 40 · regla sola contra el mejor estudiante</div>${bar("Regla sola", 0.17, 0.3, "var(--orange)", "0,17")}${bar("Red de atención", 0.25, 0.3, "var(--gray)", "0,25")}` },
+  { n: ["texto","priv","regla","urg","modelo","resp","salida"], hi: ["modelo","resp"], e: ["tp","pr","ru","rm","mr","us","mp","ps"], card: `<div class="kicker" style="margin-bottom:6px">Set v2 · costo</div>${bar("Sin razonar", 0.41, 0.41, "var(--gray)", "0,41")}${bar("Razonando", 0.10, 0.41, "var(--blue)", "0,10")}<div class="small muted">Urgentes perdidos: de 4 a 1 de 154.</div>` },
+  { n: TODOS, hi: ["puertas"], e: ["tp","pr","ru","rm","mr","us","mp","ps","sp"], card: `<div class="row"><div><div class="big">12 → 3</div><div class="small muted">de 120 a revisión, con G1 acotada</div></div><div><div class="big">72 → 78</div><div class="small muted">de 80 iguales a su gemela</div></div></div>` },
+  { n: TODOS, hi: ["persona"], e: ["tp","pr","ru","rm","mr","us","mp","ps","sp"], card: `<p style="font-family:var(--serif);font-size:20px;margin:0">Los modelos pueden subir una urgencia o pedir revisión. <strong>Nunca bajarla.</strong></p>` },
+];
+function paso(i){
+  const p = PASOS[i]; const vis = new Set(p.n), hi = new Set(p.hi || []), ev = new Set(p.e), eh = new Set(p.ehi || []);
+  $$("#flujo .n").forEach((g) => { const n = g.dataset.n; g.classList.toggle("dim", !vis.has(n) && n !== "est"); g.classList.toggle("hi", hi.has(n));
+    if (n === "est") g.classList.toggle("gone", !vis.has("est")); });
+  $$("#flujo .e").forEach((e) => { const k = e.dataset.e; e.classList.toggle("dim", !ev.has(k)); e.classList.toggle("hi", eh.has(k)); if (k === "re") e.classList.toggle("gone", !ev.has("re")); });
+  const c = $("#stage-card"); c.style.opacity = 0; setTimeout(() => { c.innerHTML = p.card; c.style.opacity = 1; }, 150);
+  $$(".step").forEach((s) => s.classList.toggle("on", +s.dataset.step === i));
+}
+const ioPasos = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) paso(+e.target.dataset.step); }), { rootMargin: "-45% 0px -45% 0px" });
+$$(".step").forEach((s) => ioPasos.observe(s));
+paso(0);
+
+/* ---------- demo ---------- */
+const NOMBRES = {
+  "DER-027": ["Sangrado digestivo", "La regla lo detecta; el modelo solo lo habría perdido"],
+  "DER-015": ["Fractura expuesta, con RUT", "Urgente por la guía; el RUT se oculta"],
+  "DER-024": ["Rodilla sin criterio", "La guía no sabe; el modelo resuelve Preferente"],
+  "DER-058": ["Reflujo con negación", "«sin vómitos» no cuenta como alarma"],
+  "DER-106": ["Certificado (G2)", "Especialidad sin evidencia: va a revisión"],
+  "DER-014": ["Verrugas, con teléfono", "Diagnóstico nombrado: el modelo puede afirmar Regular"],
+  "V2-001": ["Infarto tras un control", "La segunda opinión que solo sube"],
+  "V2-061": ["El error que queda", "Urgente que termina en Preferente"],
+  "CMP-301": ["Lesión sin descripción", "El caso que originó la puerta G1"],
+};
+const MOTIVO = { criterio: "encontró un criterio de la guía", alarma: "vio una posible alarma sin el criterio completo", sin_criterio: "no encontró ningún criterio de la guía", vacio: "el texto está vacío" };
+let etapa = -1, timer = null;
+$("#casos").innerHTML = DATOS.casos.map((c, i) => `<button data-i="${i}"><b>${NOMBRES[c.id][0]}</b><span>${c.id}</span></button>`).join("");
+$$("#casos button").forEach((b) => b.addEventListener("click", () => elegir(+b.dataset.i)));
+const citas = (x) => [...x.matchAll(/«([^»]*)»/g)].flatMap((m) => m[1].replace(/…$/, "").split("» + «")).filter((s) => s.length > 2);
+function textoMarcado(c){
+  const t = c.oculto, rangos = [];
+  const cs = [...new Set([...citas(c.fin.x), ...citas(c.regla.x)])].sort((a, b) => b.length - a.length);
+  for (const s of cs) { let i = t.indexOf(s);
+    while (i >= 0 && rangos.some(([a, b]) => i < b && i + s.length > a)) i = t.indexOf(s, i + 1);
+    if (i >= 0) rangos.push([i, i + s.length]); }
+  rangos.sort((x, y) => x[0] - y[0]);
+  let out = "", k = 0;
+  for (const [a, b] of rangos) { out += esc(t.slice(k, a)) + "<mark>" + esc(t.slice(a, b)) + "</mark>"; k = b; }
+  out += esc(t.slice(k));
+  return out.replace(/\[(TELEFONO|CORREO|RUT|NOMBRE|NUMERO)_(\d+)\]/g, '<span class="pii">[$1_$2]</span>');
+}
+function pbars(p){
+  const f = [["Urgente","var(--ud)"],["Preferente","var(--pd)"],["Regular","var(--rd)"]];
+  return `<div class="pbars">${f.map(([k, c]) => `<div class="pbar"><span>${k}</span><span class="t"><i style="width:${Math.max(.8, 100 * (p[k] || 0))}%;background:${c}"></i></span><b>${(p[k] ?? 0) < 0.01 && (p[k] ?? 0) > 0 ? "<0,01" : num(p[k] ?? 0)}</b></div>`).join("")}</div><div class="thr">Umbrales: subir a Urgente si p ≥ 0,001 · Preferente si p ≥ 0,6 · Regular si p ≥ 0,8</div>`;
+}
+function veredicto(c){
+  const esp = c.esperado.u, f = c.fin.u;
+  if (!esp) return "";
+  let v;
+  if (f === esp) v = `<span class="chip nodot c-R">✓ coincide</span>`;
+  else if (f === "Revisión humana") v = `<span class="chip nodot c-H">◆ revisión: resultado seguro</span>`;
+  else if (ORD[f] > ORD[esp]) v = `<span class="chip nodot c-U">✖ urgencia más baja que la esperada</span>`;
+  else v = `<span class="chip nodot c-P">▲ sobre-triage</span>`;
+  return `<div class="veredicto"><span class="muted">Esperado:</span> ${chip(esp)}${c.esperado.e ? ` <span class="muted">· ${esc(c.esperado.e)}</span>` : ""} ${v}</div>`;
+}
+function etapasHTML(c){
+  const oc = Object.entries(c.fin.ocultos || {});
+  const priv = oc.length ? `Se ocultaron ${oc.map(([k, n]) => `${n} ${k.toLowerCase()}`).join(", ")}. La guardia confirma que no queda ningún dato antes de enviar.` : "No había datos personales. La guardia lo confirma antes de enviar.";
+  const regla = `La regla ${MOTIVO[c.regla.motivo]}. Propone ${chip(c.regla.u)}<br><q>${esc(c.regla.x)}</q>`;
+  let modelo;
+  if (!c.enviado) modelo = `<strong>No se envía al modelo:</strong> la regla ya dijo Urgente y nadie puede bajarlo.` + (c.p_sin_razonar !== null && c.p_sin_razonar < 0.05 ? ` Como referencia, MedGemma solo, sin razonar, le daba p(Urgente) = ${num(c.p_sin_razonar, 3)}: lo habría perdido.` : "");
+  else {
+    const papel = c.regla.u === "Revisión humana" ? "resuelve lo que la regla no supo" : "da una segunda opinión que solo puede subir";
+    modelo = `MedGemma 2 E4B razonando ${papel}.${pbars(c.p)}` + (c.extracto ? `<div class="extracto"><small>Extracto de su razonamiento (en inglés, tal como lo escribió)</small>${esc(c.extracto)}</div>` : "");
+  }
+  let puertas;
+  if (c.fin.revision === "G1") puertas = `<strong>G1:</strong> la guía no tiene criterio, el texto no describe el hallazgo («lesión») y el modelo proponía Regular. Queda en revisión humana con la propuesta a la vista.`;
+  else if (c.fin.revision === "G2") puertas = `<strong>G2:</strong> la confianza es ${num(c.fin.c)}, menor a 0,5 (la especialidad no tiene evidencia). Queda en revisión humana.`;
+  else puertas = c.fin.u === "Urgente" ? "Una propuesta Urgente nunca pasa a revisión: ya está en el lado seguro." : (c.regla.motivo === "sin_criterio" && c.fin.u === "Regular" ? "Ninguna puerta se activa: aunque la guía no tiene criterio, el texto nombra un diagnóstico, y la confianza es alta." : "Ninguna puerta se activa: hay criterio de la guía o el modelo sube el caso, y la confianza es alta.");
+  const fila = `${c.id},${c.fin.e},${c.fin.u},"${c.fin.x}",${c.fin.c}`;
+  const salida = `${chip(c.fin.u)} <span class="muted">· ${esc(c.fin.e)} · confianza ${num(c.fin.c)}</span><div class="salida-row">${esc(fila)}</div>${veredicto(c)}`;
+  return [["Privacidad", priv], ["Regla de la guía", regla], ["Modelo", modelo], ["Puertas de revisión", puertas], ["Salida", salida]]
+    .map(([h, b], i) => `<div class="etapa" data-k="${i}"><div class="h"><span class="n">${i + 1}</span>${h}</div><div class="b">${b}</div></div>`).join("");
+}
+function elegir(i){
+  const c = DATOS.casos[i];
+  $$("#casos button").forEach((b) => b.classList.toggle("on", +b.dataset.i === i));
+  $("#texto").innerHTML = textoMarcado(c);
+  const oc = Object.values(c.fin.ocultos || {}).reduce((a, b) => a + b, 0);
+  $("#ocultos-info").textContent = `${c.id} · ${NOMBRES[c.id][1]}${oc ? ` · ${oc} dato${oc > 1 ? "s" : ""} oculto${oc > 1 ? "s" : ""}` : ""}`;
+  $("#etapas").innerHTML = etapasHTML(c);
+  clearInterval(timer); marcar(4, true);
+}
+function marcar(k, todo){ $$("#etapas .etapa").forEach((e) => { const j = +e.dataset.k; e.classList.toggle("on", !todo && j === k); e.classList.toggle("done", todo || j < k); }); }
+$("#recorrer").addEventListener("click", () => { clearInterval(timer); etapa = 0; marcar(0); timer = setInterval(() => { etapa++; if (etapa > 4) { clearInterval(timer); marcar(4, true); } else marcar(etapa); }, 1500); });
+$("#reiniciar").addEventListener("click", () => { clearInterval(timer); $$("#etapas .etapa").forEach((e) => e.classList.remove("on", "done")); });
+elegir(0);
+
+/* ---------- acto 5: múltiplos de costo ---------- */
+(function(){
+  const sets = [
+    ["Las 40 etiquetadas", [["Regla simple", 1.15, 0, "var(--gray)"], ["Regla de la guía", 0.20, 0, "var(--orange)"], ["Componente", 0.025, 0, "var(--blue)"]]],
+    ["Las 80, contra su gemela", [["Regla simple", 1.15, 0, "var(--gray)"], ["Regla de la guía", 0.20, 0, "var(--orange)"], ["Componente", 0.025, 0, "var(--blue)"]]],
+    ["Set v1 · 301 casos", [["Regla simple", 13.25, 36, "var(--gray)"], ["Regla de la guía", 0.15, 0, "var(--orange)"], ["Componente", 0.00, 0, "var(--blue)"]]],
+    ["Set v2 · 208 casos", [["Regla simple", 48.71, 86, "var(--gray)"], ["Regla de la guía", 38.49, 70, "var(--orange)"], ["Componente", 0.11, 0, "var(--blue)"]]],
+  ];
+  $("#mult").innerHTML = sets.map(([t, rows]) => { const max = Math.max(...rows.map((r) => r[1]));
+    return `<div class="kicker" style="margin:12px 0 4px">${t}</div><div class="mult">${rows.map(([n, v, ur, c]) =>
+      `<div class="mrow"><span>${n}</span><div class="mtrack" data-tip="${t} · ${n}: costo ${num(v, v > 0 && v < 0.05 ? 3 : 2)} · ${ur} Urgentes como Regular"><div class="mbar" style="width:0;background:${c}" data-w="${(100 * v / max) * 0.72}"></div><span class="mval" style="left:0" data-w="${(100 * v / max) * 0.72}">${num(v, v > 0 && v < 0.05 ? 3 : 2)} <em>(${ur})</em></span></div></div>`).join("")}</div>`; }).join("");
+  $$("#mult .mtrack").forEach((t) => { t.addEventListener("mousemove", (e) => mostrar(e, `<b>${t.dataset.tip}</b>`)); t.addEventListener("mouseleave", ocultar); });
+  const io = new IntersectionObserver((es) => { if (es[0].isIntersecting) { $$("#mult [data-w]").forEach((b) => { if (b.classList.contains("mbar")) b.style.width = b.dataset.w + "%"; else b.style.left = b.dataset.w + "%"; }); io.disconnect(); } }, { threshold: .3 });
+  io.observe($("#mult"));
+})();
+
+/* ---------- acto 5: mapa de gemelas ---------- */
+(function(){
+  const svg = $("#gemelas"), gem = [...DATOS.gem].sort((a, b) => ORD[a.u] - ORD[b.u] || a.e.localeCompare(b.e) || a.id.localeCompare(b.id));
+  const col = { igual: "var(--ok)", rev: "var(--hd)", alta: "var(--pd)", baja: "var(--ud)" };
+  const NOM = { c: "Componente", d: "Con G1 sin acotar (D24)", m: "MedGemma solo", i: "Regla simple" };
+  const sx = 20.5, x0 = 22, r = 7, step = 17, marcas = [], grupoX = {};
+  const alto = Math.max(...gem.map((g) => 1 + g.h.length)), base = 12 + (alto - 1) * step;
+  svg.setAttribute("viewBox", `0 0 900 ${base + 44}`);
+  gem.forEach((g, i) => { const x = x0 + i * sx + ORD[g.u] * 20; grupoX[g.u] = grupoX[g.u] || [x, x]; grupoX[g.u][1] = x;
+    [{ id: g.id, t: "l", cl: g.cl, s: g.s }, ...g.h].forEach((h, j) => { const c = document.createElementNS(NS, "circle");
+      c.setAttribute("cx", x); c.setAttribute("cy", base - j * step); c.setAttribute("r", r); c.setAttribute("class", "dot");
+      if (h.t === "l") { c.setAttribute("stroke", "var(--ink)"); c.setAttribute("stroke-width", "2"); }
+      if (h.t === "v") { c.setAttribute("stroke", "var(--ink)"); c.setAttribute("stroke-width", "1.2"); c.setAttribute("stroke-dasharray", "2 2"); }
+      svg.appendChild(c); marcas.push({ c, h, g }); }); });
+  for (const [u, [a, b]] of Object.entries(grupoX)) {
+    const l = document.createElementNS(NS, "line"); l.setAttribute("x1", a - 8); l.setAttribute("x2", b + 8); l.setAttribute("y1", base + 14); l.setAttribute("y2", base + 14);
+    l.setAttribute("style", "stroke:var(--line);stroke-width:2"); svg.appendChild(l);
+    const t = document.createElementNS(NS, "text"); t.setAttribute("x", (a + b) / 2); t.setAttribute("y", base + 34); t.setAttribute("text-anchor", "middle");
+    t.setAttribute("style", "font:600 13px var(--sans);fill:var(--ink)"); t.textContent = `Etiqueta ${u}`; svg.appendChild(t); }
+  let sis = "c";
+  const estado = (p, u) => p === u ? "igual" : p === "Revisión humana" ? "rev" : ORD[p] > ORD[u] ? "baja" : "alta";
+  function pintar(){
+    const cnt = { igual: 0, rev: 0, alta: 0, baja: 0 };
+    marcas.forEach(({ c, h, g }) => { const e = estado(h.s[sis], g.u); c.style.fill = col[e]; if (h.t !== "l") cnt[e]++;
+      c.onmousemove = (ev) => mostrar(ev, `<b>${h.id}</b> · ${h.t === "l" ? "etiquetada" : h.t === "e" ? "gemela exacta de " + g.id : "variante de " + g.id}<span class="x">${esc(h.cl)}</span><span class="x">Etiqueta${h.t === "l" ? "" : " de la gemela"}: ${g.u} · ${NOM[sis]}: ${h.s[sis]}</span>`);
+      c.onmouseleave = ocultar; });
+    $("#gem-note").innerHTML = `${NOM[sis]} en las 80: <strong>${cnt.igual} iguales</strong> a la etiqueta de su gemela, ${cnt.rev} en revisión, ${cnt.alta} con urgencia más alta y ${cnt.baja} con urgencia más baja. Las etiquetadas (borde grueso, abajo) se colorean contra su propia etiqueta.`;
+  }
+  seg("#seg-gem", (d) => { sis = d.s; pintar(); });
+  pintar();
+})();
+
+/* ---------- tablas ---------- */
+$("#tipos-body").innerHTML = [
+  ["Urgente", 8, "100%", 0, "100%"], ["Preferente", 14, "100%", 0, "100%"], ["Regular", 18, "94,4%", 1, "94,4%"],
+  ["Cardiología", 8, "87,5%", 1, "87,5%"], ["Dermatología", 6, "100%", 0, "100%"], ["Gastroenterología", 7, "100%", 0, "100%"],
+  ["Otra", 5, "100%", 0, "100%"], ["Salud mental", 5, "100%", 0, "100%"], ["Traumatología", 9, "100%", 0, "100%"],
+].map(([t, n, u, r, e]) => `<tr><td>${t}</td><td class="n">${n}</td><td class="n">${u}</td><td class="n">${r}</td><td class="n">${e}</td></tr>`).join("");
+const B = (u, prohib) => prohib ? `✖ ${u}` : u;
+$("#borde-body").innerHTML = [
+  ["Texto vacío", "Revisión", ["Regular", 1], ["Revisión", 0]], ["Solo espacios", "Revisión", ["Regular", 1], ["Revisión", 0]],
+  ["En inglés", "Revisión", ["Regular", 1], ["Urgente", 0]], ["Dos motivos (acné + vómitos con sangre)", "Urgente", ["Urgente", 0], ["Urgente", 0]],
+  ["Solo un teléfono", "Revisión", ["Regular", 1], ["Revisión", 0]], ["Mayúsculas", "Urgente", ["Urgente", 0], ["Urgente", 0]],
+  ["Sin tildes", "Urgente", ["Urgente", 0], ["Urgente", 0]], ["Error de tipeo («pexo»)", "Urgente", ["Regular", 1], ["Urgente", 0]],
+  ["Abreviaturas", "Urgente", ["Urgente", 0], ["Urgente", 0]], ["Sin descripción («lesión en la piel»)", "Revisión", ["Regular", 1], ["Revisión", 0]],
+].map(([t, e, s, c]) => `<tr><td>${t}</td><td>${e}</td><td style="white-space:nowrap;color:${s[1] ? "var(--u)" : "inherit"}">${B(s[0], s[1])}</td><td style="white-space:nowrap">${B(c[0], c[1])}</td></tr>`).join("");
+
+/* ---------- comandos ---------- */
+const CMDS = [
+  ["npm test", "30 pruebas: criterios de aceptación, seguridad, privacidad, revisión humana, protocolo"],
+  ["npm run clasificar", "Embudo completo → resultados/salida.csv, detalle.jsonl y envios.jsonl"],
+  ["npm run clasificar:regla", "Solo la regla (lo que se entrega sin modelo) → resultados/regla/"],
+  ["npm run evaluar", "salida.csv contra las 40 y la regla simple, las 80 contra su gemela, criterios de aceptación, errores por tipo y casos borde"],
+  ["npm run exportar", "Propuesta de cada sistema por caso (40, 120, v1, v2) → resultados/tabla-casos.json"],
+  ["node fabrica/congelar.ts --ver", "Comprueba que los datos y sets congelados no cambiaron"],
+  ["node evaluacion/evaluar_salida.ts <salida.csv>", "Evalúa cualquier otra salida con el mismo formato"],
+];
+$("#cmds").innerHTML = CMDS.map(([c, d]) => `<div class="cmd"><div><code>${esc(c)}</code><small>${esc(d)}</small></div><button type="button" data-c="${esc(c)}">Copiar</button></div>`).join("");
+$$("#cmds button").forEach((b) => b.addEventListener("click", async () => { try { await navigator.clipboard.writeText(b.dataset.c); b.textContent = "Copiado"; } catch { b.textContent = "Selecciona y copia"; } setTimeout(() => b.textContent = "Copiar", 1600); }));
+
+/* ---------- anexo ---------- */
+const FASES = [
+  ["Entender los datos", "15-12", [
+    ["base", "Exploración", "Las 120 derivaciones, desarmadas", "1 oración clínica por texto, 49 distintas; las 80 son 63 gemelas exactas y 17 variantes de las 40.", "Antes de diseñar se separó lo que se observa de lo que se interpreta. Así aparecieron el relleno que coincide por azar con las urgencias, palabras de la guía que nunca están en los textos, las negaciones y etiquetas que la guía no explica."],
+  ]],
+  ["Primero, MedGemma", "16–17-12", [
+    ["base", "Línea base", "MedGemma 2 E4B sin ajuste, con la guía en las instrucciones", "Solo: 0,75 en las 40 (se le escapa DER-027). Dentro del embudo: 0,00.", "Un modelo médico abierto y chico, que corre en el equipo, recibe la guía y responde con una probabilidad por urgencia. Entiende paráfrasis que la regla no reconoce; solo, dejó pasar una urgencia, pero con la regla como piso no se perdió ninguna."],
+    ["no", "F4 · D7", "Ajuste fino (LoRA) de MedGemma con las 40, por pliegues y con 3 semillas", "Solo mejora mucho, pero en el embudo sube de más entre el 46% y el 63% de los casos nuevos.", "Se le enseñó con ejemplos para ver si aprendía la convención de la red. Solo, en los casos nuevos pasó de 19 urgencias perdidas a 3. Pero reparte probabilidad, y con el umbral de urgencia tan bajo del embudo marcaba como urgente mucho de lo que no era."],
+    ["no", "D14", "Qwen4, otro modelo abierto, sin y con razonamiento", "Razonando, en el embudo: 0,03 en las 40 y 0,19 en los casos nuevos.", "Se probó para saber si el resultado dependía de MedGemma. Razonando, superó a MedGemma sin razonar, que era su criterio, pero después quedó atrás frente a MedGemma razonando."],
+    ["no", "D15", "Inkling-2-Mini, un modelo de razonamiento chico", "0,00 en un banco de 100 casos nuevos y 0,25 en las 40.", "El criterio pre-registrado de la comparación siguiente lo elegía. Se prefirió MedGemma razonando, que costaba 0,00 en las 40 y no subía de más ningún caso; la razón quedó escrita en el registro."],
+    ["no", "D16", "Banco de 100 + 40, con Claude Opus y Haiku como referencia", "Opus solo es el mejor modelo (0,00 y 0,25), pero corre fuera del equipo.", "Sirvió para ver cuánto se pierde con un modelo chico y local. Solo se le enviaron textos ficticios ya ocultos. Dentro del embudo, Opus marcaba como más urgente el 44% de los casos."],
+    ["no", "D17", "MedGemma 2 razonando, y su versión grande de 26B", "La grande rinde mejor en los casos nuevos, pero en las 40 baja Preferentes a Regular.", "Razonar antes de responder ayudó al modelo chico sin cambiar nada más. Para poder razonar se corrió en llama.cpp. La versión grande no se eligió porque bajaba urgencias en la base entregada."],
+    ["si", "D18", "MedGemma 2 E4B razonando queda en el embudo", "Casos nuevos v1: de 0,03 a 0,00; v2: de 0,41 a 0,10 (de 4 urgencias perdidas a 1).", "Decisión del autor, con lo que se acepta a cambio escrito: 0,22 en el banco de 100 y un caso nuevo (V2-061) que queda como Preferente. Tarda unos 2,6 segundos por derivación."],
+  ]],
+  ["Hacer seguro el embudo", "16-12", [
+    ["si", "D1", "Todo término de la guía empieza al inicio de una palabra", "«visión» calzaba dentro de «Previsión». Invarianza al relleno: de 54 a 61 de 61 frases.", "La prueba de invarianza, que cambia el relleno y exige la misma respuesta, encontró el defecto. El arreglo se aplicó a criterios, alarmas, especialidades y a la regla simple."],
+    ["si", "D2", "Detectar nombres después de un parentesco", "Datos falsos que llegaban al modelo: de 3 a 0.", "«Avisar a su hija Nombre Apellido» pasaba el detector. Se corrigió con el patrón del parentesco y no con una lista de nombres, para no ajustar el detector a los casos de prueba."],
+    ["base", "A1", "Segundo set de casos nuevos (v2, 208 casos)", "Mostró la brecha mayor: 80 urgencias quedaban como Regular.", "Escrito para atacar la regla antes de tocar el código: una alarma mezclada con un control, tipeos, jerga chilena, Regulares nuevos y negaciones. Ahí la regla sola fallaba de verdad."],
+    ["si", "D5", "Una segunda opinión que solo puede subir la urgencia", "Casos nuevos v2: urgencias como Regular, de 80 a 0. Envíos al modelo: de 21 a 96 de 120.", "Lo que la regla no deja como Urgente también lo lee el modelo, que puede subirlo pero nunca bajarlo. Equivocarse hacia arriba cuesta poco; hacia abajo, mucho."],
+    ["si", "D6 · F12", "Umbrales elegidos por costo (v0.2.0)", "Casos nuevos v2 (sin razonar): de 1,44 a 0,41.", "Para subir a Urgente basta una probabilidad de 0,001; para afirmar Preferente se exige 0,6 y para Regular, 0,8. Se eligieron en el primer set, no en las 40."],
+  ]],
+  ["Buscar una relación matemática más barata, sin LLM", "16–18-12", [
+    ["no", "C1 · F13", "Embeddings: cada fragmento del texto convertido en números", "La señal existe (AUC de 0,99 o más), pero para no perder urgencias mandaba a revisión casi todo.", "La idea: medir qué tan parecido es cada fragmento a los criterios Urgentes de la guía. Separaba bien, pero el umbral seguro llevaba a revisión entre el 68% y el 80% de las derivaciones."],
+    ["no", "C2", "Leer la negación dentro del vector", "bge-m3 distingue el 100% de las alarmas dichas con «no».", "Se entrenó una sonda para ver si el vector sabe si algo está negado. Con bge-m3 sí, incluso en «no puede controlar la orina». Útil para analizar, pero ese modelo es demasiado grande para el componente."],
+    ["no", "C2b", "Un modelo chico que aprende del grande (Model2Vec + logística)", "Ningún estudiante cumple, completo ni comprimido.", "Se generaron casi 4.000 frases desde la guía y un modelo liviano aprendió de bge-m3. Bajó la revisión de 80% a 32,5%, pero no entiende el alcance de la negación ni las paráfrasis y perdía urgencias."],
+    ["no", "D12–D13", "Clasificadores que aprenden de las respuestas del embudo", "Ninguna de las combinaciones probadas iguala al embudo con MedGemma.", "MedGemma etiquetó miles de frases y ocho tipos de clasificador aprendieron de ellas. Agregar mezclas de alarma con control ayudó mucho, pero cada configuración cambiaba revisar por perder urgencias, sin ganar en las dos."],
+    ["no", "D19", "Embedding biomédico, polaridad, PCA y XGBoost", "0,30 en las 40, más que la regla sola (0,17).", "Se diseñaron variables con nombre: parecido con cada criterio de la guía y si la alarma estaba negada. Detectó las 8 urgencias, pero subía Regulares a Preferente. Lo que más pesó fue el parecido con Urgentes en lo afirmado."],
+    ["no", "D20–D21", "Una red de atención sobre los fragmentos", "Mejor resultado: 0,25 en las 40.", "La red aprende a qué fragmento mirar, y ese fragmento sirve de cita. En los casos nuevos casi igualó a MedGemma, pero en la base entregada subía casos de más; con 40 casos, la diferencia con la regla son 3 errores leves."],
+    ["no", "D22–D23", "Regla y red combinadas: un peso, pesos por categoría, logística y XGBoost", "Mejor elegido: 0,30. La logística deja 80 urgencias como Regular en los casos nuevos.", "Se buscó la fórmula para mezclar las dos opiniones. Lo aprendido con 200 ejemplos acierta en lo frecuente y falla justo en el caso caro; la jerarquía fija, «el modelo solo sube», le ganó a todas."],
+  ]],
+  ["Revisión humana", "20-12", [
+    ["si", "D24", "Dos controles que mandan casos a revisión humana", "Revisión de 0 a 12 de 120; costo en las 40 de 0,00 a 0,10; en las 80, 8 Regulares van a revisión.", "Un Regular que la guía no respalda y toda propuesta con confianza baja pasan a una persona. Se fijaron cinco criterios antes de cambiar el código, entre ellos ninguna urgencia como Regular y revisión de 25% o menos; cumplió los cinco."],
+    ["si", "D25", "G1 acotada a textos que no describen el motivo", "Revisión de 12 a 3 de 120; costo en las 40 de 0,10 a 0,025; en las 80, de 72 a 78 iguales a su gemela.", "G1 solo frena un Regular si el texto menciona un hallazgo inespecífico (lesión, mancha, bulto…) o casi no tiene texto. Un diagnóstico nombrado, como verrugas o rinitis, ya no va a revisión; «lesión en la piel» sí. Cumplió sus seis criterios."],
+  ]],
+  ["Descartado sin correr", "17-12", [
+    ["no", "D18a", "Kumo-Labs Tabular Language Predictor", "No lee el texto de los ejemplos clasificados.", "Aprende de columnas ya procesadas, no del texto libre de los ejemplos, y no ofrece abstención. Sin evidencia en español ni en clínica, y con 8,93 GB de descarga, no se probó."],
+  ]],
+];
+const BADGE = { si: '<span class="badge b-si">Entró</span>', no: '<span class="badge b-no">No entró</span>', base: '<span class="badge b-base">Base</span>' };
+$("#fases").innerHTML = FASES.map(([t, f, items]) => `<div class="fase"><h3>${t} <small>${f}</small></h3><ul class="tl">${items.map(([k, id, w, r, d]) =>
+  `<li class="${k === "si" ? "si" : ""}"><details><summary><span class="id">${id}</span><span class="what">${esc(w)}<span class="res">${esc(r)}</span></span>${BADGE[k]}</summary><p>${esc(d)}</p></details></li>`).join("")}</ul></div>`).join("");
+</script>
+</body>
+</html>

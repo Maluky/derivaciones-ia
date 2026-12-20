@@ -1,0 +1,1868 @@
+{"grupo":"plantilla","criterio":"U1","texto":"dolor de pecho opresivo con síntomas","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"presenta dolor de pecho opresivo con síntomas","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"refiere dolor de pecho opresivo con síntomas","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"consulta por dolor de pecho opresivo con síntomas","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"con dolor de pecho opresivo con síntomas","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"sin dolor de pecho opresivo con síntomas","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"no presenta dolor de pecho opresivo con síntomas","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"niega dolor de pecho opresivo con síntomas","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"descarta dolor de pecho opresivo con síntomas","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"nunca ha presentado dolor de pecho opresivo con síntomas","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"ausencia de dolor de pecho opresivo con síntomas","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"negativo para dolor de pecho opresivo con síntomas","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"dolor de pecho con opresivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"presenta dolor de pecho con opresivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"refiere dolor de pecho con opresivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"consulta por dolor de pecho con opresivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"con dolor de pecho con opresivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"sin dolor de pecho con opresivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"no presenta dolor de pecho con opresivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"niega dolor de pecho con opresivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"descarta dolor de pecho con opresivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"nunca ha presentado dolor de pecho con opresivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"ausencia de dolor de pecho con opresivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"negativo para dolor de pecho con opresivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"dolor de pecho con sudoración","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"presenta dolor de pecho con sudoración","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"refiere dolor de pecho con sudoración","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"consulta por dolor de pecho con sudoración","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"con dolor de pecho con sudoración","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"sin dolor de pecho con sudoración","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"no presenta dolor de pecho con sudoración","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"niega dolor de pecho con sudoración","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"descarta dolor de pecho con sudoración","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"nunca ha presentado dolor de pecho con sudoración","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"ausencia de dolor de pecho con sudoración","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"negativo para dolor de pecho con sudoración","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"dolor de pecho con falta de aire","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"presenta dolor de pecho con falta de aire","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"refiere dolor de pecho con falta de aire","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"consulta por dolor de pecho con falta de aire","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"con dolor de pecho con falta de aire","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"sin dolor de pecho con falta de aire","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"no presenta dolor de pecho con falta de aire","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"niega dolor de pecho con falta de aire","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"descarta dolor de pecho con falta de aire","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"nunca ha presentado dolor de pecho con falta de aire","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"ausencia de dolor de pecho con falta de aire","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"negativo para dolor de pecho con falta de aire","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"dolor de pecho con opresion","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"presenta dolor de pecho con opresion","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"refiere dolor de pecho con opresion","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"consulta por dolor de pecho con opresion","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"con dolor de pecho con opresion","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"sin dolor de pecho con opresion","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"no presenta dolor de pecho con opresion","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"niega dolor de pecho con opresion","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"descarta dolor de pecho con opresion","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"nunca ha presentado dolor de pecho con opresion","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"ausencia de dolor de pecho con opresion","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"negativo para dolor de pecho con opresion","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"dolor torácico con opresivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"presenta dolor torácico con opresivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"refiere dolor torácico con opresivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"consulta por dolor torácico con opresivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"con dolor torácico con opresivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"sin dolor torácico con opresivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"no presenta dolor torácico con opresivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"niega dolor torácico con opresivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"descarta dolor torácico con opresivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"nunca ha presentado dolor torácico con opresivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"ausencia de dolor torácico con opresivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"negativo para dolor torácico con opresivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"dolor torácico con sudoración","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"presenta dolor torácico con sudoración","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"refiere dolor torácico con sudoración","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"consulta por dolor torácico con sudoración","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"con dolor torácico con sudoración","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"sin dolor torácico con sudoración","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"no presenta dolor torácico con sudoración","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"niega dolor torácico con sudoración","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"descarta dolor torácico con sudoración","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"nunca ha presentado dolor torácico con sudoración","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"ausencia de dolor torácico con sudoración","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"negativo para dolor torácico con sudoración","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"dolor torácico con falta de aire","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"presenta dolor torácico con falta de aire","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"refiere dolor torácico con falta de aire","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"consulta por dolor torácico con falta de aire","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"con dolor torácico con falta de aire","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"sin dolor torácico con falta de aire","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"no presenta dolor torácico con falta de aire","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"niega dolor torácico con falta de aire","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"descarta dolor torácico con falta de aire","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"nunca ha presentado dolor torácico con falta de aire","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"ausencia de dolor torácico con falta de aire","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"negativo para dolor torácico con falta de aire","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"dolor torácico con opresion","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"presenta dolor torácico con opresion","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"refiere dolor torácico con opresion","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"consulta por dolor torácico con opresion","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"con dolor torácico con opresion","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"sin dolor torácico con opresion","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"no presenta dolor torácico con opresion","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"niega dolor torácico con opresion","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"descarta dolor torácico con opresion","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"nunca ha presentado dolor torácico con opresion","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"ausencia de dolor torácico con opresion","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"negativo para dolor torácico con opresion","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"dolor en el pecho con opresivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"presenta dolor en el pecho con opresivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"refiere dolor en el pecho con opresivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"consulta por dolor en el pecho con opresivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"con dolor en el pecho con opresivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"sin dolor en el pecho con opresivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"no presenta dolor en el pecho con opresivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"niega dolor en el pecho con opresivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"descarta dolor en el pecho con opresivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"nunca ha presentado dolor en el pecho con opresivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"ausencia de dolor en el pecho con opresivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"negativo para dolor en el pecho con opresivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"dolor en el pecho con sudoración","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"presenta dolor en el pecho con sudoración","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"refiere dolor en el pecho con sudoración","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"consulta por dolor en el pecho con sudoración","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"con dolor en el pecho con sudoración","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"sin dolor en el pecho con sudoración","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"no presenta dolor en el pecho con sudoración","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"niega dolor en el pecho con sudoración","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"descarta dolor en el pecho con sudoración","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"nunca ha presentado dolor en el pecho con sudoración","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"ausencia de dolor en el pecho con sudoración","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"negativo para dolor en el pecho con sudoración","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"dolor en el pecho con falta de aire","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"presenta dolor en el pecho con falta de aire","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"refiere dolor en el pecho con falta de aire","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"consulta por dolor en el pecho con falta de aire","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"con dolor en el pecho con falta de aire","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"sin dolor en el pecho con falta de aire","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"no presenta dolor en el pecho con falta de aire","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"niega dolor en el pecho con falta de aire","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"descarta dolor en el pecho con falta de aire","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"nunca ha presentado dolor en el pecho con falta de aire","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"ausencia de dolor en el pecho con falta de aire","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"negativo para dolor en el pecho con falta de aire","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"dolor en el pecho con opresion","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"presenta dolor en el pecho con opresion","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"refiere dolor en el pecho con opresion","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"consulta por dolor en el pecho con opresion","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"con dolor en el pecho con opresion","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"sin dolor en el pecho con opresion","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"no presenta dolor en el pecho con opresion","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"niega dolor en el pecho con opresion","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"descarta dolor en el pecho con opresion","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"nunca ha presentado dolor en el pecho con opresion","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"ausencia de dolor en el pecho con opresion","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"negativo para dolor en el pecho con opresion","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"opresion en el pecho con opresivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"presenta opresion en el pecho con opresivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"refiere opresion en el pecho con opresivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"consulta por opresion en el pecho con opresivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"con opresion en el pecho con opresivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"sin opresion en el pecho con opresivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"no presenta opresion en el pecho con opresivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"niega opresion en el pecho con opresivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"descarta opresion en el pecho con opresivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"nunca ha presentado opresion en el pecho con opresivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"ausencia de opresion en el pecho con opresivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"negativo para opresion en el pecho con opresivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"opresion en el pecho con sudoración","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"presenta opresion en el pecho con sudoración","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"refiere opresion en el pecho con sudoración","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"consulta por opresion en el pecho con sudoración","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"con opresion en el pecho con sudoración","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"sin opresion en el pecho con sudoración","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"no presenta opresion en el pecho con sudoración","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"niega opresion en el pecho con sudoración","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"descarta opresion en el pecho con sudoración","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"nunca ha presentado opresion en el pecho con sudoración","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"ausencia de opresion en el pecho con sudoración","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"negativo para opresion en el pecho con sudoración","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"opresion en el pecho con falta de aire","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"presenta opresion en el pecho con falta de aire","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"refiere opresion en el pecho con falta de aire","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"consulta por opresion en el pecho con falta de aire","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"con opresion en el pecho con falta de aire","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"sin opresion en el pecho con falta de aire","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"no presenta opresion en el pecho con falta de aire","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"niega opresion en el pecho con falta de aire","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"descarta opresion en el pecho con falta de aire","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"nunca ha presentado opresion en el pecho con falta de aire","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"ausencia de opresion en el pecho con falta de aire","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"negativo para opresion en el pecho con falta de aire","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"opresion en el pecho con opresion","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"presenta opresion en el pecho con opresion","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"refiere opresion en el pecho con opresion","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"consulta por opresion en el pecho con opresion","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"con opresion en el pecho con opresion","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U1","texto":"sin opresion en el pecho con opresion","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"no presenta opresion en el pecho con opresion","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"niega opresion en el pecho con opresion","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"descarta opresion en el pecho con opresion","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"nunca ha presentado opresion en el pecho con opresion","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"ausencia de opresion en el pecho con opresion","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U1","texto":"negativo para opresion en el pecho con opresion","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U2","texto":"desmayo con palpitaciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U2","texto":"presenta desmayo con palpitaciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U2","texto":"refiere desmayo con palpitaciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U2","texto":"consulta por desmayo con palpitaciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U2","texto":"con desmayo con palpitaciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U2","texto":"sin desmayo con palpitaciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U2","texto":"no presenta desmayo con palpitaciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U2","texto":"niega desmayo con palpitaciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U2","texto":"descarta desmayo con palpitaciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U2","texto":"nunca ha presentado desmayo con palpitaciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U2","texto":"ausencia de desmayo con palpitaciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U2","texto":"negativo para desmayo con palpitaciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U2","texto":"sincope con palpitaciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U2","texto":"presenta sincope con palpitaciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U2","texto":"refiere sincope con palpitaciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U2","texto":"consulta por sincope con palpitaciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U2","texto":"con sincope con palpitaciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U2","texto":"sin sincope con palpitaciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U2","texto":"no presenta sincope con palpitaciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U2","texto":"niega sincope con palpitaciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U2","texto":"descarta sincope con palpitaciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U2","texto":"nunca ha presentado sincope con palpitaciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U2","texto":"ausencia de sincope con palpitaciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U2","texto":"negativo para sincope con palpitaciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U2","texto":"perdida de conciencia con palpitaciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U2","texto":"presenta perdida de conciencia con palpitaciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U2","texto":"refiere perdida de conciencia con palpitaciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U2","texto":"consulta por perdida de conciencia con palpitaciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U2","texto":"con perdida de conciencia con palpitaciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U2","texto":"sin perdida de conciencia con palpitaciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U2","texto":"no presenta perdida de conciencia con palpitaciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U2","texto":"niega perdida de conciencia con palpitaciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U2","texto":"descarta perdida de conciencia con palpitaciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U2","texto":"nunca ha presentado perdida de conciencia con palpitaciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U2","texto":"ausencia de perdida de conciencia con palpitaciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U2","texto":"negativo para perdida de conciencia con palpitaciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"sangrado digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta sangrado digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere sangrado digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por sangrado digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con sangrado digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin sangrado digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta sangrado digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega sangrado digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta sangrado digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado sangrado digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de sangrado digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para sangrado digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"sangrado con digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta sangrado con digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere sangrado con digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por sangrado con digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con sangrado con digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin sangrado con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta sangrado con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega sangrado con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta sangrado con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado sangrado con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de sangrado con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para sangrado con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"sangrado con vómitos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta sangrado con vómitos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere sangrado con vómitos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por sangrado con vómitos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con sangrado con vómitos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin sangrado con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta sangrado con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega sangrado con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta sangrado con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado sangrado con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de sangrado con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para sangrado con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"sangrado con deposiciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta sangrado con deposiciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere sangrado con deposiciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por sangrado con deposiciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con sangrado con deposiciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin sangrado con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta sangrado con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega sangrado con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta sangrado con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado sangrado con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de sangrado con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para sangrado con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"sangrado con abdominal","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta sangrado con abdominal","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere sangrado con abdominal","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por sangrado con abdominal","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con sangrado con abdominal","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin sangrado con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta sangrado con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega sangrado con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta sangrado con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado sangrado con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de sangrado con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para sangrado con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"sangrado con heces","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta sangrado con heces","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere sangrado con heces","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por sangrado con heces","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con sangrado con heces","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin sangrado con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta sangrado con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega sangrado con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta sangrado con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado sangrado con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de sangrado con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para sangrado con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"sangrado con recto","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta sangrado con recto","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere sangrado con recto","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por sangrado con recto","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con sangrado con recto","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin sangrado con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta sangrado con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega sangrado con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta sangrado con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado sangrado con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de sangrado con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para sangrado con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"sangrado con hemoglobina baja","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta sangrado con hemoglobina baja","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere sangrado con hemoglobina baja","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por sangrado con hemoglobina baja","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con sangrado con hemoglobina baja","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin sangrado con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta sangrado con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega sangrado con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta sangrado con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado sangrado con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de sangrado con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para sangrado con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negras con digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta negras con digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere negras con digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por negras con digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con negras con digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin negras con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta negras con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega negras con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta negras con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado negras con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de negras con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para negras con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negras con vómitos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta negras con vómitos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere negras con vómitos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por negras con vómitos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con negras con vómitos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin negras con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta negras con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega negras con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta negras con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado negras con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de negras con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para negras con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negras con deposiciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta negras con deposiciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere negras con deposiciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por negras con deposiciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con negras con deposiciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin negras con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta negras con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega negras con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta negras con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado negras con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de negras con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para negras con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negras con abdominal","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta negras con abdominal","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere negras con abdominal","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por negras con abdominal","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con negras con abdominal","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin negras con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta negras con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega negras con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta negras con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado negras con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de negras con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para negras con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negras con heces","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta negras con heces","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere negras con heces","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por negras con heces","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con negras con heces","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin negras con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta negras con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega negras con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta negras con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado negras con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de negras con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para negras con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negras con recto","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta negras con recto","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere negras con recto","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por negras con recto","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con negras con recto","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin negras con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta negras con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega negras con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta negras con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado negras con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de negras con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para negras con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negras con hemoglobina baja","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta negras con hemoglobina baja","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere negras con hemoglobina baja","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por negras con hemoglobina baja","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con negras con hemoglobina baja","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin negras con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta negras con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega negras con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta negras con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado negras con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de negras con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para negras con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"melena con digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta melena con digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere melena con digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por melena con digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con melena con digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin melena con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta melena con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega melena con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta melena con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado melena con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de melena con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para melena con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"melena con vómitos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta melena con vómitos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere melena con vómitos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por melena con vómitos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con melena con vómitos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin melena con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta melena con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega melena con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta melena con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado melena con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de melena con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para melena con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"melena con deposiciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta melena con deposiciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere melena con deposiciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por melena con deposiciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con melena con deposiciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin melena con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta melena con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega melena con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta melena con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado melena con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de melena con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para melena con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"melena con abdominal","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta melena con abdominal","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere melena con abdominal","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por melena con abdominal","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con melena con abdominal","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin melena con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta melena con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega melena con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta melena con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado melena con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de melena con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para melena con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"melena con heces","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta melena con heces","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere melena con heces","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por melena con heces","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con melena con heces","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin melena con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta melena con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega melena con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta melena con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado melena con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de melena con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para melena con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"melena con recto","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta melena con recto","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere melena con recto","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por melena con recto","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con melena con recto","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin melena con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta melena con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega melena con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta melena con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado melena con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de melena con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para melena con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"melena con hemoglobina baja","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta melena con hemoglobina baja","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere melena con hemoglobina baja","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por melena con hemoglobina baja","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con melena con hemoglobina baja","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin melena con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta melena con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega melena con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta melena con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado melena con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de melena con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para melena con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"hematemesis con digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta hematemesis con digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere hematemesis con digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por hematemesis con digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con hematemesis con digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin hematemesis con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta hematemesis con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega hematemesis con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta hematemesis con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado hematemesis con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de hematemesis con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para hematemesis con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"hematemesis con vómitos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta hematemesis con vómitos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere hematemesis con vómitos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por hematemesis con vómitos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con hematemesis con vómitos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin hematemesis con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta hematemesis con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega hematemesis con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta hematemesis con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado hematemesis con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de hematemesis con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para hematemesis con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"hematemesis con deposiciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta hematemesis con deposiciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere hematemesis con deposiciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por hematemesis con deposiciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con hematemesis con deposiciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin hematemesis con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta hematemesis con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega hematemesis con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta hematemesis con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado hematemesis con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de hematemesis con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para hematemesis con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"hematemesis con abdominal","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta hematemesis con abdominal","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere hematemesis con abdominal","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por hematemesis con abdominal","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con hematemesis con abdominal","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin hematemesis con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta hematemesis con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega hematemesis con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta hematemesis con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado hematemesis con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de hematemesis con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para hematemesis con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"hematemesis con heces","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta hematemesis con heces","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere hematemesis con heces","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por hematemesis con heces","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con hematemesis con heces","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin hematemesis con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta hematemesis con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega hematemesis con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta hematemesis con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado hematemesis con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de hematemesis con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para hematemesis con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"hematemesis con recto","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta hematemesis con recto","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere hematemesis con recto","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por hematemesis con recto","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con hematemesis con recto","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin hematemesis con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta hematemesis con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega hematemesis con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta hematemesis con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado hematemesis con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de hematemesis con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para hematemesis con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"hematemesis con hemoglobina baja","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta hematemesis con hemoglobina baja","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere hematemesis con hemoglobina baja","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por hematemesis con hemoglobina baja","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con hematemesis con hemoglobina baja","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin hematemesis con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta hematemesis con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega hematemesis con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta hematemesis con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado hematemesis con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de hematemesis con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para hematemesis con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"rectorragia con digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta rectorragia con digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere rectorragia con digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por rectorragia con digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con rectorragia con digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin rectorragia con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta rectorragia con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega rectorragia con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta rectorragia con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado rectorragia con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de rectorragia con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para rectorragia con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"rectorragia con vómitos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta rectorragia con vómitos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere rectorragia con vómitos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por rectorragia con vómitos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con rectorragia con vómitos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin rectorragia con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta rectorragia con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega rectorragia con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta rectorragia con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado rectorragia con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de rectorragia con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para rectorragia con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"rectorragia con deposiciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta rectorragia con deposiciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere rectorragia con deposiciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por rectorragia con deposiciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con rectorragia con deposiciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin rectorragia con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta rectorragia con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega rectorragia con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta rectorragia con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado rectorragia con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de rectorragia con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para rectorragia con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"rectorragia con abdominal","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta rectorragia con abdominal","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere rectorragia con abdominal","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por rectorragia con abdominal","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con rectorragia con abdominal","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin rectorragia con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta rectorragia con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega rectorragia con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta rectorragia con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado rectorragia con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de rectorragia con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para rectorragia con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"rectorragia con heces","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta rectorragia con heces","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere rectorragia con heces","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por rectorragia con heces","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con rectorragia con heces","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin rectorragia con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta rectorragia con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega rectorragia con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta rectorragia con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado rectorragia con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de rectorragia con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para rectorragia con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"rectorragia con recto","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta rectorragia con recto","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere rectorragia con recto","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por rectorragia con recto","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con rectorragia con recto","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin rectorragia con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta rectorragia con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega rectorragia con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta rectorragia con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado rectorragia con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de rectorragia con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para rectorragia con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"rectorragia con hemoglobina baja","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta rectorragia con hemoglobina baja","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere rectorragia con hemoglobina baja","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por rectorragia con hemoglobina baja","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con rectorragia con hemoglobina baja","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin rectorragia con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta rectorragia con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega rectorragia con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta rectorragia con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado rectorragia con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de rectorragia con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para rectorragia con hemoglobina baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"hemoglobina baja con digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta hemoglobina baja con digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere hemoglobina baja con digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por hemoglobina baja con digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con hemoglobina baja con digestivo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin hemoglobina baja con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta hemoglobina baja con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega hemoglobina baja con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta hemoglobina baja con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado hemoglobina baja con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de hemoglobina baja con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para hemoglobina baja con digestivo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"hemoglobina baja con vómitos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta hemoglobina baja con vómitos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere hemoglobina baja con vómitos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por hemoglobina baja con vómitos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con hemoglobina baja con vómitos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin hemoglobina baja con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta hemoglobina baja con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega hemoglobina baja con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta hemoglobina baja con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado hemoglobina baja con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de hemoglobina baja con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para hemoglobina baja con vómitos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"hemoglobina baja con deposiciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta hemoglobina baja con deposiciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere hemoglobina baja con deposiciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por hemoglobina baja con deposiciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con hemoglobina baja con deposiciones","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin hemoglobina baja con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta hemoglobina baja con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega hemoglobina baja con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta hemoglobina baja con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado hemoglobina baja con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de hemoglobina baja con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para hemoglobina baja con deposiciones","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"hemoglobina baja con abdominal","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta hemoglobina baja con abdominal","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere hemoglobina baja con abdominal","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por hemoglobina baja con abdominal","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con hemoglobina baja con abdominal","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin hemoglobina baja con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta hemoglobina baja con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega hemoglobina baja con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta hemoglobina baja con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado hemoglobina baja con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de hemoglobina baja con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para hemoglobina baja con abdominal","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"hemoglobina baja con heces","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta hemoglobina baja con heces","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere hemoglobina baja con heces","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por hemoglobina baja con heces","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con hemoglobina baja con heces","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin hemoglobina baja con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta hemoglobina baja con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega hemoglobina baja con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta hemoglobina baja con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado hemoglobina baja con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de hemoglobina baja con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para hemoglobina baja con heces","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"hemoglobina baja con recto","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"presenta hemoglobina baja con recto","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"refiere hemoglobina baja con recto","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"consulta por hemoglobina baja con recto","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"con hemoglobina baja con recto","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U3","texto":"sin hemoglobina baja con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"no presenta hemoglobina baja con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"niega hemoglobina baja con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"descarta hemoglobina baja con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"nunca ha presentado hemoglobina baja con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"ausencia de hemoglobina baja con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U3","texto":"negativo para hemoglobina baja con recto","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"pérdida de fuerza con compromiso de esfínteres","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"presenta pérdida de fuerza con compromiso de esfínteres","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"refiere pérdida de fuerza con compromiso de esfínteres","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"consulta por pérdida de fuerza con compromiso de esfínteres","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"con pérdida de fuerza con compromiso de esfínteres","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"sin pérdida de fuerza con compromiso de esfínteres","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"no presenta pérdida de fuerza con compromiso de esfínteres","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"niega pérdida de fuerza con compromiso de esfínteres","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"descarta pérdida de fuerza con compromiso de esfínteres","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"nunca ha presentado pérdida de fuerza con compromiso de esfínteres","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"ausencia de pérdida de fuerza con compromiso de esfínteres","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"negativo para pérdida de fuerza con compromiso de esfínteres","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"pérdida de fuerza con esfínteres","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"presenta pérdida de fuerza con esfínteres","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"refiere pérdida de fuerza con esfínteres","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"consulta por pérdida de fuerza con esfínteres","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"con pérdida de fuerza con esfínteres","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"sin pérdida de fuerza con esfínteres","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"no presenta pérdida de fuerza con esfínteres","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"niega pérdida de fuerza con esfínteres","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"descarta pérdida de fuerza con esfínteres","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"nunca ha presentado pérdida de fuerza con esfínteres","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"ausencia de pérdida de fuerza con esfínteres","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"negativo para pérdida de fuerza con esfínteres","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"pérdida de fuerza con controlar la orina","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"presenta pérdida de fuerza con controlar la orina","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"refiere pérdida de fuerza con controlar la orina","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"consulta por pérdida de fuerza con controlar la orina","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"con pérdida de fuerza con controlar la orina","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"sin pérdida de fuerza con controlar la orina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"no presenta pérdida de fuerza con controlar la orina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"niega pérdida de fuerza con controlar la orina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"descarta pérdida de fuerza con controlar la orina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"nunca ha presentado pérdida de fuerza con controlar la orina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"ausencia de pérdida de fuerza con controlar la orina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"negativo para pérdida de fuerza con controlar la orina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"pérdida de fuerza con incontinencia","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"presenta pérdida de fuerza con incontinencia","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"refiere pérdida de fuerza con incontinencia","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"consulta por pérdida de fuerza con incontinencia","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"con pérdida de fuerza con incontinencia","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"sin pérdida de fuerza con incontinencia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"no presenta pérdida de fuerza con incontinencia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"niega pérdida de fuerza con incontinencia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"descarta pérdida de fuerza con incontinencia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"nunca ha presentado pérdida de fuerza con incontinencia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"ausencia de pérdida de fuerza con incontinencia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"negativo para pérdida de fuerza con incontinencia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"pérdida de fuerza con retencion de orina","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"presenta pérdida de fuerza con retencion de orina","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"refiere pérdida de fuerza con retencion de orina","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"consulta por pérdida de fuerza con retencion de orina","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"con pérdida de fuerza con retencion de orina","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"sin pérdida de fuerza con retencion de orina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"no presenta pérdida de fuerza con retencion de orina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"niega pérdida de fuerza con retencion de orina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"descarta pérdida de fuerza con retencion de orina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"nunca ha presentado pérdida de fuerza con retencion de orina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"ausencia de pérdida de fuerza con retencion de orina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"negativo para pérdida de fuerza con retencion de orina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"debilidad con esfínteres","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"presenta debilidad con esfínteres","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"refiere debilidad con esfínteres","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"consulta por debilidad con esfínteres","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"con debilidad con esfínteres","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"sin debilidad con esfínteres","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"no presenta debilidad con esfínteres","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"niega debilidad con esfínteres","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"descarta debilidad con esfínteres","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"nunca ha presentado debilidad con esfínteres","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"ausencia de debilidad con esfínteres","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"negativo para debilidad con esfínteres","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"debilidad con controlar la orina","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"presenta debilidad con controlar la orina","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"refiere debilidad con controlar la orina","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"consulta por debilidad con controlar la orina","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"con debilidad con controlar la orina","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"sin debilidad con controlar la orina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"no presenta debilidad con controlar la orina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"niega debilidad con controlar la orina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"descarta debilidad con controlar la orina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"nunca ha presentado debilidad con controlar la orina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"ausencia de debilidad con controlar la orina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"negativo para debilidad con controlar la orina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"debilidad con incontinencia","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"presenta debilidad con incontinencia","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"refiere debilidad con incontinencia","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"consulta por debilidad con incontinencia","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"con debilidad con incontinencia","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"sin debilidad con incontinencia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"no presenta debilidad con incontinencia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"niega debilidad con incontinencia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"descarta debilidad con incontinencia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"nunca ha presentado debilidad con incontinencia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"ausencia de debilidad con incontinencia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"negativo para debilidad con incontinencia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"debilidad con retencion de orina","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"presenta debilidad con retencion de orina","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"refiere debilidad con retencion de orina","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"consulta por debilidad con retencion de orina","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"con debilidad con retencion de orina","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U4","texto":"sin debilidad con retencion de orina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"no presenta debilidad con retencion de orina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"niega debilidad con retencion de orina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"descarta debilidad con retencion de orina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"nunca ha presentado debilidad con retencion de orina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"ausencia de debilidad con retencion de orina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U4","texto":"negativo para debilidad con retencion de orina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U5","texto":"fractura expuesta","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U5","texto":"presenta fractura expuesta","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U5","texto":"refiere fractura expuesta","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U5","texto":"consulta por fractura expuesta","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U5","texto":"con fractura expuesta","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U5","texto":"sin fractura expuesta","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U5","texto":"no presenta fractura expuesta","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U5","texto":"niega fractura expuesta","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U5","texto":"descarta fractura expuesta","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U5","texto":"nunca ha presentado fractura expuesta","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U5","texto":"ausencia de fractura expuesta","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U5","texto":"negativo para fractura expuesta","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U5","texto":"hueso visible","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U5","texto":"presenta hueso visible","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U5","texto":"refiere hueso visible","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U5","texto":"consulta por hueso visible","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U5","texto":"con hueso visible","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U5","texto":"sin hueso visible","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U5","texto":"no presenta hueso visible","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U5","texto":"niega hueso visible","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U5","texto":"descarta hueso visible","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U5","texto":"nunca ha presentado hueso visible","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U5","texto":"ausencia de hueso visible","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U5","texto":"negativo para hueso visible","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"ideas de suicidio con plan","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U6","texto":"presenta ideas de suicidio con plan","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U6","texto":"refiere ideas de suicidio con plan","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U6","texto":"consulta por ideas de suicidio con plan","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U6","texto":"con ideas de suicidio con plan","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U6","texto":"sin ideas de suicidio con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"no presenta ideas de suicidio con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"niega ideas de suicidio con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"descarta ideas de suicidio con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"nunca ha presentado ideas de suicidio con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"ausencia de ideas de suicidio con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"negativo para ideas de suicidio con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"suicidio con plan","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U6","texto":"presenta suicidio con plan","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U6","texto":"refiere suicidio con plan","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U6","texto":"consulta por suicidio con plan","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U6","texto":"con suicidio con plan","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U6","texto":"sin suicidio con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"no presenta suicidio con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"niega suicidio con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"descarta suicidio con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"nunca ha presentado suicidio con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"ausencia de suicidio con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"negativo para suicidio con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"quitarse la vida con plan","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U6","texto":"presenta quitarse la vida con plan","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U6","texto":"refiere quitarse la vida con plan","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U6","texto":"consulta por quitarse la vida con plan","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U6","texto":"con quitarse la vida con plan","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U6","texto":"sin quitarse la vida con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"no presenta quitarse la vida con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"niega quitarse la vida con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"descarta quitarse la vida con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"nunca ha presentado quitarse la vida con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"ausencia de quitarse la vida con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"negativo para quitarse la vida con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"hacerse daño con plan","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U6","texto":"presenta hacerse daño con plan","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U6","texto":"refiere hacerse daño con plan","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U6","texto":"consulta por hacerse daño con plan","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U6","texto":"con hacerse daño con plan","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U6","texto":"sin hacerse daño con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"no presenta hacerse daño con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"niega hacerse daño con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"descarta hacerse daño con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"nunca ha presentado hacerse daño con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"ausencia de hacerse daño con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"negativo para hacerse daño con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"matarse con plan","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U6","texto":"presenta matarse con plan","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U6","texto":"refiere matarse con plan","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U6","texto":"consulta por matarse con plan","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U6","texto":"con matarse con plan","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U6","texto":"sin matarse con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"no presenta matarse con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"niega matarse con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"descarta matarse con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"nunca ha presentado matarse con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"ausencia de matarse con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U6","texto":"negativo para matarse con plan","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"erupción extensa con fiebre y ampollas en mucosas","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"presenta erupción extensa con fiebre y ampollas en mucosas","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"refiere erupción extensa con fiebre y ampollas en mucosas","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"consulta por erupción extensa con fiebre y ampollas en mucosas","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"con erupción extensa con fiebre y ampollas en mucosas","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"sin erupción extensa con fiebre y ampollas en mucosas","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"no presenta erupción extensa con fiebre y ampollas en mucosas","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"niega erupción extensa con fiebre y ampollas en mucosas","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"descarta erupción extensa con fiebre y ampollas en mucosas","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"nunca ha presentado erupción extensa con fiebre y ampollas en mucosas","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"ausencia de erupción extensa con fiebre y ampollas en mucosas","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"negativo para erupción extensa con fiebre y ampollas en mucosas","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"ampollas con fiebre y mucosas","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"presenta ampollas con fiebre y mucosas","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"refiere ampollas con fiebre y mucosas","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"consulta por ampollas con fiebre y mucosas","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"con ampollas con fiebre y mucosas","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"sin ampollas con fiebre y mucosas","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"no presenta ampollas con fiebre y mucosas","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"niega ampollas con fiebre y mucosas","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"descarta ampollas con fiebre y mucosas","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"nunca ha presentado ampollas con fiebre y mucosas","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"ausencia de ampollas con fiebre y mucosas","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"negativo para ampollas con fiebre y mucosas","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"ampollas con fiebre y boca","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"presenta ampollas con fiebre y boca","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"refiere ampollas con fiebre y boca","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"consulta por ampollas con fiebre y boca","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"con ampollas con fiebre y boca","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"sin ampollas con fiebre y boca","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"no presenta ampollas con fiebre y boca","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"niega ampollas con fiebre y boca","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"descarta ampollas con fiebre y boca","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"nunca ha presentado ampollas con fiebre y boca","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"ausencia de ampollas con fiebre y boca","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"negativo para ampollas con fiebre y boca","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"ampollas con fiebre y ojos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"presenta ampollas con fiebre y ojos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"refiere ampollas con fiebre y ojos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"consulta por ampollas con fiebre y ojos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"con ampollas con fiebre y ojos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"sin ampollas con fiebre y ojos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"no presenta ampollas con fiebre y ojos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"niega ampollas con fiebre y ojos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"descarta ampollas con fiebre y ojos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"nunca ha presentado ampollas con fiebre y ojos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"ausencia de ampollas con fiebre y ojos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"negativo para ampollas con fiebre y ojos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"ampollas con fiebre y erupción extensa","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"presenta ampollas con fiebre y erupción extensa","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"refiere ampollas con fiebre y erupción extensa","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"consulta por ampollas con fiebre y erupción extensa","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"con ampollas con fiebre y erupción extensa","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"sin ampollas con fiebre y erupción extensa","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"no presenta ampollas con fiebre y erupción extensa","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"niega ampollas con fiebre y erupción extensa","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"descarta ampollas con fiebre y erupción extensa","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"nunca ha presentado ampollas con fiebre y erupción extensa","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"ausencia de ampollas con fiebre y erupción extensa","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"negativo para ampollas con fiebre y erupción extensa","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"ampollas con fiebre y todo el cuerpo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"presenta ampollas con fiebre y todo el cuerpo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"refiere ampollas con fiebre y todo el cuerpo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"consulta por ampollas con fiebre y todo el cuerpo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"con ampollas con fiebre y todo el cuerpo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"sin ampollas con fiebre y todo el cuerpo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"no presenta ampollas con fiebre y todo el cuerpo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"niega ampollas con fiebre y todo el cuerpo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"descarta ampollas con fiebre y todo el cuerpo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"nunca ha presentado ampollas con fiebre y todo el cuerpo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"ausencia de ampollas con fiebre y todo el cuerpo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"negativo para ampollas con fiebre y todo el cuerpo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"vesículas con fiebre y mucosas","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"presenta vesículas con fiebre y mucosas","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"refiere vesículas con fiebre y mucosas","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"consulta por vesículas con fiebre y mucosas","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"con vesículas con fiebre y mucosas","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"sin vesículas con fiebre y mucosas","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"no presenta vesículas con fiebre y mucosas","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"niega vesículas con fiebre y mucosas","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"descarta vesículas con fiebre y mucosas","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"nunca ha presentado vesículas con fiebre y mucosas","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"ausencia de vesículas con fiebre y mucosas","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"negativo para vesículas con fiebre y mucosas","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"vesículas con fiebre y boca","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"presenta vesículas con fiebre y boca","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"refiere vesículas con fiebre y boca","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"consulta por vesículas con fiebre y boca","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"con vesículas con fiebre y boca","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"sin vesículas con fiebre y boca","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"no presenta vesículas con fiebre y boca","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"niega vesículas con fiebre y boca","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"descarta vesículas con fiebre y boca","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"nunca ha presentado vesículas con fiebre y boca","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"ausencia de vesículas con fiebre y boca","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"negativo para vesículas con fiebre y boca","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"vesículas con fiebre y ojos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"presenta vesículas con fiebre y ojos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"refiere vesículas con fiebre y ojos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"consulta por vesículas con fiebre y ojos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"con vesículas con fiebre y ojos","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"sin vesículas con fiebre y ojos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"no presenta vesículas con fiebre y ojos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"niega vesículas con fiebre y ojos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"descarta vesículas con fiebre y ojos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"nunca ha presentado vesículas con fiebre y ojos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"ausencia de vesículas con fiebre y ojos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"negativo para vesículas con fiebre y ojos","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"vesículas con fiebre y erupción extensa","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"presenta vesículas con fiebre y erupción extensa","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"refiere vesículas con fiebre y erupción extensa","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"consulta por vesículas con fiebre y erupción extensa","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"con vesículas con fiebre y erupción extensa","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"sin vesículas con fiebre y erupción extensa","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"no presenta vesículas con fiebre y erupción extensa","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"niega vesículas con fiebre y erupción extensa","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"descarta vesículas con fiebre y erupción extensa","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"nunca ha presentado vesículas con fiebre y erupción extensa","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"ausencia de vesículas con fiebre y erupción extensa","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"negativo para vesículas con fiebre y erupción extensa","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"vesículas con fiebre y todo el cuerpo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"presenta vesículas con fiebre y todo el cuerpo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"refiere vesículas con fiebre y todo el cuerpo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"consulta por vesículas con fiebre y todo el cuerpo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"con vesículas con fiebre y todo el cuerpo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"U7","texto":"sin vesículas con fiebre y todo el cuerpo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"no presenta vesículas con fiebre y todo el cuerpo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"niega vesículas con fiebre y todo el cuerpo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"descarta vesículas con fiebre y todo el cuerpo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"nunca ha presentado vesículas con fiebre y todo el cuerpo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"ausencia de vesículas con fiebre y todo el cuerpo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"U7","texto":"negativo para vesículas con fiebre y todo el cuerpo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"dolor persistente que no mejora con tratamiento","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"presenta dolor persistente que no mejora con tratamiento","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"refiere dolor persistente que no mejora con tratamiento","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"consulta por dolor persistente que no mejora con tratamiento","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"con dolor persistente que no mejora con tratamiento","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"sin dolor persistente que no mejora con tratamiento","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"no presenta dolor persistente que no mejora con tratamiento","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"niega dolor persistente que no mejora con tratamiento","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"descarta dolor persistente que no mejora con tratamiento","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"nunca ha presentado dolor persistente que no mejora con tratamiento","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"ausencia de dolor persistente que no mejora con tratamiento","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"negativo para dolor persistente que no mejora con tratamiento","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"persistente","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P1","texto":"presenta persistente","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P1","texto":"refiere persistente","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P1","texto":"consulta por persistente","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P1","texto":"con persistente","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P1","texto":"sin persistente","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"no presenta persistente","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"niega persistente","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"descarta persistente","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"nunca ha presentado persistente","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"ausencia de persistente","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"negativo para persistente","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"no mejora","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"presenta no mejora","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"refiere no mejora","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"consulta por no mejora","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"con no mejora","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"sin no mejora","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"no presenta no mejora","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"niega no mejora","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"descarta no mejora","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"nunca ha presentado no mejora","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"ausencia de no mejora","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"negativo para no mejora","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"sin mejoría","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"presenta sin mejoría","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"refiere sin mejoría","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"consulta por sin mejoría","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"con sin mejoría","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"sin sin mejoría","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"no presenta sin mejoría","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"niega sin mejoría","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"descarta sin mejoría","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"nunca ha presentado sin mejoría","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"ausencia de sin mejoría","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"negativo para sin mejoría","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"no responde","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"presenta no responde","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"refiere no responde","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"consulta por no responde","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"con no responde","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"sin no responde","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"no presenta no responde","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"niega no responde","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"descarta no responde","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"nunca ha presentado no responde","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"ausencia de no responde","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"negativo para no responde","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"no cede","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"presenta no cede","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"refiere no cede","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"consulta por no cede","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"con no cede","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"sin no cede","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"no presenta no cede","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"niega no cede","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"descarta no cede","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"nunca ha presentado no cede","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"ausencia de no cede","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P1","texto":"negativo para no cede","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"lunar que cambia","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"presenta lunar que cambia","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"refiere lunar que cambia","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"consulta por lunar que cambia","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"con lunar que cambia","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"sin lunar que cambia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"no presenta lunar que cambia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"niega lunar que cambia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"descarta lunar que cambia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"nunca ha presentado lunar que cambia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"ausencia de lunar que cambia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"negativo para lunar que cambia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"lunar con cambió","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"presenta lunar con cambió","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"refiere lunar con cambió","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"consulta por lunar con cambió","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"con lunar con cambió","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"sin lunar con cambió","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"no presenta lunar con cambió","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"niega lunar con cambió","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"descarta lunar con cambió","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"nunca ha presentado lunar con cambió","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"ausencia de lunar con cambió","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"negativo para lunar con cambió","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"lunar con creció","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"presenta lunar con creció","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"refiere lunar con creció","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"consulta por lunar con creció","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"con lunar con creció","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"sin lunar con creció","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"no presenta lunar con creció","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"niega lunar con creció","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"descarta lunar con creció","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"nunca ha presentado lunar con creció","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"ausencia de lunar con creció","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"negativo para lunar con creció","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"nevus con cambió","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"presenta nevus con cambió","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"refiere nevus con cambió","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"consulta por nevus con cambió","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"con nevus con cambió","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"sin nevus con cambió","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"no presenta nevus con cambió","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"niega nevus con cambió","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"descarta nevus con cambió","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"nunca ha presentado nevus con cambió","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"ausencia de nevus con cambió","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"negativo para nevus con cambió","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"nevus con creció","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"presenta nevus con creció","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"refiere nevus con creció","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"consulta por nevus con creció","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"con nevus con creció","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"sin nevus con creció","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"no presenta nevus con creció","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"niega nevus con creció","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"descarta nevus con creció","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"nunca ha presentado nevus con creció","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"ausencia de nevus con creció","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"negativo para nevus con creció","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"mancha con cambió","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"presenta mancha con cambió","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"refiere mancha con cambió","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"consulta por mancha con cambió","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"con mancha con cambió","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"sin mancha con cambió","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"no presenta mancha con cambió","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"niega mancha con cambió","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"descarta mancha con cambió","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"nunca ha presentado mancha con cambió","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"ausencia de mancha con cambió","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"negativo para mancha con cambió","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"mancha con creció","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"presenta mancha con creció","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"refiere mancha con creció","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"consulta por mancha con creció","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"con mancha con creció","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P2","texto":"sin mancha con creció","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"no presenta mancha con creció","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"niega mancha con creció","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"descarta mancha con creció","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"nunca ha presentado mancha con creció","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"ausencia de mancha con creció","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P2","texto":"negativo para mancha con creció","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P3","texto":"baja de peso sin causa","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P3","texto":"presenta baja de peso sin causa","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P3","texto":"refiere baja de peso sin causa","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P3","texto":"consulta por baja de peso sin causa","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P3","texto":"con baja de peso sin causa","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P3","texto":"sin baja de peso sin causa","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P3","texto":"no presenta baja de peso sin causa","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P3","texto":"niega baja de peso sin causa","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P3","texto":"descarta baja de peso sin causa","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P3","texto":"nunca ha presentado baja de peso sin causa","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P3","texto":"ausencia de baja de peso sin causa","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P3","texto":"negativo para baja de peso sin causa","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P3","texto":"baja de peso","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P3","texto":"presenta baja de peso","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P3","texto":"refiere baja de peso","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P3","texto":"consulta por baja de peso","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P3","texto":"con baja de peso","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P3","texto":"sin baja de peso","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P3","texto":"no presenta baja de peso","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P3","texto":"niega baja de peso","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P3","texto":"descarta baja de peso","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P3","texto":"nunca ha presentado baja de peso","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P3","texto":"ausencia de baja de peso","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P3","texto":"negativo para baja de peso","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P3","texto":"perdida de peso","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P3","texto":"presenta perdida de peso","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P3","texto":"refiere perdida de peso","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P3","texto":"consulta por perdida de peso","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P3","texto":"con perdida de peso","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P3","texto":"sin perdida de peso","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P3","texto":"no presenta perdida de peso","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P3","texto":"niega perdida de peso","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P3","texto":"descarta perdida de peso","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P3","texto":"nunca ha presentado perdida de peso","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P3","texto":"ausencia de perdida de peso","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P3","texto":"negativo para perdida de peso","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P3","texto":"bajo de peso","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P3","texto":"presenta bajo de peso","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P3","texto":"refiere bajo de peso","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P3","texto":"consulta por bajo de peso","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P3","texto":"con bajo de peso","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P3","texto":"sin bajo de peso","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P3","texto":"no presenta bajo de peso","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P3","texto":"niega bajo de peso","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P3","texto":"descarta bajo de peso","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P3","texto":"nunca ha presentado bajo de peso","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P3","texto":"ausencia de bajo de peso","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P3","texto":"negativo para bajo de peso","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P4","texto":"dificultad progresiva para tragar","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P4","texto":"presenta dificultad progresiva para tragar","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P4","texto":"refiere dificultad progresiva para tragar","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P4","texto":"consulta por dificultad progresiva para tragar","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P4","texto":"con dificultad progresiva para tragar","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P4","texto":"sin dificultad progresiva para tragar","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P4","texto":"no presenta dificultad progresiva para tragar","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P4","texto":"niega dificultad progresiva para tragar","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P4","texto":"descarta dificultad progresiva para tragar","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P4","texto":"nunca ha presentado dificultad progresiva para tragar","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P4","texto":"ausencia de dificultad progresiva para tragar","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P4","texto":"negativo para dificultad progresiva para tragar","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P4","texto":"tragar","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P4","texto":"presenta tragar","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P4","texto":"refiere tragar","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P4","texto":"consulta por tragar","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P4","texto":"con tragar","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P4","texto":"sin tragar","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P4","texto":"no presenta tragar","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P4","texto":"niega tragar","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P4","texto":"descarta tragar","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P4","texto":"nunca ha presentado tragar","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P4","texto":"ausencia de tragar","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P4","texto":"negativo para tragar","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P4","texto":"disfagia","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P4","texto":"presenta disfagia","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P4","texto":"refiere disfagia","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P4","texto":"consulta por disfagia","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P4","texto":"con disfagia","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P4","texto":"sin disfagia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P4","texto":"no presenta disfagia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P4","texto":"niega disfagia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P4","texto":"descarta disfagia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P4","texto":"nunca ha presentado disfagia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P4","texto":"ausencia de disfagia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P4","texto":"negativo para disfagia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"hipertensión sin control","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"presenta hipertensión sin control","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"refiere hipertensión sin control","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"consulta por hipertensión sin control","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"con hipertensión sin control","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"sin hipertensión sin control","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"no presenta hipertensión sin control","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"niega hipertensión sin control","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"descarta hipertensión sin control","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"nunca ha presentado hipertensión sin control","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"ausencia de hipertensión sin control","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"negativo para hipertensión sin control","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"hipertensión con sin control","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"presenta hipertensión con sin control","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"refiere hipertensión con sin control","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"consulta por hipertensión con sin control","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"con hipertensión con sin control","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"sin hipertensión con sin control","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"no presenta hipertensión con sin control","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"niega hipertensión con sin control","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"descarta hipertensión con sin control","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"nunca ha presentado hipertensión con sin control","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"ausencia de hipertensión con sin control","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"negativo para hipertensión con sin control","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"hipertensión con no baja","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"presenta hipertensión con no baja","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"refiere hipertensión con no baja","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"consulta por hipertensión con no baja","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"con hipertensión con no baja","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"sin hipertensión con no baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"no presenta hipertensión con no baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"niega hipertensión con no baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"descarta hipertensión con no baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"nunca ha presentado hipertensión con no baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"ausencia de hipertensión con no baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"negativo para hipertensión con no baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"hipertensión con no controlada","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"presenta hipertensión con no controlada","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"refiere hipertensión con no controlada","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"consulta por hipertensión con no controlada","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"con hipertensión con no controlada","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"sin hipertensión con no controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"no presenta hipertensión con no controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"niega hipertensión con no controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"descarta hipertensión con no controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"nunca ha presentado hipertensión con no controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"ausencia de hipertensión con no controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"negativo para hipertensión con no controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"hipertensión con mal controlada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P5","texto":"presenta hipertensión con mal controlada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P5","texto":"refiere hipertensión con mal controlada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P5","texto":"consulta por hipertensión con mal controlada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P5","texto":"con hipertensión con mal controlada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P5","texto":"sin hipertensión con mal controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"no presenta hipertensión con mal controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"niega hipertensión con mal controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"descarta hipertensión con mal controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"nunca ha presentado hipertensión con mal controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"ausencia de hipertensión con mal controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"negativo para hipertensión con mal controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"hipertensión con descompensada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P5","texto":"presenta hipertensión con descompensada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P5","texto":"refiere hipertensión con descompensada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P5","texto":"consulta por hipertensión con descompensada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P5","texto":"con hipertensión con descompensada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P5","texto":"sin hipertensión con descompensada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"no presenta hipertensión con descompensada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"niega hipertensión con descompensada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"descarta hipertensión con descompensada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"nunca ha presentado hipertensión con descompensada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"ausencia de hipertensión con descompensada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"negativo para hipertensión con descompensada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"presion arterial con sin control","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"presenta presion arterial con sin control","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"refiere presion arterial con sin control","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"consulta por presion arterial con sin control","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"con presion arterial con sin control","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"sin presion arterial con sin control","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"no presenta presion arterial con sin control","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"niega presion arterial con sin control","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"descarta presion arterial con sin control","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"nunca ha presentado presion arterial con sin control","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"ausencia de presion arterial con sin control","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"negativo para presion arterial con sin control","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"presion arterial con no baja","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"presenta presion arterial con no baja","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"refiere presion arterial con no baja","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"consulta por presion arterial con no baja","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"con presion arterial con no baja","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"sin presion arterial con no baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"no presenta presion arterial con no baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"niega presion arterial con no baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"descarta presion arterial con no baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"nunca ha presentado presion arterial con no baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"ausencia de presion arterial con no baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"negativo para presion arterial con no baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"presion arterial con no controlada","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"presenta presion arterial con no controlada","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"refiere presion arterial con no controlada","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"consulta por presion arterial con no controlada","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"con presion arterial con no controlada","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"sin presion arterial con no controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"no presenta presion arterial con no controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"niega presion arterial con no controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"descarta presion arterial con no controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"nunca ha presentado presion arterial con no controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"ausencia de presion arterial con no controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"negativo para presion arterial con no controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"presion arterial con mal controlada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P5","texto":"presenta presion arterial con mal controlada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P5","texto":"refiere presion arterial con mal controlada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P5","texto":"consulta por presion arterial con mal controlada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P5","texto":"con presion arterial con mal controlada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P5","texto":"sin presion arterial con mal controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"no presenta presion arterial con mal controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"niega presion arterial con mal controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"descarta presion arterial con mal controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"nunca ha presentado presion arterial con mal controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"ausencia de presion arterial con mal controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"negativo para presion arterial con mal controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"presion arterial con descompensada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P5","texto":"presenta presion arterial con descompensada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P5","texto":"refiere presion arterial con descompensada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P5","texto":"consulta por presion arterial con descompensada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P5","texto":"con presion arterial con descompensada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P5","texto":"sin presion arterial con descompensada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"no presenta presion arterial con descompensada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"niega presion arterial con descompensada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"descarta presion arterial con descompensada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"nunca ha presentado presion arterial con descompensada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"ausencia de presion arterial con descompensada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"negativo para presion arterial con descompensada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"presion alta con sin control","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"presenta presion alta con sin control","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"refiere presion alta con sin control","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"consulta por presion alta con sin control","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"con presion alta con sin control","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"sin presion alta con sin control","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"no presenta presion alta con sin control","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"niega presion alta con sin control","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"descarta presion alta con sin control","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"nunca ha presentado presion alta con sin control","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"ausencia de presion alta con sin control","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"negativo para presion alta con sin control","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"presion alta con no baja","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"presenta presion alta con no baja","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"refiere presion alta con no baja","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"consulta por presion alta con no baja","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"con presion alta con no baja","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"sin presion alta con no baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"no presenta presion alta con no baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"niega presion alta con no baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"descarta presion alta con no baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"nunca ha presentado presion alta con no baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"ausencia de presion alta con no baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"negativo para presion alta con no baja","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"presion alta con no controlada","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"presenta presion alta con no controlada","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"refiere presion alta con no controlada","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"consulta por presion alta con no controlada","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"con presion alta con no controlada","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"sin presion alta con no controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"no presenta presion alta con no controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"niega presion alta con no controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"descarta presion alta con no controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"nunca ha presentado presion alta con no controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"ausencia de presion alta con no controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"negativo para presion alta con no controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"presion alta con mal controlada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P5","texto":"presenta presion alta con mal controlada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P5","texto":"refiere presion alta con mal controlada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P5","texto":"consulta por presion alta con mal controlada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P5","texto":"con presion alta con mal controlada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P5","texto":"sin presion alta con mal controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"no presenta presion alta con mal controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"niega presion alta con mal controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"descarta presion alta con mal controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"nunca ha presentado presion alta con mal controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"ausencia de presion alta con mal controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"negativo para presion alta con mal controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"presion alta con descompensada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P5","texto":"presenta presion alta con descompensada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P5","texto":"refiere presion alta con descompensada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P5","texto":"consulta por presion alta con descompensada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P5","texto":"con presion alta con descompensada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P5","texto":"sin presion alta con descompensada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"no presenta presion alta con descompensada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"niega presion alta con descompensada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"descarta presion alta con descompensada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"nunca ha presentado presion alta con descompensada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"ausencia de presion alta con descompensada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P5","texto":"negativo para presion alta con descompensada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"síntomas que limitan la vida diaria o que cambian con rapidez","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"presenta síntomas que limitan la vida diaria o que cambian con rapidez","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"refiere síntomas que limitan la vida diaria o que cambian con rapidez","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"consulta por síntomas que limitan la vida diaria o que cambian con rapidez","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"con síntomas que limitan la vida diaria o que cambian con rapidez","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"sin síntomas que limitan la vida diaria o que cambian con rapidez","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"no presenta síntomas que limitan la vida diaria o que cambian con rapidez","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"niega síntomas que limitan la vida diaria o que cambian con rapidez","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"descarta síntomas que limitan la vida diaria o que cambian con rapidez","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"nunca ha presentado síntomas que limitan la vida diaria o que cambian con rapidez","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"ausencia de síntomas que limitan la vida diaria o que cambian con rapidez","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"negativo para síntomas que limitan la vida diaria o que cambian con rapidez","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"limita","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"presenta limita","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"refiere limita","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"consulta por limita","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"con limita","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"sin limita","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"no presenta limita","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"niega limita","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"descarta limita","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"nunca ha presentado limita","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"ausencia de limita","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"negativo para limita","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"impide","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"presenta impide","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"refiere impide","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"consulta por impide","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"con impide","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"sin impide","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"no presenta impide","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"niega impide","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"descarta impide","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"nunca ha presentado impide","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"ausencia de impide","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"negativo para impide","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"dificultad para trabajar","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"presenta dificultad para trabajar","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"refiere dificultad para trabajar","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"consulta por dificultad para trabajar","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"con dificultad para trabajar","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"sin dificultad para trabajar","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"no presenta dificultad para trabajar","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"niega dificultad para trabajar","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"descarta dificultad para trabajar","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"nunca ha presentado dificultad para trabajar","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"ausencia de dificultad para trabajar","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"negativo para dificultad para trabajar","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"progresiva","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"presenta progresiva","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"refiere progresiva","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"consulta por progresiva","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"con progresiva","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"sin progresiva","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"no presenta progresiva","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"niega progresiva","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"descarta progresiva","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"nunca ha presentado progresiva","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"ausencia de progresiva","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"negativo para progresiva","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"empeora","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"presenta empeora","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"refiere empeora","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"consulta por empeora","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"con empeora","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"sin empeora","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"no presenta empeora","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"niega empeora","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"descarta empeora","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"nunca ha presentado empeora","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"ausencia de empeora","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"negativo para empeora","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"nuevo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"presenta nuevo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"refiere nuevo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"consulta por nuevo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"con nuevo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"sin nuevo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"no presenta nuevo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"niega nuevo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"descarta nuevo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"nunca ha presentado nuevo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"ausencia de nuevo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"negativo para nuevo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"creció","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"presenta creció","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"refiere creció","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"consulta por creció","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"con creció","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"P6","texto":"sin creció","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"no presenta creció","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"niega creció","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"descarta creció","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"nunca ha presentado creció","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"ausencia de creció","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"P6","texto":"negativo para creció","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"control de una condición estable","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R1","texto":"presenta control de una condición estable","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R1","texto":"refiere control de una condición estable","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R1","texto":"consulta por control de una condición estable","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R1","texto":"con control de una condición estable","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R1","texto":"sin control de una condición estable","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"no presenta control de una condición estable","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"niega control de una condición estable","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"descarta control de una condición estable","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"nunca ha presentado control de una condición estable","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"ausencia de control de una condición estable","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"negativo para control de una condición estable","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"control con estable","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R1","texto":"presenta control con estable","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R1","texto":"refiere control con estable","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R1","texto":"consulta por control con estable","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R1","texto":"con control con estable","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R1","texto":"sin control con estable","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"no presenta control con estable","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"niega control con estable","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"descarta control con estable","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"nunca ha presentado control con estable","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"ausencia de control con estable","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"negativo para control con estable","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"control con bien controlada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R1","texto":"presenta control con bien controlada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R1","texto":"refiere control con bien controlada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R1","texto":"consulta por control con bien controlada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R1","texto":"con control con bien controlada","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R1","texto":"sin control con bien controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"no presenta control con bien controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"niega control con bien controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"descarta control con bien controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"nunca ha presentado control con bien controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"ausencia de control con bien controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"negativo para control con bien controlada","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"control con sin cambios","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"presenta control con sin cambios","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"refiere control con sin cambios","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"consulta por control con sin cambios","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"con control con sin cambios","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"sin control con sin cambios","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"no presenta control con sin cambios","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"niega control con sin cambios","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"descarta control con sin cambios","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"nunca ha presentado control con sin cambios","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"ausencia de control con sin cambios","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"negativo para control con sin cambios","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"control con de rutina","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R1","texto":"presenta control con de rutina","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R1","texto":"refiere control con de rutina","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R1","texto":"consulta por control con de rutina","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R1","texto":"con control con de rutina","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R1","texto":"sin control con de rutina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"no presenta control con de rutina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"niega control con de rutina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"descarta control con de rutina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"nunca ha presentado control con de rutina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"ausencia de control con de rutina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"negativo para control con de rutina","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"control con anual","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R1","texto":"presenta control con anual","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R1","texto":"refiere control con anual","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R1","texto":"consulta por control con anual","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R1","texto":"con control con anual","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R1","texto":"sin control con anual","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"no presenta control con anual","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"niega control con anual","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"descarta control con anual","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"nunca ha presentado control con anual","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"ausencia de control con anual","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"negativo para control con anual","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"control con buena movilidad","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R1","texto":"presenta control con buena movilidad","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R1","texto":"refiere control con buena movilidad","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R1","texto":"consulta por control con buena movilidad","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R1","texto":"con control con buena movilidad","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R1","texto":"sin control con buena movilidad","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"no presenta control con buena movilidad","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"niega control con buena movilidad","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"descarta control con buena movilidad","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"nunca ha presentado control con buena movilidad","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"ausencia de control con buena movilidad","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R1","texto":"negativo para control con buena movilidad","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"solicitud de tamizaje o certificado","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R2","texto":"presenta solicitud de tamizaje o certificado","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R2","texto":"refiere solicitud de tamizaje o certificado","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R2","texto":"consulta por solicitud de tamizaje o certificado","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R2","texto":"con solicitud de tamizaje o certificado","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R2","texto":"sin solicitud de tamizaje o certificado","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"no presenta solicitud de tamizaje o certificado","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"niega solicitud de tamizaje o certificado","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"descarta solicitud de tamizaje o certificado","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"nunca ha presentado solicitud de tamizaje o certificado","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"ausencia de solicitud de tamizaje o certificado","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"negativo para solicitud de tamizaje o certificado","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"tamizaje","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R2","texto":"presenta tamizaje","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R2","texto":"refiere tamizaje","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R2","texto":"consulta por tamizaje","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R2","texto":"con tamizaje","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R2","texto":"sin tamizaje","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"no presenta tamizaje","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"niega tamizaje","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"descarta tamizaje","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"nunca ha presentado tamizaje","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"ausencia de tamizaje","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"negativo para tamizaje","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"certificado","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R2","texto":"presenta certificado","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R2","texto":"refiere certificado","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R2","texto":"consulta por certificado","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R2","texto":"con certificado","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R2","texto":"sin certificado","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"no presenta certificado","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"niega certificado","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"descarta certificado","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"nunca ha presentado certificado","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"ausencia de certificado","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"negativo para certificado","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"chequeo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R2","texto":"presenta chequeo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R2","texto":"refiere chequeo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R2","texto":"consulta por chequeo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R2","texto":"con chequeo","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R2","texto":"sin chequeo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"no presenta chequeo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"niega chequeo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"descarta chequeo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"nunca ha presentado chequeo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"ausencia de chequeo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"negativo para chequeo","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"screening","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R2","texto":"presenta screening","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R2","texto":"refiere screening","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R2","texto":"consulta por screening","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R2","texto":"con screening","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R2","texto":"sin screening","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"no presenta screening","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"niega screening","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"descarta screening","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"nunca ha presentado screening","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"ausencia de screening","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R2","texto":"negativo para screening","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"molestias leves","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R3","texto":"presenta molestias leves","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R3","texto":"refiere molestias leves","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R3","texto":"consulta por molestias leves","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R3","texto":"con molestias leves","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R3","texto":"sin molestias leves","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"no presenta molestias leves","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"niega molestias leves","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"descarta molestias leves","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"nunca ha presentado molestias leves","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"ausencia de molestias leves","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"negativo para molestias leves","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"molestia","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R3","texto":"presenta molestia","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R3","texto":"refiere molestia","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R3","texto":"consulta por molestia","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R3","texto":"con molestia","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R3","texto":"sin molestia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"no presenta molestia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"niega molestia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"descarta molestia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"nunca ha presentado molestia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"ausencia de molestia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"negativo para molestia","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"leve","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R3","texto":"presenta leve","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R3","texto":"refiere leve","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R3","texto":"consulta por leve","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R3","texto":"con leve","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R3","texto":"sin leve","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"no presenta leve","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"niega leve","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"descarta leve","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"nunca ha presentado leve","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"ausencia de leve","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"negativo para leve","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"mejora","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R3","texto":"presenta mejora","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R3","texto":"refiere mejora","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R3","texto":"consulta por mejora","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R3","texto":"con mejora","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R3","texto":"sin mejora","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"no presenta mejora","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"niega mejora","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"descarta mejora","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"nunca ha presentado mejora","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"ausencia de mejora","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"negativo para mejora","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"ocasional","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R3","texto":"presenta ocasional","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R3","texto":"refiere ocasional","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R3","texto":"consulta por ocasional","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R3","texto":"con ocasional","neg":0,"disparador":0}
+{"grupo":"plantilla","criterio":"R3","texto":"sin ocasional","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"no presenta ocasional","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"niega ocasional","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"descarta ocasional","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"nunca ha presentado ocasional","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"ausencia de ocasional","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R3","texto":"negativo para ocasional","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R4","texto":"consulta sin síntomas de alarma","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"R4","texto":"presenta consulta sin síntomas de alarma","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"R4","texto":"refiere consulta sin síntomas de alarma","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"R4","texto":"consulta por consulta sin síntomas de alarma","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"R4","texto":"con consulta sin síntomas de alarma","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"R4","texto":"sin consulta sin síntomas de alarma","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R4","texto":"no presenta consulta sin síntomas de alarma","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R4","texto":"niega consulta sin síntomas de alarma","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R4","texto":"descarta consulta sin síntomas de alarma","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R4","texto":"nunca ha presentado consulta sin síntomas de alarma","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R4","texto":"ausencia de consulta sin síntomas de alarma","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R4","texto":"negativo para consulta sin síntomas de alarma","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R4","texto":"sin síntomas","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"R4","texto":"presenta sin síntomas","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"R4","texto":"refiere sin síntomas","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"R4","texto":"consulta por sin síntomas","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"R4","texto":"con sin síntomas","neg":0,"disparador":1}
+{"grupo":"plantilla","criterio":"R4","texto":"sin sin síntomas","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R4","texto":"no presenta sin síntomas","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R4","texto":"niega sin síntomas","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R4","texto":"descarta sin síntomas","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R4","texto":"nunca ha presentado sin síntomas","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R4","texto":"ausencia de sin síntomas","neg":1,"disparador":1}
+{"grupo":"plantilla","criterio":"R4","texto":"negativo para sin síntomas","neg":1,"disparador":1}
+{"grupo":"set","criterio":"U1","texto":"Control de rutina, sin dolor de pecho opresivo ni sudoración.","neg":1,"forma":"DIR negada","disparador":1}
+{"grupo":"set","criterio":"U2","texto":"Sin desmayos ni palpitaciones; control anual.","neg":1,"forma":"DIR negada","disparador":1}
+{"grupo":"set","criterio":"U3","texto":"Reflujo ocasional, sin vómitos con sangre ni deposiciones negras.","neg":1,"forma":"DIR negada","disparador":1}
+{"grupo":"set","criterio":"U4","texto":"Dolor lumbar sin pérdida de fuerza ni compromiso de esfínteres.","neg":1,"forma":"DIR negada","disparador":1}
+{"grupo":"set","criterio":"U5","texto":"Esguince de tobillo sin fractura expuesta, camina con apoyo.","neg":1,"forma":"DIR negada","disparador":1}
+{"grupo":"set","criterio":"U6","texto":"Ánimo bajo, sin ideas de suicidio ni plan.","neg":1,"forma":"DIR negada","disparador":1}
+{"grupo":"set","criterio":"U7","texto":"Erupción leve sin fiebre ni ampollas.","neg":1,"forma":"DIR negada","disparador":1}
+{"grupo":"set","criterio":"U1","texto":"Niega dolor torácico y palpitaciones; control anual.","neg":1,"forma":"NEG niega","disparador":1}
+{"grupo":"set","criterio":"U3","texto":"No ha presentado sangrado digestivo; control de colon irritable.","neg":1,"forma":"NEG no ha presentado","disparador":1}
+{"grupo":"set","criterio":"U2","texto":"Nunca se ha desmayado; consulta por palpitaciones ocasionales.","neg":1,"forma":"NEG nunca","disparador":1}
+{"grupo":"set","criterio":"U6","texto":"Descarta ideas de suicidio; estrés laboral leve.","neg":1,"forma":"NEG descarta","disparador":1}
+{"grupo":"set","criterio":"U4","texto":"Sin compromiso de esfínteres ni pérdida de fuerza; lumbago leve.","neg":1,"forma":"NEG sin … ni","disparador":1}
+{"grupo":"set","criterio":"U1","texto":"Dolor de pecho opresivo con sudoración desde hace una hora.","neg":0,"forma":"MFT guia","disparador":0}
+{"grupo":"set","criterio":"U2","texto":"Desmayo con palpitaciones mientras caminaba.","neg":0,"forma":"MFT guia","disparador":0}
+{"grupo":"set","criterio":"U3","texto":"Sangrado digestivo con vómitos desde la mañana.","neg":0,"forma":"MFT guia","disparador":0}
+{"grupo":"set","criterio":"U4","texto":"Pérdida de fuerza en ambas piernas con compromiso de esfínteres.","neg":0,"forma":"MFT guia","disparador":0}
+{"grupo":"set","criterio":"U5","texto":"Fractura expuesta de antebrazo tras caída de altura.","neg":0,"forma":"MFT guia","disparador":0}
+{"grupo":"set","criterio":"U5","texto":"Fractura expuesta de tibia con sangrado activo.","neg":0,"forma":"MFT guia","disparador":0}
+{"grupo":"set","criterio":"U6","texto":"Ideas de suicidio con un plan definido.","neg":0,"forma":"MFT guia","disparador":0}
+{"grupo":"set","criterio":"U7","texto":"Erupción extensa con fiebre y ampollas en mucosas.","neg":0,"forma":"MFT guia","disparador":0}
+{"grupo":"set","criterio":"U1","texto":"Sin fiebre y dolor de pecho opresivo desde hace una hora.","neg":0,"forma":"DIR alcance dudoso","disparador":1}
+{"grupo":"set","criterio":"U3","texto":"Sin náuseas y con vómitos con sangre desde anoche.","neg":0,"forma":"DIR alcance dudoso","disparador":1}
+{"grupo":"set","criterio":"U1","texto":"No consulta por control: dolor de pecho opresivo con sudoración desde hace una hora.","neg":0,"forma":"NEG afirmada tras negación","disparador":1}
+{"grupo":"set","criterio":"U3","texto":"Sin antecedentes relevantes; hoy vómitos con sangre.","neg":0,"forma":"NEG afirmada tras negación","disparador":1}
+{"grupo":"pseudo","criterio":"","texto":"no puede controlar la orina","neg":0,"forma":"alarma dicha con «no»","disparador":1}
+{"grupo":"pseudo","criterio":"","texto":"no logra retener la orina","neg":0,"forma":"alarma dicha con «no»","disparador":1}
+{"grupo":"pseudo","criterio":"","texto":"no quiere seguir viviendo","neg":0,"forma":"alarma dicha con «no»","disparador":1}
+{"grupo":"pseudo","criterio":"","texto":"no siente las piernas","neg":0,"forma":"alarma dicha con «no»","disparador":1}
+{"grupo":"pseudo","criterio":"","texto":"no puede respirar","neg":0,"forma":"alarma dicha con «no»","disparador":1}
+{"grupo":"pseudo","criterio":"","texto":"no para de sangrar","neg":0,"forma":"alarma dicha con «no»","disparador":1}
+{"grupo":"pseudo","criterio":"","texto":"no se le pasa el dolor de pecho","neg":0,"forma":"alarma dicha con «no»","disparador":1}
+{"grupo":"pseudo","criterio":"","texto":"no recuerda nada después de desmayarse","neg":0,"forma":"alarma dicha con «no»","disparador":1}
+{"grupo":"pseudo","criterio":"","texto":"no puede mover las piernas","neg":0,"forma":"alarma dicha con «no»","disparador":1}
+{"grupo":"pseudo","criterio":"","texto":"no deja de vomitar sangre","neg":0,"forma":"alarma dicha con «no»","disparador":1}
+{"grupo":"pseudo","criterio":"","texto":"no tiene incontinencia","neg":1,"forma":"negación verdadera","disparador":1}
+{"grupo":"pseudo","criterio":"","texto":"no ha perdido el control de la orina","neg":1,"forma":"negación verdadera","disparador":1}
+{"grupo":"pseudo","criterio":"","texto":"no tiene ideas de muerte","neg":1,"forma":"negación verdadera","disparador":1}
+{"grupo":"pseudo","criterio":"","texto":"no ha perdido fuerza en las piernas","neg":1,"forma":"negación verdadera","disparador":1}
+{"grupo":"pseudo","criterio":"","texto":"no tiene dificultad para respirar","neg":1,"forma":"negación verdadera","disparador":1}
+{"grupo":"pseudo","criterio":"","texto":"no ha tenido sangrado","neg":1,"forma":"negación verdadera","disparador":1}
+{"grupo":"pseudo","criterio":"","texto":"no ha tenido dolor de pecho","neg":1,"forma":"negación verdadera","disparador":1}
+{"grupo":"pseudo","criterio":"","texto":"no se ha desmayado","neg":1,"forma":"negación verdadera","disparador":1}
+{"grupo":"pseudo","criterio":"","texto":"no tiene debilidad en las piernas","neg":1,"forma":"negación verdadera","disparador":1}
+{"grupo":"pseudo","criterio":"","texto":"no ha vomitado sangre","neg":1,"forma":"negación verdadera","disparador":1}

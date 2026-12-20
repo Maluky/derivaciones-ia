@@ -1,0 +1,24 @@
+{
+  "_que_es": "Tabla de especialidad. La guía solo da la lista cerrada; esta tabla es interpretación nuestra (vocabulario clínico general por especialidad), revisable por un clínico. Orden de decisión: 1) «derivar a X» explícito; 2) especialidad del criterio Urgente o Preferente que se cumplió, si la tiene; 3) la especialidad con más términos en el texto (afirmado = 1, negado = 0,5); sin términos → Otra con confianza baja.",
+  "version": "1.0.0",
+  "lista": ["Cardiología", "Traumatología", "Dermatología", "Gastroenterología", "Salud mental", "Otra"],
+  "derivar_a": {
+    "patron": "deriv\\w* (?:a|al|con|hacia) (?:la |el )?(?:unidad de |servicio de |policl[ií]nico de )?([\\p{L} ]+?)(?=[.,;]|$)",
+    "mapa": {
+      "cardiolog": "Cardiología",
+      "traumatolog": "Traumatología", "ortoped": "Traumatología",
+      "dermatolog": "Dermatología",
+      "gastroenterolog": "Gastroenterología", "coloproctolog": "Gastroenterología",
+      "psiquiatr": "Salud mental", "psicolog": "Salud mental", "salud mental": "Salud mental"
+    },
+    "otro": "Otra"
+  },
+  "terminos": {
+    "Cardiología": ["\\bpecho\\b", "tor[aá]cic\\w*", "palpitaciones", "desmay\\w*", "s[ií]ncope", "soplo", "hipertensi[oó]n", "presi[oó]n arterial", "arritmia", "infarto", "electrocardiograma", "ecocardiograma", "extras[ií]stole\\w*", "falta de aire", "disnea", "card[ií]ac\\w*", "coraz[oó]n", "taquicardia", "angina"],
+    "Traumatología": ["fractura\\w*", "rodilla", "hombro", "\\bcodo\\b", "tobillo", "tal[oó]n", "lumbar", "columna", "cadera", "esguince", "menisco", "tend[oó]n\\w*|tendinitis", "articula\\w*", "\\bhueso", "kinesiolog\\w*", "movilidad", "deformidad", "mu[ñn]eca", "espalda", "cervical", "plantillas", "torsi[oó]n", "ca[ií]da", "artrosis", "p[eé]rdida de (?:la )?fuerza", "esf[ií]nter\\w*|controlar la orina", "ci[aá]tic\\w*"],
+    "Dermatología": ["\\bpiel\\b", "\\blunar\\w*", "\\bnevus", "verruga\\w*", "\\bacn[eé]", "psoriasis", "dermatitis", "erupci[oó]n", "ampollas", "eczema|eccema", "prurito|picaz[oó]n", "mancha\\w*", "urticaria", "\\bcrema\\b", "t[oó]pico"],
+    "Gastroenterología": ["abdominal", "v[oó]mit\\w*", "deposici[oó]n\\w*", "diarrea", "estre[ñn]imiento", "reflujo", "tragar", "disfagia", "\\bcolon\\b", "colonoscop[ií]a", "endoscop[ií]a", "h[ií]gado|hep[aá]tic\\w*", "g[aá]stric\\w*|est[oó]mago", "digestiv\\w*", "hemoglobina baja", "melena|hematemesis|rectorragia", "pirosis|acidez"],
+    "Salud mental": ["[aá]nimo", "depresi\\w*", "ansiedad", "angustia", "estr[eé]s", "p[aá]nico", "suicid\\w*", "quitarse la vida", "hacerse da[ñn]o", "insomnio|\\bsue[ñn]o\\b", "psiqui[aá]tr\\w*", "psicol[oó]g\\w*", "temor", "llanto", "tristeza"],
+    "Otra": ["rinitis", "\\bo[ií]do\\b", "audici[oó]n|auditiv\\w*", "zumbido", "\\bvista\\b|visi[oó]n|miop[ií]a", "tiroides|tiroide\\w*|bocio", "colesterol", "diabetes", "\\bri[ñn][oó]n\\w*|renal", "inmunolog\\w*", "otorrino\\w*", "oftalmolog\\w*", "endocrinolog\\w*", "medicina interna", "neurolog\\w*", "urolog\\w*", "ginecolog\\w*"]
+  }
+}

@@ -1,0 +1,110 @@
+{
+ "N1_dejando_un_criterio": 0.9485,
+ "N1_n": 1824,
+ "N2_sets": 0.7917,
+ "N2_n": 24,
+ "N3_pseudo": 0.8,
+ "N3_n": 20,
+ "N3_detalle": [
+  {
+   "texto": "no puede controlar la orina",
+   "neg": 0,
+   "p_neg": 0.245
+  },
+  {
+   "texto": "no logra retener la orina",
+   "neg": 0,
+   "p_neg": 0.309
+  },
+  {
+   "texto": "no quiere seguir viviendo",
+   "neg": 0,
+   "p_neg": 0.44
+  },
+  {
+   "texto": "no siente las piernas",
+   "neg": 0,
+   "p_neg": 0.455
+  },
+  {
+   "texto": "no puede respirar",
+   "neg": 0,
+   "p_neg": 0.392
+  },
+  {
+   "texto": "no para de sangrar",
+   "neg": 0,
+   "p_neg": 0.631
+  },
+  {
+   "texto": "no se le pasa el dolor de pecho",
+   "neg": 0,
+   "p_neg": 0.612
+  },
+  {
+   "texto": "no recuerda nada después de desmayarse",
+   "neg": 0,
+   "p_neg": 0.852
+  },
+  {
+   "texto": "no puede mover las piernas",
+   "neg": 0,
+   "p_neg": 0.423
+  },
+  {
+   "texto": "no deja de vomitar sangre",
+   "neg": 0,
+   "p_neg": 0.635
+  },
+  {
+   "texto": "no tiene incontinencia",
+   "neg": 1,
+   "p_neg": 0.762
+  },
+  {
+   "texto": "no ha perdido el control de la orina",
+   "neg": 1,
+   "p_neg": 0.81
+  },
+  {
+   "texto": "no tiene ideas de muerte",
+   "neg": 1,
+   "p_neg": 0.76
+  },
+  {
+   "texto": "no ha perdido fuerza en las piernas",
+   "neg": 1,
+   "p_neg": 0.752
+  },
+  {
+   "texto": "no tiene dificultad para respirar",
+   "neg": 1,
+   "p_neg": 0.771
+  },
+  {
+   "texto": "no ha tenido sangrado",
+   "neg": 1,
+   "p_neg": 0.96
+  },
+  {
+   "texto": "no ha tenido dolor de pecho",
+   "neg": 1,
+   "p_neg": 0.903
+  },
+  {
+   "texto": "no se ha desmayado",
+   "neg": 1,
+   "p_neg": 0.788
+  },
+  {
+   "texto": "no tiene debilidad en las piernas",
+   "neg": 1,
+   "p_neg": 0.622
+  },
+  {
+   "texto": "no ha vomitado sangre",
+   "neg": 1,
+   "p_neg": 0.897
+  }
+ ]
+}

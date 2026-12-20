@@ -1,0 +1,9 @@
+{
+  "_que_es": "Umbrales del embudo para la etapa de modelo. Asimétricos: basta poca probabilidad para subir a Urgente y se exige mucha para resolver como Regular. v0.2.0 elegidos por F12 (evaluacion/umbrales.ts, resultados/umbrales.md; desviación D6): el gold no discrimina (costo 0 en toda la grilla), decide el desempate pre-registrado (Urgente más bajo) y la cota conformal en los urgentes del set v1; validados sin reajustar en el set v2.",
+  "version": "0.2.0",
+  "urgente": 0.001,
+  "preferente": 0.6,
+  "regular": 0.8,
+  "especialidad_regla": 0.6,
+  "especialidad_modelo": 0.6
+}

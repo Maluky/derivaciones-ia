@@ -1,0 +1,23 @@
+{
+ "modelo": "unsloth/Qwen4-35B-A3B-GGUF · UD-Q4_K_XL · llama.cpp",
+ "esfuerzo": "xhigh",
+ "tope": 4096,
+ "muestreo": {
+  "temperature": 1.0,
+  "top_k": 20,
+  "top_p": 0.95,
+  "min_p": 0.05
+ },
+ "semilla": 20261401,
+ "paralelo": 4,
+ "prompt_sha256": "7b7e495bd063928c35637e2f9181f4f2aa55b3fb870a8186f08f4f12f8bb021f",
+ "n": 301,
+ "segundos": 684.0,
+ "segundos_por_caso": 2.27,
+ "n_probs": 200,
+ "llamadas": 9632,
+ "fuera_top": 327,
+ "tokens_forzados": 12040,
+ "tokens_razonamiento": 49319,
+ "cortados": 0
+}

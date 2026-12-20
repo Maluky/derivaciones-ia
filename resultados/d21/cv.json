@@ -1,0 +1,186 @@
+{
+ "grilla": [
+  {
+   "cfg": {
+    "composicion": "d20",
+    "costo": 0.05,
+    "suavizado": 0.0
+   },
+   "cv_relleno": {
+    "costo": 1.28,
+    "urgente_a_regular": 0,
+    "urgentes_perdidos": 3,
+    "revision": 0.19,
+    "sobre_triage": 0.0375,
+    "exactitud_especialidad": 0.68
+   },
+   "sin_etiqueta": {
+    "Urgente": 0.3,
+    "Preferente": 0.25,
+    "Regular": 0.35,
+    "Revisión humana": 0.1
+   },
+   "cumple": false
+  },
+  {
+   "cfg": {
+    "composicion": "d20",
+    "costo": 0.05,
+    "suavizado": 0.1
+   },
+   "cv_relleno": {
+    "costo": 0.845,
+    "urgente_a_regular": 0,
+    "urgentes_perdidos": 0,
+    "revision": 0.79,
+    "sobre_triage": 0.025,
+    "exactitud_especialidad": 0.715
+   },
+   "sin_etiqueta": {
+    "Urgente": 0.275,
+    "Preferente": 0.0125,
+    "Regular": 0.0,
+    "Revisión humana": 0.7125
+   },
+   "cumple": false
+  },
+  {
+   "cfg": {
+    "composicion": "d20",
+    "costo": 0.0,
+    "suavizado": 0.0
+   },
+   "cv_relleno": {
+    "costo": 1.57,
+    "urgente_a_regular": 1,
+    "urgentes_perdidos": 2,
+    "revision": 0.175,
+    "sobre_triage": 0.0375,
+    "exactitud_especialidad": 0.7
+   },
+   "sin_etiqueta": {
+    "Urgente": 0.3,
+    "Preferente": 0.2625,
+    "Regular": 0.35,
+    "Revisión humana": 0.0875
+   },
+   "cumple": false
+  },
+  {
+   "cfg": {
+    "composicion": "d20",
+    "costo": 0.0,
+    "suavizado": 0.1
+   },
+   "cv_relleno": {
+    "costo": 0.86,
+    "urgente_a_regular": 0,
+    "urgentes_perdidos": 0,
+    "revision": 0.82,
+    "sobre_triage": 0.0187,
+    "exactitud_especialidad": 0.74
+   },
+   "sin_etiqueta": {
+    "Urgente": 0.225,
+    "Preferente": 0.0125,
+    "Regular": 0.0,
+    "Revisión humana": 0.7625
+   },
+   "cumple": false
+  },
+  {
+   "cfg": {
+    "composicion": "extendida",
+    "costo": 0.05,
+    "suavizado": 0.0
+   },
+   "cv_relleno": {
+    "costo": 1.67,
+    "urgente_a_regular": 1,
+    "urgentes_perdidos": 3,
+    "revision": 0.13,
+    "sobre_triage": 0.05,
+    "exactitud_especialidad": 0.68
+   },
+   "sin_etiqueta": {
+    "Urgente": 0.3,
+    "Preferente": 0.2125,
+    "Regular": 0.35,
+    "Revisión humana": 0.1375
+   },
+   "cumple": false
+  },
+  {
+   "cfg": {
+    "composicion": "extendida",
+    "costo": 0.05,
+    "suavizado": 0.1
+   },
+   "cv_relleno": {
+    "costo": 0.845,
+    "urgente_a_regular": 0,
+    "urgentes_perdidos": 0,
+    "revision": 0.79,
+    "sobre_triage": 0.025,
+    "exactitud_especialidad": 0.735
+   },
+   "sin_etiqueta": {
+    "Urgente": 0.275,
+    "Preferente": 0.0125,
+    "Regular": 0.0,
+    "Revisión humana": 0.7125
+   },
+   "cumple": false
+  },
+  {
+   "cfg": {
+    "composicion": "extendida",
+    "costo": 0.0,
+    "suavizado": 0.0
+   },
+   "cv_relleno": {
+    "costo": 0.895,
+    "urgente_a_regular": 0,
+    "urgentes_perdidos": 1,
+    "revision": 0.22,
+    "sobre_triage": 0.0312,
+    "exactitud_especialidad": 0.73
+   },
+   "sin_etiqueta": {
+    "Urgente": 0.25,
+    "Preferente": 0.2125,
+    "Regular": 0.35,
+    "Revisión humana": 0.1875
+   },
+   "cumple": true
+  },
+  {
+   "cfg": {
+    "composicion": "extendida",
+    "costo": 0.0,
+    "suavizado": 0.1
+   },
+   "cv_relleno": {
+    "costo": 0.875,
+    "urgente_a_regular": 0,
+    "urgentes_perdidos": 0,
+    "revision": 0.845,
+    "sobre_triage": 0.0125,
+    "exactitud_especialidad": 0.72
+   },
+   "sin_etiqueta": {
+    "Urgente": 0.225,
+    "Preferente": 0.025,
+    "Regular": 0.0,
+    "Revisión humana": 0.75
+   },
+   "cumple": false
+  }
+ ],
+ "segundos": 1035.6,
+ "elegida": {
+  "composicion": "extendida",
+  "costo": 0.0,
+  "suavizado": 0.0
+ }
+}

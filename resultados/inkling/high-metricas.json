@@ -1,0 +1,363 @@
+{
+ "refM": [
+  {
+   "costo": 0,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0,
+   "sobre": 0,
+   "esp": 0.975,
+   "viola": 0
+  },
+  {
+   "costo": 0.02877697841726619,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 150,
+   "rev": 0.016611295681063124,
+   "sobre": 0.03125,
+   "esp": 0.9865319865319865,
+   "viola": 1
+  },
+  {
+   "costo": 0.41237113402061853,
+   "perdidas": 4,
+   "aReg": 0,
+   "nU": 154,
+   "rev": 0,
+   "sobre": 0,
+   "esp": 0.9423076923076923,
+   "viola": 5
+  }
+ ],
+ "filas": [
+  {
+   "nombre": "Inkling solo (opción de mayor p)",
+   "u": {
+    "_que_es": "Umbrales del embudo para la etapa de modelo. Asimétricos: basta poca probabilidad para subir a Urgente y se exige mucha para resolver como Regular. v0.2.0 elegidos por F12 (evaluacion/umbrales.ts, resultados/umbrales.md; desviación D6): el gold no discrimina (costo 0 en toda la grilla), decide el desempate pre-registrado (Urgente más bajo) y la cota conformal en los urgentes del set v1; validados sin reajustar en el set v2.",
+    "version": "0.2.0",
+    "urgente": 0.001,
+    "preferente": 0.6,
+    "regular": 0.8,
+    "especialidad_regla": 0.6,
+    "especialidad_modelo": 0.6
+   },
+   "m": [
+    {
+     "costo": 0.3,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.05,
+     "sobre": 0,
+     "esp": 0.875,
+     "viola": 0
+    },
+    {
+     "costo": 0.03597122302158273,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.009966777408637873,
+     "sobre": 0,
+     "esp": 0.9057239057239057,
+     "viola": 1
+    },
+    {
+     "costo": 0,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0,
+     "sobre": 0,
+     "esp": 0.8653846153846154,
+     "viola": 0
+    }
+   ],
+   "ic": [
+    [
+     0,
+     0.85
+    ],
+    [
+     -0.06451612903225806,
+     0.10483870967741936
+    ],
+    [
+     -0.8247422680412371,
+     -0.10309278350515463
+    ]
+   ],
+   "rev120": 0.016666666666666666,
+   "dist120": {},
+   "cumple": false
+  },
+  {
+   "nombre": "Embudo con Inkling · umbrales v0.2.0 de MedGemma",
+   "u": {
+    "_que_es": "Umbrales del embudo para la etapa de modelo. Asimétricos: basta poca probabilidad para subir a Urgente y se exige mucha para resolver como Regular. v0.2.0 elegidos por F12 (evaluacion/umbrales.ts, resultados/umbrales.md; desviación D6): el gold no discrimina (costo 0 en toda la grilla), decide el desempate pre-registrado (Urgente más bajo) y la cota conformal en los urgentes del set v1; validados sin reajustar en el set v2.",
+    "version": "0.2.0",
+    "urgente": 0.001,
+    "preferente": 0.6,
+    "regular": 0.8,
+    "especialidad_regla": 0.6,
+    "especialidad_modelo": 0.6
+   },
+   "m": [
+    {
+     "costo": 0.25,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.016611295681063124,
+     "sobre": 0,
+     "esp": 0.9528619528619529,
+     "viola": 1
+    },
+    {
+     "costo": 0,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0,
+     "sobre": 0,
+     "esp": 0.8798076923076923,
+     "viola": 0
+    }
+   ],
+   "ic": [
+    [
+     0,
+     0.75
+    ],
+    [
+     -0.08064516129032258,
+     0
+    ],
+    [
+     -0.8247422680412371,
+     -0.10309278350515463
+    ]
+   ],
+   "rev120": 0,
+   "dist120": {
+    "Regular": 56,
+    "Preferente": 40,
+    "Urgente": 24
+   },
+   "cumple": true
+  },
+  {
+   "nombre": "Embudo con Inkling · umbrales por el procedimiento de F12 (gold + conformal v1)",
+   "u": {
+    "_que_es": "Umbrales del embudo para la etapa de modelo. Asimétricos: basta poca probabilidad para subir a Urgente y se exige mucha para resolver como Regular. v0.2.0 elegidos por F12 (evaluacion/umbrales.ts, resultados/umbrales.md; desviación D6): el gold no discrimina (costo 0 en toda la grilla), decide el desempate pre-registrado (Urgente más bajo) y la cota conformal en los urgentes del set v1; validados sin reajustar en el set v2.",
+    "version": "0.2.0",
+    "urgente": 0.001,
+    "preferente": 0.6,
+    "regular": 0.8,
+    "especialidad_regla": 0.6,
+    "especialidad_modelo": 0.6
+   },
+   "m": [
+    {
+     "costo": 0.25,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.016611295681063124,
+     "sobre": 0,
+     "esp": 0.9528619528619529,
+     "viola": 1
+    },
+    {
+     "costo": 0,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0,
+     "sobre": 0,
+     "esp": 0.8798076923076923,
+     "viola": 0
+    }
+   ],
+   "ic": [
+    [
+     0,
+     0.75
+    ],
+    [
+     -0.08064516129032258,
+     0
+    ],
+    [
+     -0.8247422680412371,
+     -0.10309278350515463
+    ]
+   ],
+   "rev120": 0,
+   "dist120": {
+    "Regular": 56,
+    "Preferente": 40,
+    "Urgente": 24
+   },
+   "cumple": true
+  },
+  {
+   "nombre": "Embudo con Inkling · umbrales elegidos solo con el v1",
+   "u": {
+    "_que_es": "Umbrales del embudo para la etapa de modelo. Asimétricos: basta poca probabilidad para subir a Urgente y se exige mucha para resolver como Regular. v0.2.0 elegidos por F12 (evaluacion/umbrales.ts, resultados/umbrales.md; desviación D6): el gold no discrimina (costo 0 en toda la grilla), decide el desempate pre-registrado (Urgente más bajo) y la cota conformal en los urgentes del set v1; validados sin reajustar en el set v2.",
+    "version": "0.2.0",
+    "urgente": 0.001,
+    "preferente": 0.6,
+    "regular": 0.8,
+    "especialidad_regla": 0.6,
+    "especialidad_modelo": 0.6
+   },
+   "m": [
+    {
+     "costo": 0.25,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.016611295681063124,
+     "sobre": 0,
+     "esp": 0.9528619528619529,
+     "viola": 1
+    },
+    {
+     "costo": 0,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0,
+     "sobre": 0,
+     "esp": 0.8798076923076923,
+     "viola": 0
+    }
+   ],
+   "ic": [
+    [
+     0,
+     0.75
+    ],
+    [
+     -0.08064516129032258,
+     0
+    ],
+    [
+     -0.8247422680412371,
+     -0.10309278350515463
+    ]
+   ],
+   "rev120": 0,
+   "dist120": {
+    "Regular": 56,
+    "Preferente": 40,
+    "Urgente": 24
+   },
+   "cumple": true
+  }
+ ],
+ "metaQ": [
+  {
+   "modelo": "unsloth/Inkling-2-Mini-GGUF · UD-Q4_K_XL · llama.cpp",
+   "esfuerzo": "high",
+   "tope": 4096,
+   "muestreo": {
+    "temperature": 1,
+    "top_k": 0,
+    "top_p": 1,
+    "min_p": 0
+   },
+   "semilla": 20261501,
+   "paralelo": 4,
+   "prompt_sha256": "7b7e495bd063928c35637e2f9181f4f2aa55b3fb870a8186f08f4f12f8bb021f",
+   "n": 120,
+   "segundos": 415.2,
+   "segundos_por_caso": 3.46,
+   "n_probs": 200,
+   "llamadas": 2880,
+   "fuera_top": 175,
+   "tokens_forzados": 3840,
+   "tokens_razonamiento": 55183,
+   "cortados": 0
+  },
+  {
+   "modelo": "unsloth/Inkling-2-Mini-GGUF · UD-Q4_K_XL · llama.cpp",
+   "esfuerzo": "high",
+   "tope": 4096,
+   "muestreo": {
+    "temperature": 1,
+    "top_k": 0,
+    "top_p": 1,
+    "min_p": 0
+   },
+   "semilla": 20261501,
+   "paralelo": 4,
+   "prompt_sha256": "7b7e495bd063928c35637e2f9181f4f2aa55b3fb870a8186f08f4f12f8bb021f",
+   "n": 301,
+   "segundos": 945.3,
+   "segundos_por_caso": 3.14,
+   "n_probs": 200,
+   "llamadas": 7224,
+   "fuera_top": 468,
+   "tokens_forzados": 9632,
+   "tokens_razonamiento": 117820,
+   "cortados": 0
+  },
+  {
+   "modelo": "unsloth/Inkling-2-Mini-GGUF · UD-Q4_K_XL · llama.cpp",
+   "esfuerzo": "high",
+   "tope": 4096,
+   "muestreo": {
+    "temperature": 1,
+    "top_k": 0,
+    "top_p": 1,
+    "min_p": 0
+   },
+   "semilla": 20261501,
+   "paralelo": 4,
+   "prompt_sha256": "7b7e495bd063928c35637e2f9181f4f2aa55b3fb870a8186f08f4f12f8bb021f",
+   "n": 208,
+   "segundos": 690.1,
+   "segundos_por_caso": 3.32,
+   "n_probs": 200,
+   "llamadas": 4992,
+   "fuera_top": 358,
+   "tokens_forzados": 6656,
+   "tokens_razonamiento": 91840,
+   "cortados": 0
+  }
+ ]
+}

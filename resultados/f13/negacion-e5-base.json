@@ -1,0 +1,43 @@
+{
+ "alias": "e5-base",
+ "N1_dejando_criterio_afuera": {
+  "n": 1824,
+  "exactitud": 0.9737,
+  "negadas_bien": 0.9981,
+  "afirmadas_bien": 0.9395
+ },
+ "N2_sets": {
+  "sonda": {
+   "n": 24,
+   "exactitud": 0.8333,
+   "negadas_bien": 0.8333,
+   "afirmadas_bien": 0.8333
+  },
+  "disparador": {
+   "n": 24,
+   "exactitud": 0.8333,
+   "negadas_bien": 1.0,
+   "afirmadas_bien": 0.6667
+  }
+ },
+ "N3_pseudo": {
+  "sonda": {
+   "n": 20,
+   "exactitud": 0.55,
+   "negadas_bien": 1.0,
+   "afirmadas_bien": 0.1
+  },
+  "disparador": {
+   "n": 20,
+   "exactitud": 0.5,
+   "negadas_bien": 1.0,
+   "afirmadas_bien": 0.0
+  }
+ },
+ "N4": {
+  "chunks_crudos": 4362,
+  "ignorados_por_negacion": 375,
+  "chunks_vivos": 3987
+ },
+ "segundos": 6.4
+}

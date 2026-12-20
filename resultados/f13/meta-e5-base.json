@@ -1,0 +1,9 @@
+{
+ "alias": "e5-base",
+ "modelo": "intfloat/multilingual-e5-base",
+ "dispositivo": "cuda",
+ "prototipos": 152,
+ "chunks_unicos": 3862,
+ "parametros_M": 278.0,
+ "segundos": 4.3
+}

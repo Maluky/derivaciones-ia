@@ -1,0 +1,9 @@
+{
+ "alias": "potion",
+ "modelo": "minishlab/potion-multilingual-128M",
+ "dispositivo": "cuda",
+ "prototipos": 152,
+ "chunks_unicos": 3862,
+ "parametros_M": 128.1,
+ "segundos": 1.6
+}

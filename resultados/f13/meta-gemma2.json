@@ -1,0 +1,9 @@
+{
+ "alias": "gemma2",
+ "modelo": "google/embeddinggemma-2",
+ "dispositivo": "cpu",
+ "prototipos": 152,
+ "chunks_unicos": 3862,
+ "parametros_M": 744.4,
+ "segundos": 26.9
+}

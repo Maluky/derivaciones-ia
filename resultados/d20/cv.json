@@ -1,0 +1,111 @@
+{
+ "cv": {
+  "d19-xgboost": {
+   "normal": {
+    "costo": 1.55,
+    "urgente_a_regular": 1,
+    "urgentes_perdidos": 3,
+    "revision": 0.195,
+    "exactitud_especialidad": 0.505
+   },
+   "relleno": {
+    "costo": 2.25,
+    "urgente_a_regular": 2,
+    "urgentes_perdidos": 3,
+    "revision": 0.135,
+    "exactitud_especialidad": 0.5
+   }
+  },
+  "o2-logistica": {
+   "normal": {
+    "costo": 1.295,
+    "urgente_a_regular": 1,
+    "urgentes_perdidos": 2,
+    "revision": 0.305,
+    "exactitud_especialidad": 0.525
+   },
+   "relleno": {
+    "costo": 1.295,
+    "urgente_a_regular": 1,
+    "urgentes_perdidos": 2,
+    "revision": 0.305,
+    "exactitud_especialidad": 0.525
+   }
+  },
+  "o2o3-rf": {
+   "normal": {
+    "costo": 0.805,
+    "urgente_a_regular": 0,
+    "urgentes_perdidos": 0,
+    "revision": 0.635,
+    "exactitud_especialidad": 0.635
+   },
+   "relleno": {
+    "costo": 0.805,
+    "urgente_a_regular": 0,
+    "urgentes_perdidos": 0,
+    "revision": 0.635,
+    "exactitud_especialidad": 0.635
+   }
+  },
+  "o2o3-xgboost": {
+   "normal": {
+    "costo": 0.83,
+    "urgente_a_regular": 0,
+    "urgentes_perdidos": 0,
+    "revision": 0.725,
+    "exactitud_especialidad": 0.58
+   },
+   "relleno": {
+    "costo": 0.83,
+    "urgente_a_regular": 0,
+    "urgentes_perdidos": 0,
+    "revision": 0.725,
+    "exactitud_especialidad": 0.58
+   }
+  },
+  "red-atencion": {
+   "normal": {
+    "costo": 1.16,
+    "urgente_a_regular": 0,
+    "urgentes_perdidos": 1,
+    "revision": 0.225,
+    "exactitud_especialidad": 0.69
+   },
+   "relleno": {
+    "costo": 1.28,
+    "urgente_a_regular": 0,
+    "urgentes_perdidos": 3,
+    "revision": 0.19,
+    "exactitud_especialidad": 0.68
+   }
+  }
+ },
+ "elegido_urgencia": "o2o3-rf",
+ "mejor_arbol": "o2o3-rf",
+ "elegido_especialidad": "red-atencion",
+ "proporciones_entrenamiento": [
+  0.2,
+  0.35,
+  0.45
+ ],
+ "proporciones_o1": {
+  "d19-xgboost": [
+   0.3196,
+   0.333,
+   0.3474
+  ],
+  "o2o3-rf": [
+   0.4441,
+   0.3635,
+   0.1924
+  ],
+  "red-atencion": [
+   0.3208,
+   0.2966,
+   0.3827
+  ]
+ },
+ "segundos": 159.5,
+ "vram_gb": 0.95
+}

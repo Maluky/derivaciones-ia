@@ -1,0 +1,653 @@
+{
+ "oraciones_clinicas": 49,
+ "cubiertas_por_la_guia": 39,
+ "vinculos": [
+  {
+   "id": "DER-001",
+   "gemela": "DER-057",
+   "tipo": "exacta",
+   "clinica": "Sin dolor de pecho ni falta de aire; control de rutina por antecedente familiar."
+  },
+  {
+   "id": "DER-002",
+   "gemela": "DER-018",
+   "tipo": "exacta",
+   "clinica": "Evaluación de rinitis alérgica estacional; derivar a inmunología."
+  },
+  {
+   "id": "DER-003",
+   "gemela": "DER-028",
+   "tipo": "exacta",
+   "clinica": "Estrés laboral leve; consulta por técnicas de manejo, sin ideas de hacerse daño."
+  },
+  {
+   "id": "DER-005",
+   "gemela": "DER-038",
+   "tipo": "exacta",
+   "clinica": "Mareos con zumbido en el oído izquierdo y pérdida progresiva de la audición; derivar a otorrinolaringología."
+  },
+  {
+   "id": "DER-008",
+   "gemela": "DER-059",
+   "tipo": "exacta",
+   "clinica": "Control anual de paciente con hipertensión bien controlada, sin dolor torácico ni palpitaciones."
+  },
+  {
+   "id": "DER-009",
+   "gemela": "DER-014",
+   "tipo": "exacta",
+   "clinica": "Verrugas en las manos, sin dolor ni sangrado."
+  },
+  {
+   "id": "DER-010",
+   "gemela": "DER-050",
+   "tipo": "exacta",
+   "clinica": "Refiere ideas de quitarse la vida con un plan definido para esta semana."
+  },
+  {
+   "id": "DER-011",
+   "gemela": "DER-057",
+   "tipo": "exacta",
+   "clinica": "Sin dolor de pecho ni falta de aire; control de rutina por antecedente familiar."
+  },
+  {
+   "id": "DER-012",
+   "gemela": "DER-021",
+   "tipo": "exacta",
+   "clinica": "Control de depresión estable con tratamiento, sin cambios recientes."
+  },
+  {
+   "id": "DER-013",
+   "gemela": "DER-106",
+   "tipo": "exacta",
+   "clinica": "Solicita certificado de aptitud para actividad física, sin síntomas."
+  },
+  {
+   "id": "DER-016",
+   "gemela": "DER-065",
+   "tipo": "variante",
+   "clinica": "Dolor de hombro persistente que limita el trabajo, sin mejoría tras ocho semanas de kinesiología."
+  },
+  {
+   "id": "DER-017",
+   "gemela": "DER-021",
+   "tipo": "exacta",
+   "clinica": "Control de depresión estable con tratamiento, sin cambios recientes."
+  },
+  {
+   "id": "DER-019",
+   "gemela": "DER-033",
+   "tipo": "exacta",
+   "clinica": "Control de dermatitis atópica estable con crema, sin brotes recientes."
+  },
+  {
+   "id": "DER-020",
+   "gemela": "DER-036",
+   "tipo": "exacta",
+   "clinica": "Bocio que creció en los últimos meses con dificultad leve para tragar; derivar a endocrinología."
+  },
+  {
+   "id": "DER-022",
+   "gemela": "DER-047",
+   "tipo": "exacta",
+   "clinica": "Acné leve; quiere evaluar tratamiento."
+  },
+  {
+   "id": "DER-023",
+   "gemela": "DER-060",
+   "tipo": "exacta",
+   "clinica": "Erupción extensa con fiebre alta y ampollas en la boca que empeora desde hace un día."
+  },
+  {
+   "id": "DER-025",
+   "gemela": "DER-117",
+   "tipo": "exacta",
+   "clinica": "Control de colon irritable estable, sin sangrado."
+  },
+  {
+   "id": "DER-026",
+   "gemela": "DER-082",
+   "tipo": "variante",
+   "clinica": "Desmayo súbito esta mañana con palpitaciones intensas; antecedente de infarto hace dos años."
+  },
+  {
+   "id": "DER-029",
+   "gemela": "DER-117",
+   "tipo": "exacta",
+   "clinica": "Control de colon irritable estable, sin sangrado."
+  },
+  {
+   "id": "DER-030",
+   "gemela": "DER-103",
+   "tipo": "variante",
+   "clinica": "Ánimo bajo y poco sueño desde hace tres meses, sin ideas de hacerse daño, con dificultad para trabajar."
+  },
+  {
+   "id": "DER-031",
+   "gemela": "DER-085",
+   "tipo": "exacta",
+   "clinica": "Crisis de angustia cada semana con temor a salir de casa."
+  },
+  {
+   "id": "DER-032",
+   "gemela": "DER-028",
+   "tipo": "exacta",
+   "clinica": "Estrés laboral leve; consulta por técnicas de manejo, sin ideas de hacerse daño."
+  },
+  {
+   "id": "DER-034",
+   "gemela": "DER-006",
+   "tipo": "exacta",
+   "clinica": "Vómitos con sangre y dolor abdominal intenso desde anoche."
+  },
+  {
+   "id": "DER-035",
+   "gemela": "DER-015",
+   "tipo": "exacta",
+   "clinica": "Fractura expuesta de tibia tras una caída, con sangrado y deformidad visible."
+  },
+  {
+   "id": "DER-037",
+   "gemela": "DER-024",
+   "tipo": "variante",
+   "clinica": "Dolor de rodilla izquierda con bloqueo al caminar desde hace un mes tras una torsión; la resonancia sugiere lesión de menisco."
+  },
+  {
+   "id": "DER-039",
+   "gemela": "DER-027",
+   "tipo": "variante",
+   "clinica": "Deposiciones negras y mareos desde hace tres días; examen reciente con hemoglobina baja."
+  },
+  {
+   "id": "DER-041",
+   "gemela": "DER-004",
+   "tipo": "variante",
+   "clinica": "Control posoperatorio de rodilla a los ocho meses, sin dolor y con buena movilidad."
+  },
+  {
+   "id": "DER-043",
+   "gemela": "DER-082",
+   "tipo": "variante",
+   "clinica": "Desmayo súbito esta mañana con palpitaciones intensas; antecedente de infarto hace dos años."
+  },
+  {
+   "id": "DER-044",
+   "gemela": "DER-113",
+   "tipo": "exacta",
+   "clinica": "Solicita colonoscopía de tamizaje a los 50 años, sin síntomas."
+  },
+  {
+   "id": "DER-045",
+   "gemela": "DER-114",
+   "tipo": "exacta",
+   "clinica": "Consulta por miopía y control de la vista; derivar a oftalmología."
+  },
+  {
+   "id": "DER-048",
+   "gemela": "DER-100",
+   "tipo": "variante",
+   "clinica": "Control por palpitaciones frecuentes desde hace cuatro semanas, sin desmayos; electrocardiograma con extrasístoles."
+  },
+  {
+   "id": "DER-049",
+   "gemela": "DER-096",
+   "tipo": "variante",
+   "clinica": "Dolor lumbar con irradiación a la pierna hace seis semanas, sin pérdida de fuerza."
+  },
+  {
+   "id": "DER-051",
+   "gemela": "DER-087",
+   "tipo": "variante",
+   "clinica": "Dolor abdominal recurrente y baja de peso de 4 kg en tres meses, sin sangrado."
+  },
+  {
+   "id": "DER-053",
+   "gemela": "DER-007",
+   "tipo": "exacta",
+   "clinica": "Dificultad progresiva para tragar alimentos sólidos desde hace seis semanas."
+  },
+  {
+   "id": "DER-054",
+   "gemela": "DER-087",
+   "tipo": "exacta",
+   "clinica": "Dolor abdominal recurrente y baja de peso de 4 kg en dos meses, sin sangrado."
+  },
+  {
+   "id": "DER-055",
+   "gemela": "DER-096",
+   "tipo": "variante",
+   "clinica": "Dolor lumbar con irradiación a la pierna hace seis semanas, sin pérdida de fuerza."
+  },
+  {
+   "id": "DER-056",
+   "gemela": "DER-036",
+   "tipo": "exacta",
+   "clinica": "Bocio que creció en los últimos meses con dificultad leve para tragar; derivar a endocrinología."
+  },
+  {
+   "id": "DER-061",
+   "gemela": "DER-109",
+   "tipo": "exacta",
+   "clinica": "Lunar que cambió de color y de bordes en los últimos meses, sin sangrado."
+  },
+  {
+   "id": "DER-062",
+   "gemela": "DER-081",
+   "tipo": "exacta",
+   "clinica": "Molestia leve de codo por trabajo con computador, mejora con reposo."
+  },
+  {
+   "id": "DER-063",
+   "gemela": "DER-059",
+   "tipo": "exacta",
+   "clinica": "Control anual de paciente con hipertensión bien controlada, sin dolor torácico ni palpitaciones."
+  },
+  {
+   "id": "DER-064",
+   "gemela": "DER-106",
+   "tipo": "exacta",
+   "clinica": "Solicita certificado de aptitud para actividad física, sin síntomas."
+  },
+  {
+   "id": "DER-066",
+   "gemela": "DER-085",
+   "tipo": "exacta",
+   "clinica": "Crisis de angustia cada semana con temor a salir de casa."
+  },
+  {
+   "id": "DER-067",
+   "gemela": "DER-119",
+   "tipo": "exacta",
+   "clinica": "Esguince de tobillo hace dos semanas, sin deformidad, camina con apoyo y mejora."
+  },
+  {
+   "id": "DER-068",
+   "gemela": "DER-027",
+   "tipo": "variante",
+   "clinica": "Deposiciones negras y mareos desde hace tres días; examen reciente con hemoglobina baja."
+  },
+  {
+   "id": "DER-069",
+   "gemela": "DER-015",
+   "tipo": "exacta",
+   "clinica": "Fractura expuesta de tibia tras una caída, con sangrado y deformidad visible."
+  },
+  {
+   "id": "DER-070",
+   "gemela": "DER-040",
+   "tipo": "exacta",
+   "clinica": "Paciente con dolor torácico opresivo en reposo desde hace 2 horas, con sudoración y náuseas."
+  },
+  {
+   "id": "DER-071",
+   "gemela": "DER-103",
+   "tipo": "variante",
+   "clinica": "Ánimo bajo y poco sueño desde hace tres meses, sin ideas de hacerse daño, con dificultad para trabajar."
+  },
+  {
+   "id": "DER-072",
+   "gemela": "DER-033",
+   "tipo": "exacta",
+   "clinica": "Control de dermatitis atópica estable con crema, sin brotes recientes."
+  },
+  {
+   "id": "DER-073",
+   "gemela": "DER-018",
+   "tipo": "exacta",
+   "clinica": "Evaluación de rinitis alérgica estacional; derivar a inmunología."
+  },
+  {
+   "id": "DER-075",
+   "gemela": "DER-119",
+   "tipo": "exacta",
+   "clinica": "Esguince de tobillo hace dos semanas, sin deformidad, camina con apoyo y mejora."
+  },
+  {
+   "id": "DER-076",
+   "gemela": "DER-024",
+   "tipo": "variante",
+   "clinica": "Dolor de rodilla izquierda con bloqueo al caminar desde hace un mes tras una torsión; la resonancia sugiere lesión de menisco."
+  },
+  {
+   "id": "DER-077",
+   "gemela": "DER-040",
+   "tipo": "exacta",
+   "clinica": "Paciente con dolor torácico opresivo en reposo desde hace 2 horas, con sudoración y náuseas."
+  },
+  {
+   "id": "DER-078",
+   "gemela": "DER-046",
+   "tipo": "exacta",
+   "clinica": "Soplo cardíaco nuevo en el control, sin síntomas; ecocardiograma solicitado."
+  },
+  {
+   "id": "DER-079",
+   "gemela": "DER-038",
+   "tipo": "exacta",
+   "clinica": "Mareos con zumbido en el oído izquierdo y pérdida progresiva de la audición; derivar a otorrinolaringología."
+  },
+  {
+   "id": "DER-080",
+   "gemela": "DER-113",
+   "tipo": "exacta",
+   "clinica": "Solicita colonoscopía de tamizaje a los 50 años, sin síntomas."
+  },
+  {
+   "id": "DER-083",
+   "gemela": "DER-004",
+   "tipo": "variante",
+   "clinica": "Control posoperatorio de rodilla a los ocho meses, sin dolor y con buena movilidad."
+  },
+  {
+   "id": "DER-084",
+   "gemela": "DER-089",
+   "tipo": "exacta",
+   "clinica": "Dolor lumbar con pérdida de fuerza en ambas piernas y dificultad para controlar la orina desde ayer."
+  },
+  {
+   "id": "DER-086",
+   "gemela": "DER-006",
+   "tipo": "exacta",
+   "clinica": "Vómitos con sangre y dolor abdominal intenso desde anoche."
+  },
+  {
+   "id": "DER-088",
+   "gemela": "DER-042",
+   "tipo": "exacta",
+   "clinica": "Psoriasis extensa que no responde al tratamiento tópico y afecta las manos y el trabajo."
+  },
+  {
+   "id": "DER-090",
+   "gemela": "DER-109",
+   "tipo": "exacta",
+   "clinica": "Lunar que cambió de color y de bordes en los últimos meses, sin sangrado."
+  },
+  {
+   "id": "DER-091",
+   "gemela": "DER-046",
+   "tipo": "exacta",
+   "clinica": "Soplo cardíaco nuevo en el control, sin síntomas; ecocardiograma solicitado."
+  },
+  {
+   "id": "DER-092",
+   "gemela": "DER-120",
+   "tipo": "exacta",
+   "clinica": "Hipertensión que no baja con dos fármacos, con cifras de 170/100 en los últimos controles."
+  },
+  {
+   "id": "DER-093",
+   "gemela": "DER-074",
+   "tipo": "exacta",
+   "clinica": "Dolor de talón al caminar desde hace meses, sin otros síntomas; evaluar plantillas."
+  },
+  {
+   "id": "DER-094",
+   "gemela": "DER-014",
+   "tipo": "exacta",
+   "clinica": "Verrugas en las manos, sin dolor ni sangrado."
+  },
+  {
+   "id": "DER-095",
+   "gemela": "DER-050",
+   "tipo": "exacta",
+   "clinica": "Refiere ideas de quitarse la vida con un plan definido para esta semana."
+  },
+  {
+   "id": "DER-097",
+   "gemela": "DER-081",
+   "tipo": "exacta",
+   "clinica": "Molestia leve de codo por trabajo con computador, mejora con reposo."
+  },
+  {
+   "id": "DER-098",
+   "gemela": "DER-089",
+   "tipo": "exacta",
+   "clinica": "Dolor lumbar con pérdida de fuerza en ambas piernas y dificultad para controlar la orina desde ayer."
+  },
+  {
+   "id": "DER-099",
+   "gemela": "DER-058",
+   "tipo": "exacta",
+   "clinica": "Reflujo ocasional que mejora con la dieta, sin vómitos ni baja de peso."
+  },
+  {
+   "id": "DER-101",
+   "gemela": "DER-074",
+   "tipo": "exacta",
+   "clinica": "Dolor de talón al caminar desde hace meses, sin otros síntomas; evaluar plantillas."
+  },
+  {
+   "id": "DER-102",
+   "gemela": "DER-052",
+   "tipo": "exacta",
+   "clinica": "Control anual de colesterol elevado, sin síntomas; derivar a medicina interna."
+  },
+  {
+   "id": "DER-104",
+   "gemela": "DER-042",
+   "tipo": "exacta",
+   "clinica": "Psoriasis extensa que no responde al tratamiento tópico y afecta las manos y el trabajo."
+  },
+  {
+   "id": "DER-105",
+   "gemela": "DER-120",
+   "tipo": "exacta",
+   "clinica": "Hipertensión que no baja con dos fármacos, con cifras de 170/100 en los últimos controles."
+  },
+  {
+   "id": "DER-107",
+   "gemela": "DER-065",
+   "tipo": "variante",
+   "clinica": "Dolor de hombro persistente que limita el trabajo, sin mejoría tras ocho semanas de kinesiología."
+  },
+  {
+   "id": "DER-108",
+   "gemela": "DER-047",
+   "tipo": "exacta",
+   "clinica": "Acné leve; quiere evaluar tratamiento."
+  },
+  {
+   "id": "DER-110",
+   "gemela": "DER-007",
+   "tipo": "exacta",
+   "clinica": "Dificultad progresiva para tragar alimentos sólidos desde hace seis semanas."
+  },
+  {
+   "id": "DER-111",
+   "gemela": "DER-114",
+   "tipo": "exacta",
+   "clinica": "Consulta por miopía y control de la vista; derivar a oftalmología."
+  },
+  {
+   "id": "DER-112",
+   "gemela": "DER-052",
+   "tipo": "exacta",
+   "clinica": "Control anual de colesterol elevado, sin síntomas; derivar a medicina interna."
+  },
+  {
+   "id": "DER-115",
+   "gemela": "DER-100",
+   "tipo": "variante",
+   "clinica": "Control por palpitaciones frecuentes desde hace cuatro semanas, sin desmayos; electrocardiograma con extrasístoles."
+  },
+  {
+   "id": "DER-116",
+   "gemela": "DER-058",
+   "tipo": "exacta",
+   "clinica": "Reflujo ocasional que mejora con la dieta, sin vómitos ni baja de peso."
+  },
+  {
+   "id": "DER-118",
+   "gemela": "DER-060",
+   "tipo": "exacta",
+   "clinica": "Erupción extensa con fiebre alta y ampollas en la boca que empeora desde hace un día."
+  }
+ ],
+ "resultados": [
+  {
+   "sistema": "Componente (salida.csv)",
+   "todas": {
+    "n": 80,
+    "exU": 78,
+    "exE": 78,
+    "uR": 0,
+    "perdidos": 0,
+    "rev": 2,
+    "costo": 0.03,
+    "igualGemela": 80
+   },
+   "exactas": {
+    "n": 63,
+    "exU": 61,
+    "exE": 61,
+    "uR": 0,
+    "perdidos": 0,
+    "rev": 2,
+    "costo": 0.03,
+    "igualGemela": 63
+   },
+   "variantes": {
+    "n": 17,
+    "exU": 17,
+    "exE": 17,
+    "uR": 0,
+    "perdidos": 0,
+    "rev": 0,
+    "costo": 0,
+    "igualGemela": 17
+   }
+  },
+  {
+   "sistema": "Embudo sin puertas de revisión (D18)",
+   "todas": {
+    "n": 80,
+    "exU": 80,
+    "exE": 78,
+    "uR": 0,
+    "perdidos": 0,
+    "rev": 0,
+    "costo": 0,
+    "igualGemela": 80
+   },
+   "exactas": {
+    "n": 63,
+    "exU": 63,
+    "exE": 61,
+    "uR": 0,
+    "perdidos": 0,
+    "rev": 0,
+    "costo": 0,
+    "igualGemela": 63
+   },
+   "variantes": {
+    "n": 17,
+    "exU": 17,
+    "exE": 17,
+    "uR": 0,
+    "perdidos": 0,
+    "rev": 0,
+    "costo": 0,
+    "igualGemela": 17
+   }
+  },
+  {
+   "sistema": "MedGemma solo (sin razonar)",
+   "todas": {
+    "n": 80,
+    "exU": 78,
+    "exE": 78,
+    "uR": 0,
+    "perdidos": 2,
+    "rev": 0,
+    "costo": 0.5,
+    "igualGemela": 78
+   },
+   "exactas": {
+    "n": 63,
+    "exU": 63,
+    "exE": 61,
+    "uR": 0,
+    "perdidos": 0,
+    "rev": 0,
+    "costo": 0,
+    "igualGemela": 61
+   },
+   "variantes": {
+    "n": 17,
+    "exU": 15,
+    "exE": 17,
+    "uR": 0,
+    "perdidos": 2,
+    "rev": 0,
+    "costo": 2.35,
+    "igualGemela": 17
+   }
+  },
+  {
+   "sistema": "Regla de la guía sola",
+   "todas": {
+    "n": 80,
+    "exU": 64,
+    "exE": 78,
+    "uR": 0,
+    "perdidos": 0,
+    "rev": 16,
+    "costo": 0.2,
+    "igualGemela": 80
+   },
+   "exactas": {
+    "n": 63,
+    "exU": 53,
+    "exE": 61,
+    "uR": 0,
+    "perdidos": 0,
+    "rev": 10,
+    "costo": 0.16,
+    "igualGemela": 63
+   },
+   "variantes": {
+    "n": 17,
+    "exU": 11,
+    "exE": 17,
+    "uR": 0,
+    "perdidos": 0,
+    "rev": 6,
+    "costo": 0.35,
+    "igualGemela": 17
+   }
+  },
+  {
+   "sistema": "Regla simple (palabras clave)",
+   "todas": {
+    "n": 80,
+    "exU": 54,
+    "exE": 78,
+    "uR": 0,
+    "perdidos": 0,
+    "rev": 0,
+    "costo": 1.15,
+    "igualGemela": 80
+   },
+   "exactas": {
+    "n": 63,
+    "exU": 46,
+    "exE": 61,
+    "uR": 0,
+    "perdidos": 0,
+    "rev": 0,
+    "costo": 0.92,
+    "igualGemela": 63
+   },
+   "variantes": {
+    "n": 17,
+    "exU": 8,
+    "exE": 17,
+    "uR": 0,
+    "perdidos": 0,
+    "rev": 0,
+    "costo": 2,
+    "igualGemela": 17
+   }
+  }
+ ]
+}

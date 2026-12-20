@@ -1,0 +1,5 @@
+{
+  "_que_es": "D25 (protocolo/registro.md): cuándo un texto no trae descripción clínica. Solo entonces la puerta G1 manda a revisión humana un Regular del modelo sin criterio de la guía. Un hallazgo inespecífico afirmado (no un diagnóstico) o un texto casi vacío no permiten descartar algo que crece o cambia.",
+  "hallazgos_inespecificos": "lesi[oó]n(?:es)?|manchas?|bultos?|masas?|n[oó]dulos?|tumoraci[oó]n(?:es)?|protuberancias?|abultamientos?",
+  "min_palabras": 4
+}

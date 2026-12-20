@@ -1,0 +1,20 @@
+{
+ "alias": "gemma2",
+ "modelo": "google/embeddinggemma-2",
+ "dispositivo": "cpu",
+ "dim": 768,
+ "n_entrenamiento": 3833,
+ "chunks_unicos": 9754,
+ "parametros_M": 744.4,
+ "segundos_clasificadores": {
+  "logistica": 0.8,
+  "mlp": 4.3,
+  "hgb": 42.8,
+  "xgboost": 58.8,
+  "lightgbm": 32.2,
+  "svm": 17.0,
+  "knn": 0.1,
+  "rf": 2.4
+ },
+ "segundos": 153.9
+}

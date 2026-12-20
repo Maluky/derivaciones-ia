@@ -1,0 +1,17 @@
+{
+ "alias": "gemma2",
+ "modelo": "google/embeddinggemma-2",
+ "dispositivo": "cpu",
+ "dim": 768,
+ "n_entrenamiento": 5833,
+ "chunks_unicos": 17094,
+ "segundos_clasificadores": {
+  "logistica": 0.5,
+  "logistica-cal": 1.7,
+  "mlp": 5.7,
+  "mlp-cal": 18.9,
+  "lightgbm": 40.8,
+  "lightgbm-cal": 187.4
+ },
+ "segundos": 335.4
+}

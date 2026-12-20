@@ -1,0 +1,20 @@
+{
+ "alias": "e5-small",
+ "modelo": "intfloat/multilingual-e5-small",
+ "dispositivo": "cuda",
+ "dim": 384,
+ "n_entrenamiento": 3833,
+ "chunks_unicos": 9754,
+ "parametros_M": 117.7,
+ "segundos_clasificadores": {
+  "logistica": 0.3,
+  "mlp": 2.5,
+  "hgb": 27.9,
+  "xgboost": 43.3,
+  "lightgbm": 22.0,
+  "svm": 11.9,
+  "knn": 0.1,
+  "rf": 3.5
+ },
+ "segundos": 85.3
+}

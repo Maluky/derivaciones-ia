@@ -1,0 +1,14 @@
+{
+  "fecha": "2026-12-16T16:08:23.742Z",
+  "archivos": {
+    "datos/derivaciones.csv": "3a8ed6df36cfaa6d04398e9cc11cc396814d257315d11fd100211238969c301b",
+    "datos/etiquetas.csv": "2529338ecd73d338c892a54928d57d436c335b5157db22accbcee094ba3202d8",
+    "datos/guia_urgencia.md": "da1919f38dd15ef79a907a5883e338e2871857dc1697561e0b9ed52dd4ffdf34",
+    "protocolo/particiones.json": "ab1578e723eac8cdad37aa6e0c24a6dd286f7e260d7d3d2eb362040de4f46228",
+    "datos/comportamiento-v1.jsonl": "9332148222cedd0cf96ace9a19a8ef056225624246af6bf071e83a9d6cfb4731",
+    "datos/comportamiento-v2.jsonl": "af45bb4b540075705132ae4f93a4bce5308dbd0dc53974a91293bb06e37ad8d6"
+  },
+  "agregados": {
+    "datos/comportamiento-v2.jsonl": "2026-12-16T17:50:35.162Z"
+  }
+}

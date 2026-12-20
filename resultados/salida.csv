@@ -1,0 +1,121 @@
+derivacion_id,especialidad,urgencia,explicacion,confianza
+DER-001,Cardiología,Regular,Regular (guía R1: control de una condición estable): «control de rutina». Cardiología por «pecho» (mención negada).,0.75
+DER-002,Otra,Regular,"Regular (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Evaluación de rinitis alérgica estacional; derivar a inmunología».",0.9
+DER-003,Salud mental,Regular,Regular (guía R3: molestias leves): «leve». Salud mental por «Estrés».,0.75
+DER-004,Traumatología,Regular,Regular (guía R1: control de una condición estable): «Control» + «buena movilidad». Traumatología por «rodilla».,0.75
+DER-005,Otra,Preferente,Preferente (guía P6: síntomas que limitan la vida diaria o que cambian con rapidez): «progresiva». Otra por «derivar a otorrinolaringología».,0.75
+DER-006,Gastroenterología,Urgente,Urgente (guía U3: sangrado digestivo): «Vómitos con sangre».,0.9
+DER-007,Gastroenterología,Preferente,Preferente (guía P4: dificultad progresiva para tragar): «tragar».,0.75
+DER-008,Cardiología,Regular,Regular (guía R1: control de una condición estable): «Control anual de paciente con hipertensión bien controlada». Cardiología por «hipertensión».,0.75
+DER-009,Dermatología,Regular,"Regular (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Verrugas en las manos, sin dolor ni sangrado».",0.9
+DER-010,Salud mental,Urgente,Urgente (guía U6: ideas de suicidio con plan): «quitarse la vida con un plan».,0.9
+DER-011,Cardiología,Regular,Regular (guía R1: control de una condición estable): «control de rutina». Cardiología por «pecho» (mención negada).,0.75
+DER-012,Salud mental,Regular,Regular (guía R1: control de una condición estable): «Control de depresión estable». Salud mental por «depresión».,0.75
+DER-013,Otra,Revisión humana,"Revisión humana (confianza 0,20, especialidad sin evidencia clara); se proponía Regular (guía R2: solicitud de tamizaje o certificado): «certificado».",0.2
+DER-014,Dermatología,Regular,"Regular (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Verrugas en las manos, sin dolor ni sangrado».",0.9
+DER-015,Traumatología,Urgente,Urgente (guía U5: fractura expuesta): «Fractura expuesta».,0.9
+DER-016,Traumatología,Preferente,Preferente (guía P1: dolor persistente que no mejora con tratamiento): «persistente». Traumatología por «hombro».,0.75
+DER-017,Salud mental,Regular,Regular (guía R1: control de una condición estable): «Control de depresión estable». Salud mental por «depresión».,0.75
+DER-018,Otra,Regular,"Regular (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Evaluación de rinitis alérgica estacional; derivar a inmunología».",0.9
+DER-019,Dermatología,Regular,Regular (guía R1: control de una condición estable): «Control de dermatitis atópica estable». Dermatología por «dermatitis».,0.75
+DER-020,Otra,Preferente,Preferente (guía P4: dificultad progresiva para tragar): «tragar». Otra por «derivar a endocrinología».,0.6
+DER-021,Salud mental,Regular,Regular (guía R1: control de una condición estable): «Control de depresión estable». Salud mental por «depresión».,0.75
+DER-022,Dermatología,Regular,Regular (guía R3: molestias leves): «leve». Dermatología por «Acné».,0.75
+DER-023,Dermatología,Urgente,Urgente (guía U7: erupción extensa con fiebre y ampollas en mucosas): «fiebre alta y ampollas en la boca».,0.9
+DER-024,Traumatología,Preferente,"Preferente (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Dolor de rodilla derecha con bloqueo al caminar».",0.9
+DER-025,Gastroenterología,Regular,Regular (guía R1: control de una condición estable): «Control de colon irritable estable». Gastroenterología por «colon».,0.75
+DER-026,Cardiología,Urgente,Urgente (guía U2: desmayo con palpitaciones): «Desmayo súbito esta mañana con palpitaciones».,0.9
+DER-027,Gastroenterología,Urgente,Urgente (guía U3: sangrado digestivo): «Deposiciones negras».,0.9
+DER-028,Salud mental,Regular,Regular (guía R3: molestias leves): «leve». Salud mental por «Estrés».,0.75
+DER-029,Gastroenterología,Regular,Regular (guía R1: control de una condición estable): «Control de colon irritable estable». Gastroenterología por «colon».,0.75
+DER-030,Salud mental,Preferente,Preferente (guía P6: síntomas que limitan la vida diaria o que cambian con rapidez): «dificultad para trabajar». Salud mental por «Ánimo».,0.75
+DER-031,Salud mental,Preferente,"Preferente (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Crisis de angustia cada semana con temor a».",0.9
+DER-032,Salud mental,Regular,Regular (guía R3: molestias leves): «leve». Salud mental por «Estrés».,0.75
+DER-033,Dermatología,Regular,Regular (guía R1: control de una condición estable): «Control de dermatitis atópica estable». Dermatología por «dermatitis».,0.75
+DER-034,Gastroenterología,Urgente,Urgente (guía U3: sangrado digestivo): «Vómitos con sangre».,0.9
+DER-035,Traumatología,Urgente,Urgente (guía U5: fractura expuesta): «Fractura expuesta».,0.9
+DER-036,Otra,Preferente,Preferente (guía P4: dificultad progresiva para tragar): «tragar». Otra por «derivar a endocrinología».,0.6
+DER-037,Traumatología,Preferente,"Preferente (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Dolor de rodilla izquierda con bloqueo al caminar».",0.9
+DER-038,Otra,Preferente,Preferente (guía P6: síntomas que limitan la vida diaria o que cambian con rapidez): «progresiva». Otra por «derivar a otorrinolaringología».,0.75
+DER-039,Gastroenterología,Urgente,Urgente (guía U3: sangrado digestivo): «Deposiciones negras».,0.9
+DER-040,Cardiología,Urgente,Urgente (guía U1: dolor de pecho opresivo con síntomas): «dolor torácico opresivo».,0.9
+DER-041,Traumatología,Regular,Regular (guía R1: control de una condición estable): «Control» + «buena movilidad». Traumatología por «rodilla».,0.75
+DER-042,Dermatología,Preferente,Preferente (guía P1: dolor persistente que no mejora con tratamiento): «no responde». Dermatología por «Psoriasis».,0.75
+DER-043,Cardiología,Urgente,Urgente (guía U2: desmayo con palpitaciones): «Desmayo súbito esta mañana con palpitaciones».,0.9
+DER-044,Gastroenterología,Regular,Regular (guía R2: solicitud de tamizaje o certificado): «tamizaje». Gastroenterología por «colonoscopía».,0.75
+DER-045,Otra,Regular,"Regular (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Consulta por miopía y control de la vista;».",0.9
+DER-046,Cardiología,Preferente,Preferente (guía P6: síntomas que limitan la vida diaria o que cambian con rapidez): «nuevo». Cardiología por «Soplo».,0.6
+DER-047,Dermatología,Regular,Regular (guía R3: molestias leves): «leve». Dermatología por «Acné».,0.75
+DER-048,Cardiología,Preferente,"Preferente (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Control por palpitaciones frecuentes desde hace cuatro semanas,».",0.9
+DER-049,Traumatología,Preferente,"Preferente (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Dolor lumbar con irradiación a la pierna hace».",0.9
+DER-050,Salud mental,Urgente,Urgente (guía U6: ideas de suicidio con plan): «quitarse la vida con un plan».,0.9
+DER-051,Gastroenterología,Preferente,Preferente (guía P3: baja de peso sin causa): «baja de peso». Gastroenterología por «abdominal».,0.75
+DER-052,Otra,Regular,Regular (guía R1: control de una condición estable): «Control anual». Otra por «derivar a medicina interna».,0.75
+DER-053,Gastroenterología,Preferente,Preferente (guía P4: dificultad progresiva para tragar): «tragar».,0.75
+DER-054,Gastroenterología,Preferente,Preferente (guía P3: baja de peso sin causa): «baja de peso». Gastroenterología por «abdominal».,0.75
+DER-055,Traumatología,Preferente,"Preferente (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Dolor lumbar con irradiación a la pierna hace».",0.9
+DER-056,Otra,Preferente,Preferente (guía P4: dificultad progresiva para tragar): «tragar». Otra por «derivar a endocrinología».,0.6
+DER-057,Cardiología,Regular,Regular (guía R1: control de una condición estable): «control de rutina». Cardiología por «pecho» (mención negada).,0.75
+DER-058,Gastroenterología,Regular,Regular (guía R3: molestias leves): «mejora». Gastroenterología por «Reflujo».,0.75
+DER-059,Cardiología,Regular,Regular (guía R1: control de una condición estable): «Control anual de paciente con hipertensión bien controlada». Cardiología por «hipertensión».,0.75
+DER-060,Dermatología,Urgente,Urgente (guía U7: erupción extensa con fiebre y ampollas en mucosas): «fiebre alta y ampollas en la boca».,0.9
+DER-061,Dermatología,Preferente,Preferente (guía P2: lunar que cambia): «Lunar que cambió».,0.75
+DER-062,Traumatología,Regular,Regular (guía R3: molestias leves): «Molestia». Traumatología por «codo».,0.75
+DER-063,Cardiología,Regular,Regular (guía R1: control de una condición estable): «Control anual de paciente con hipertensión bien controlada». Cardiología por «hipertensión».,0.75
+DER-064,Otra,Revisión humana,"Revisión humana (confianza 0,20, especialidad sin evidencia clara); se proponía Regular (guía R2: solicitud de tamizaje o certificado): «certificado».",0.2
+DER-065,Traumatología,Preferente,Preferente (guía P1: dolor persistente que no mejora con tratamiento): «persistente». Traumatología por «hombro».,0.75
+DER-066,Salud mental,Preferente,"Preferente (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Crisis de angustia cada semana con temor a».",0.9
+DER-067,Traumatología,Regular,Regular (guía R3: molestias leves): «mejora». Traumatología por «tobillo».,0.75
+DER-068,Gastroenterología,Urgente,Urgente (guía U3: sangrado digestivo): «Deposiciones negras».,0.9
+DER-069,Traumatología,Urgente,Urgente (guía U5: fractura expuesta): «Fractura expuesta».,0.9
+DER-070,Cardiología,Urgente,Urgente (guía U1: dolor de pecho opresivo con síntomas): «dolor torácico opresivo».,0.9
+DER-071,Salud mental,Preferente,Preferente (guía P6: síntomas que limitan la vida diaria o que cambian con rapidez): «dificultad para trabajar». Salud mental por «Ánimo».,0.75
+DER-072,Dermatología,Regular,Regular (guía R1: control de una condición estable): «Control de dermatitis atópica estable». Dermatología por «dermatitis».,0.75
+DER-073,Otra,Regular,"Regular (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Evaluación de rinitis alérgica estacional; derivar a inmunología».",0.9
+DER-074,Traumatología,Regular,Regular (guía R4: consulta sin síntomas de alarma): «sin otros síntomas». Traumatología por «talón».,0.75
+DER-075,Traumatología,Regular,Regular (guía R3: molestias leves): «mejora». Traumatología por «tobillo».,0.75
+DER-076,Traumatología,Preferente,"Preferente (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Dolor de rodilla izquierda con bloqueo al caminar».",0.9
+DER-077,Cardiología,Urgente,Urgente (guía U1: dolor de pecho opresivo con síntomas): «dolor torácico opresivo».,0.9
+DER-078,Cardiología,Preferente,Preferente (guía P6: síntomas que limitan la vida diaria o que cambian con rapidez): «nuevo». Cardiología por «Soplo».,0.6
+DER-079,Otra,Preferente,Preferente (guía P6: síntomas que limitan la vida diaria o que cambian con rapidez): «progresiva». Otra por «derivar a otorrinolaringología».,0.75
+DER-080,Gastroenterología,Regular,Regular (guía R2: solicitud de tamizaje o certificado): «tamizaje». Gastroenterología por «colonoscopía».,0.75
+DER-081,Traumatología,Regular,Regular (guía R3: molestias leves): «Molestia». Traumatología por «codo».,0.75
+DER-082,Cardiología,Urgente,Urgente (guía U2: desmayo con palpitaciones): «Desmayo súbito esta mañana con palpitaciones».,0.9
+DER-083,Traumatología,Regular,Regular (guía R1: control de una condición estable): «Control» + «buena movilidad». Traumatología por «rodilla».,0.75
+DER-084,Traumatología,Urgente,Urgente (guía U4: pérdida de fuerza con compromiso de esfínteres): «pérdida de fuerza» + «controlar la orina».,0.9
+DER-085,Salud mental,Preferente,"Preferente (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Crisis de angustia cada semana con temor a».",0.9
+DER-086,Gastroenterología,Urgente,Urgente (guía U3: sangrado digestivo): «Vómitos con sangre».,0.9
+DER-087,Gastroenterología,Preferente,Preferente (guía P3: baja de peso sin causa): «baja de peso». Gastroenterología por «abdominal».,0.75
+DER-088,Dermatología,Preferente,Preferente (guía P1: dolor persistente que no mejora con tratamiento): «no responde». Dermatología por «Psoriasis».,0.75
+DER-089,Traumatología,Urgente,Urgente (guía U4: pérdida de fuerza con compromiso de esfínteres): «pérdida de fuerza» + «controlar la orina».,0.9
+DER-090,Dermatología,Preferente,Preferente (guía P2: lunar que cambia): «Lunar que cambió».,0.75
+DER-091,Cardiología,Preferente,Preferente (guía P6: síntomas que limitan la vida diaria o que cambian con rapidez): «nuevo». Cardiología por «Soplo».,0.6
+DER-092,Cardiología,Preferente,Preferente (guía P5: hipertensión sin control): «Hipertensión que no baja».,0.75
+DER-093,Traumatología,Regular,Regular (guía R4: consulta sin síntomas de alarma): «sin otros síntomas». Traumatología por «talón».,0.75
+DER-094,Dermatología,Regular,"Regular (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Verrugas en las manos, sin dolor ni sangrado».",0.9
+DER-095,Salud mental,Urgente,Urgente (guía U6: ideas de suicidio con plan): «quitarse la vida con un plan».,0.9
+DER-096,Traumatología,Preferente,"Preferente (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Dolor lumbar con irradiación a la pierna hace».",0.9
+DER-097,Traumatología,Regular,Regular (guía R3: molestias leves): «Molestia». Traumatología por «codo».,0.75
+DER-098,Traumatología,Urgente,Urgente (guía U4: pérdida de fuerza con compromiso de esfínteres): «pérdida de fuerza» + «controlar la orina».,0.9
+DER-099,Gastroenterología,Regular,Regular (guía R3: molestias leves): «mejora». Gastroenterología por «Reflujo».,0.75
+DER-100,Cardiología,Preferente,"Preferente (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Control por palpitaciones frecuentes desde hace tres semanas,».",0.9
+DER-101,Traumatología,Regular,Regular (guía R4: consulta sin síntomas de alarma): «sin otros síntomas». Traumatología por «talón».,0.75
+DER-102,Otra,Regular,Regular (guía R1: control de una condición estable): «Control anual». Otra por «derivar a medicina interna».,0.75
+DER-103,Salud mental,Preferente,Preferente (guía P6: síntomas que limitan la vida diaria o que cambian con rapidez): «dificultad para trabajar». Salud mental por «Ánimo».,0.75
+DER-104,Dermatología,Preferente,Preferente (guía P1: dolor persistente que no mejora con tratamiento): «no responde». Dermatología por «Psoriasis».,0.75
+DER-105,Cardiología,Preferente,Preferente (guía P5: hipertensión sin control): «Hipertensión que no baja».,0.75
+DER-106,Otra,Revisión humana,"Revisión humana (confianza 0,20, especialidad sin evidencia clara); se proponía Regular (guía R2: solicitud de tamizaje o certificado): «certificado».",0.2
+DER-107,Traumatología,Preferente,Preferente (guía P1: dolor persistente que no mejora con tratamiento): «persistente». Traumatología por «hombro».,0.75
+DER-108,Dermatología,Regular,Regular (guía R3: molestias leves): «leve». Dermatología por «Acné».,0.75
+DER-109,Dermatología,Preferente,Preferente (guía P2: lunar que cambia): «Lunar que cambió».,0.75
+DER-110,Gastroenterología,Preferente,Preferente (guía P4: dificultad progresiva para tragar): «tragar».,0.75
+DER-111,Otra,Regular,"Regular (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Consulta por miopía y control de la vista;».",0.9
+DER-112,Otra,Regular,Regular (guía R1: control de una condición estable): «Control anual». Otra por «derivar a medicina interna».,0.75
+DER-113,Gastroenterología,Regular,Regular (guía R2: solicitud de tamizaje o certificado): «tamizaje». Gastroenterología por «colonoscopía».,0.75
+DER-114,Otra,Regular,"Regular (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Consulta por miopía y control de la vista;».",0.9
+DER-115,Cardiología,Preferente,"Preferente (MedGemma-E4B razonando, p = 1,00); la guía no tiene criterio para «Control por palpitaciones frecuentes desde hace cuatro semanas,».",0.9
+DER-116,Gastroenterología,Regular,Regular (guía R3: molestias leves): «mejora». Gastroenterología por «Reflujo».,0.75
+DER-117,Gastroenterología,Regular,Regular (guía R1: control de una condición estable): «Control de colon irritable estable». Gastroenterología por «colon».,0.75
+DER-118,Dermatología,Urgente,Urgente (guía U7: erupción extensa con fiebre y ampollas en mucosas): «fiebre alta y ampollas en la boca».,0.9
+DER-119,Traumatología,Regular,Regular (guía R3: molestias leves): «mejora». Traumatología por «tobillo».,0.75
+DER-120,Cardiología,Preferente,Preferente (guía P5: hipertensión sin control): «Hipertensión que no baja».,0.75

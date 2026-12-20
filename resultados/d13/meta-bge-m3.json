@@ -1,0 +1,17 @@
+{
+ "alias": "bge-m3",
+ "modelo": "BAAI/bge-m3",
+ "dispositivo": "cuda",
+ "dim": 1024,
+ "n_entrenamiento": 5833,
+ "chunks_unicos": 17094,
+ "segundos_clasificadores": {
+  "logistica": 1.1,
+  "logistica-cal": 4.4,
+  "mlp": 9.8,
+  "mlp-cal": 35.4,
+  "lightgbm": 56.7,
+  "lightgbm-cal": 263.7
+ },
+ "segundos": 380.3
+}

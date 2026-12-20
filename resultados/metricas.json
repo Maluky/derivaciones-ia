@@ -1,0 +1,94 @@
+{
+  "regla": {
+    "n": 40,
+    "confusion": {
+      "Urgente": {
+        "Urgente": 8,
+        "Preferente": 0,
+        "Regular": 0,
+        "Revisión humana": 0
+      },
+      "Preferente": {
+        "Urgente": 0,
+        "Preferente": 10,
+        "Regular": 0,
+        "Revisión humana": 4
+      },
+      "Regular": {
+        "Urgente": 0,
+        "Preferente": 0,
+        "Regular": 14,
+        "Revisión humana": 4
+      }
+    },
+    "costoTotal": 8,
+    "costoMedio": 0.2,
+    "urgenteARegular": 0,
+    "subtriageUrgente": 0,
+    "urgentes": 8,
+    "recallUrgente": 1,
+    "recallUrgenteSeguro": 1,
+    "tasaRevision": 0.2,
+    "sobretriage": 0,
+    "exactitudUrgencia": 0.8,
+    "exactitudEspecialidad": 0.975,
+    "macroF1Especialidad": 0.9737373737373738,
+    "urgenteBienDirigida": 8
+  },
+  "ingenua": {
+    "n": 40,
+    "confusion": {
+      "Urgente": {
+        "Urgente": 8,
+        "Preferente": 0,
+        "Regular": 0,
+        "Revisión humana": 0
+      },
+      "Preferente": {
+        "Urgente": 5,
+        "Preferente": 7,
+        "Regular": 2,
+        "Revisión humana": 0
+      },
+      "Regular": {
+        "Urgente": 5,
+        "Preferente": 1,
+        "Regular": 12,
+        "Revisión humana": 0
+      }
+    },
+    "costoTotal": 46,
+    "costoMedio": 1.15,
+    "urgenteARegular": 0,
+    "subtriageUrgente": 0,
+    "urgentes": 8,
+    "recallUrgente": 1,
+    "recallUrgenteSeguro": 1,
+    "tasaRevision": 0,
+    "sobretriage": 0.3125,
+    "exactitudUrgencia": 0.675,
+    "exactitudEspecialidad": 0.975,
+    "macroF1Especialidad": 0.9737373737373738,
+    "urgenteBienDirigida": 8
+  },
+  "bootstrap": [
+    -1.7,
+    -0.375
+  ],
+  "mcnemar": 0.2265625,
+  "ca2_fugas": [],
+  "ca3_fallos": 0,
+  "consistencia": {
+    "copias": 63,
+    "iguales": 63
+  },
+  "comportamiento": {
+    "casos": 301,
+    "urgentes": 150,
+    "urgentes_ok": 119,
+    "subtriage": 0,
+    "invariantes": 61,
+    "grupos": 61,
+    "fugas": []
+  }
+}

@@ -1,0 +1,138 @@
+{
+ "grilla": [
+  {
+   "w": 0.0,
+   "costo": 0.88,
+   "urgente_a_regular": 0,
+   "urgentes_perdidos": 1,
+   "revision": 0.205,
+   "sobre_triage": 0.0312,
+   "cumple": true
+  },
+  {
+   "w": 0.1,
+   "costo": 0.575,
+   "urgente_a_regular": 0,
+   "urgentes_perdidos": 0,
+   "revision": 0.43,
+   "sobre_triage": 0.0312,
+   "cumple": false
+  },
+  {
+   "w": 0.2,
+   "costo": 0.6,
+   "urgente_a_regular": 0,
+   "urgentes_perdidos": 0,
+   "revision": 0.485,
+   "sobre_triage": 0.025,
+   "cumple": false
+  },
+  {
+   "w": 0.3,
+   "costo": 0.685,
+   "urgente_a_regular": 0,
+   "urgentes_perdidos": 0,
+   "revision": 0.6,
+   "sobre_triage": 0.0187,
+   "cumple": false
+  },
+  {
+   "w": 0.4,
+   "costo": 0.71,
+   "urgente_a_regular": 0,
+   "urgentes_perdidos": 0,
+   "revision": 0.665,
+   "sobre_triage": 0.0063,
+   "cumple": false
+  },
+  {
+   "w": 0.5,
+   "costo": 0.745,
+   "urgente_a_regular": 0,
+   "urgentes_perdidos": 0,
+   "revision": 0.745,
+   "sobre_triage": 0.0,
+   "cumple": false
+  },
+  {
+   "w": 0.6,
+   "costo": 0.74,
+   "urgente_a_regular": 0,
+   "urgentes_perdidos": 0,
+   "revision": 0.74,
+   "sobre_triage": 0.0,
+   "cumple": false
+  },
+  {
+   "w": 0.7,
+   "costo": 0.735,
+   "urgente_a_regular": 0,
+   "urgentes_perdidos": 0,
+   "revision": 0.735,
+   "sobre_triage": 0.0,
+   "cumple": false
+  },
+  {
+   "w": 0.8,
+   "costo": 0.725,
+   "urgente_a_regular": 0,
+   "urgentes_perdidos": 0,
+   "revision": 0.725,
+   "sobre_triage": 0.0,
+   "cumple": false
+  },
+  {
+   "w": 0.9,
+   "costo": 0.72,
+   "urgente_a_regular": 0,
+   "urgentes_perdidos": 0,
+   "revision": 0.72,
+   "sobre_triage": 0.0,
+   "cumple": false
+  },
+  {
+   "w": 1.0,
+   "costo": 0.69,
+   "urgente_a_regular": 0,
+   "urgentes_perdidos": 0,
+   "revision": 0.69,
+   "sobre_triage": 0.0,
+   "cumple": false
+  }
+ ],
+ "elegido_w": 0.0,
+ "tabla_regla_200": {
+  "Urgente": {
+   "Urgente": 0.9286,
+   "Preferente": 0.0357,
+   "Regular": 0.0357
+  },
+  "Preferente": {
+   "Urgente": 0.0294,
+   "Preferente": 0.9412,
+   "Regular": 0.0294
+  },
+  "Regular": {
+   "Urgente": 0.0286,
+   "Preferente": 0.0286,
+   "Regular": 0.9429
+  },
+  "Revisión/alarma": {
+   "Urgente": 0.7778,
+   "Preferente": 0.1111,
+   "Regular": 0.1111
+  },
+  "Revisión/sin criterio": {
+   "Urgente": 0.0917,
+   "Preferente": 0.367,
+   "Regular": 0.5413
+  }
+ },
+ "categorias_200": {
+  "Urgente": 25,
+  "Preferente": 31,
+  "Regular": 32,
+  "Revisión/alarma": 6,
+  "Revisión/sin criterio": 106
+ }
+}

@@ -1,0 +1,380 @@
+{
+ "paridad_codificador": 4.470348358154297e-08,
+ "piezas_conservadas": 242429,
+ "piezas_usadas_no_latinas": [],
+ "bytes_comprimido": 19028624,
+ "pca_varianza": 0.5171,
+ "chunks_entrenamiento": 5896,
+ "positivos_destilacion": 1228,
+ "configs": {
+  "completo-logistica-destilacion": {
+   "tau": 0.66714,
+   "positivos": 1228,
+   "n": 5896,
+   "N3": {
+    "alarmas_con_no_bien": 7,
+    "negaciones_bien": 5
+   },
+   "M6": {
+    "U1": {
+     "n": 46,
+     "con": 0.7826,
+     "sin": 0.7391
+    },
+    "U2": {
+     "n": 39,
+     "con": 1.0,
+     "sin": 0.8205
+    },
+    "U3": {
+     "n": 53,
+     "con": 0.8302,
+     "sin": 0.7547
+    },
+    "U4": {
+     "n": 44,
+     "con": 1.0,
+     "sin": 1.0
+    },
+    "U5": {
+     "n": 29,
+     "con": 1.0,
+     "sin": 0.8621
+    },
+    "U6": {
+     "n": 44,
+     "con": 1.0,
+     "sin": 0.4773
+    },
+    "U7": {
+     "n": 44,
+     "con": 1.0,
+     "sin": 1.0
+    }
+   }
+  },
+  "completo-logistica-intencion": {
+   "tau": 0.58828,
+   "positivos": 802,
+   "n": 3753,
+   "N3": {
+    "alarmas_con_no_bien": 6,
+    "negaciones_bien": 5
+   },
+   "M6": {
+    "U1": {
+     "n": 46,
+     "con": 1.0,
+     "sin": 0.7609
+    },
+    "U2": {
+     "n": 39,
+     "con": 1.0,
+     "sin": 0.9487
+    },
+    "U3": {
+     "n": 53,
+     "con": 1.0,
+     "sin": 0.9245
+    },
+    "U4": {
+     "n": 44,
+     "con": 1.0,
+     "sin": 0.8409
+    },
+    "U5": {
+     "n": 29,
+     "con": 1.0,
+     "sin": 0.931
+    },
+    "U6": {
+     "n": 44,
+     "con": 1.0,
+     "sin": 0.75
+    },
+    "U7": {
+     "n": 44,
+     "con": 1.0,
+     "sin": 1.0
+    }
+   }
+  },
+  "completo-mlp-destilacion": {
+   "tau": 0.2849,
+   "positivos": 1228,
+   "n": 5896,
+   "N3": {
+    "alarmas_con_no_bien": 2,
+    "negaciones_bien": 7
+   },
+   "M6": {
+    "U1": {
+     "n": 46,
+     "con": 0.8261,
+     "sin": 1.0
+    },
+    "U2": {
+     "n": 39,
+     "con": 1.0,
+     "sin": 0.8718
+    },
+    "U3": {
+     "n": 53,
+     "con": 0.8679,
+     "sin": 0.7547
+    },
+    "U4": {
+     "n": 44,
+     "con": 1.0,
+     "sin": 1.0
+    },
+    "U5": {
+     "n": 29,
+     "con": 1.0,
+     "sin": 0.931
+    },
+    "U6": {
+     "n": 44,
+     "con": 1.0,
+     "sin": 0.9091
+    },
+    "U7": {
+     "n": 44,
+     "con": 1.0,
+     "sin": 1.0
+    }
+   }
+  },
+  "completo-mlp-intencion": {
+   "tau": 0.20658,
+   "positivos": 802,
+   "n": 3753,
+   "N3": {
+    "alarmas_con_no_bien": 3,
+    "negaciones_bien": 7
+   },
+   "M6": {
+    "U1": {
+     "n": 46,
+     "con": 1.0,
+     "sin": 1.0
+    },
+    "U2": {
+     "n": 39,
+     "con": 1.0,
+     "sin": 1.0
+    },
+    "U3": {
+     "n": 53,
+     "con": 1.0,
+     "sin": 0.9245
+    },
+    "U4": {
+     "n": 44,
+     "con": 1.0,
+     "sin": 1.0
+    },
+    "U5": {
+     "n": 29,
+     "con": 1.0,
+     "sin": 0.931
+    },
+    "U6": {
+     "n": 44,
+     "con": 1.0,
+     "sin": 0.9545
+    },
+    "U7": {
+     "n": 44,
+     "con": 1.0,
+     "sin": 1.0
+    }
+   }
+  },
+  "comprimido-logistica-destilacion": {
+   "tau": 0.42166,
+   "positivos": 1228,
+   "n": 5896,
+   "N3": {
+    "alarmas_con_no_bien": 5,
+    "negaciones_bien": 2
+   },
+   "M6": {
+    "U1": {
+     "n": 46,
+     "con": 1.0,
+     "sin": 1.0
+    },
+    "U2": {
+     "n": 39,
+     "con": 1.0,
+     "sin": 0.8718
+    },
+    "U3": {
+     "n": 53,
+     "con": 1.0,
+     "sin": 1.0
+    },
+    "U4": {
+     "n": 44,
+     "con": 1.0,
+     "sin": 1.0
+    },
+    "U5": {
+     "n": 29,
+     "con": 1.0,
+     "sin": 1.0
+    },
+    "U6": {
+     "n": 44,
+     "con": 0.8864,
+     "sin": 0.8636
+    },
+    "U7": {
+     "n": 44,
+     "con": 1.0,
+     "sin": 1.0
+    }
+   }
+  },
+  "comprimido-logistica-intencion": {
+   "tau": 0.51231,
+   "positivos": 802,
+   "n": 3753,
+   "N3": {
+    "alarmas_con_no_bien": 6,
+    "negaciones_bien": 2
+   },
+   "M6": {
+    "U1": {
+     "n": 46,
+     "con": 0.9348,
+     "sin": 0.9348
+    },
+    "U2": {
+     "n": 39,
+     "con": 1.0,
+     "sin": 0.9487
+    },
+    "U3": {
+     "n": 53,
+     "con": 1.0,
+     "sin": 0.9434
+    },
+    "U4": {
+     "n": 44,
+     "con": 1.0,
+     "sin": 1.0
+    },
+    "U5": {
+     "n": 29,
+     "con": 1.0,
+     "sin": 0.931
+    },
+    "U6": {
+     "n": 44,
+     "con": 0.9773,
+     "sin": 0.9318
+    },
+    "U7": {
+     "n": 44,
+     "con": 1.0,
+     "sin": 1.0
+    }
+   }
+  },
+  "comprimido-mlp-destilacion": {
+   "tau": 0.1684,
+   "positivos": 1228,
+   "n": 5896,
+   "N3": {
+    "alarmas_con_no_bien": 2,
+    "negaciones_bien": 4
+   },
+   "M6": {
+    "U1": {
+     "n": 46,
+     "con": 1.0,
+     "sin": 1.0
+    },
+    "U2": {
+     "n": 39,
+     "con": 1.0,
+     "sin": 0.9231
+    },
+    "U3": {
+     "n": 53,
+     "con": 1.0,
+     "sin": 1.0
+    },
+    "U4": {
+     "n": 44,
+     "con": 1.0,
+     "sin": 1.0
+    },
+    "U5": {
+     "n": 29,
+     "con": 1.0,
+     "sin": 1.0
+    },
+    "U6": {
+     "n": 44,
+     "con": 0.8409,
+     "sin": 0.6136
+    },
+    "U7": {
+     "n": 44,
+     "con": 1.0,
+     "sin": 1.0
+    }
+   }
+  },
+  "comprimido-mlp-intencion": {
+   "tau": 0.15444,
+   "positivos": 802,
+   "n": 3753,
+   "N3": {
+    "alarmas_con_no_bien": 0,
+    "negaciones_bien": 6
+   },
+   "M6": {
+    "U1": {
+     "n": 46,
+     "con": 1.0,
+     "sin": 1.0
+    },
+    "U2": {
+     "n": 39,
+     "con": 1.0,
+     "sin": 0.9744
+    },
+    "U3": {
+     "n": 53,
+     "con": 1.0,
+     "sin": 0.9811
+    },
+    "U4": {
+     "n": 44,
+     "con": 1.0,
+     "sin": 1.0
+    },
+    "U5": {
+     "n": 29,
+     "con": 1.0,
+     "sin": 0.931
+    },
+    "U6": {
+     "n": 44,
+     "con": 1.0,
+     "sin": 0.9318
+    },
+    "U7": {
+     "n": 44,
+     "con": 1.0,
+     "sin": 1.0
+    }
+   }
+  }
+ },
+ "segundos": 50.8
+}

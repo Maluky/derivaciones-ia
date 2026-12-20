@@ -1,0 +1,4076 @@
+{
+ "ref": [
+  {
+   "costo": 0,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 8,
+   "rev": 0,
+   "sobre": 0,
+   "esp": 0.975,
+   "viola": 0
+  },
+  {
+   "costo": 0.02877697841726619,
+   "perdidas": 0,
+   "aReg": 0,
+   "nU": 150,
+   "rev": 0.016611295681063124,
+   "sobre": 0.03125,
+   "esp": 0.9865319865319865,
+   "viola": 1
+  },
+  {
+   "costo": 0.41237113402061853,
+   "perdidas": 4,
+   "aReg": 0,
+   "nU": 154,
+   "rev": 0,
+   "sobre": 0,
+   "esp": 0.9423076923076923,
+   "viola": 5
+  }
+ ],
+ "filas": [
+  {
+   "modelo": "potion",
+   "clf": "logistica",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 1,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.875,
+     "sobre": 0.0625,
+     "esp": 0.625,
+     "viola": 0
+    },
+    {
+     "costo": 0.7985611510791367,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.7242524916943521,
+     "sobre": 0.0546875,
+     "esp": 0.6801346801346801,
+     "viola": 5
+    },
+    {
+     "costo": 0.6907216494845361,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.5913461538461539,
+     "sobre": 0.175,
+     "esp": 0.5913461538461539,
+     "viola": 3
+    }
+   ],
+   "acuerdo": [
+    0.075,
+    0.24916943521594684,
+    0.35096153846153844
+   ],
+   "rev120": 0.925,
+   "dist120": {
+    "Revisión humana": 111,
+    "Urgente": 9
+   }
+  },
+  {
+   "modelo": "potion",
+   "clf": "logistica",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.3,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.175,
+     "sobre": 0.0625,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.17625899280575538,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.132890365448505,
+     "sobre": 0.0546875,
+     "esp": 0.9124579124579124,
+     "viola": 5
+    },
+    {
+     "costo": 24.15463917525773,
+     "perdidas": 60,
+     "aReg": 43,
+     "nU": 154,
+     "rev": 0.13942307692307693,
+     "sobre": 0.175,
+     "esp": 0.5480769230769231,
+     "viola": 63
+    }
+   ],
+   "acuerdo": [
+    0.775,
+    0.8305647840531561,
+    0.5144230769230769
+   ],
+   "rev120": 0.175,
+   "dist120": {
+    "Regular": 44,
+    "Revisión humana": 21,
+    "Preferente": 29,
+    "Urgente": 26
+   }
+  },
+  {
+   "modelo": "potion",
+   "clf": "mlp",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 1,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.925,
+     "sobre": 0.03125,
+     "esp": 0.65,
+     "viola": 0
+    },
+    {
+     "costo": 0.8165467625899281,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.7840531561461794,
+     "sobre": 0.03125,
+     "esp": 0.6801346801346801,
+     "viola": 2
+    },
+    {
+     "costo": 1.268041237113402,
+     "perdidas": 1,
+     "aReg": 1,
+     "nU": 154,
+     "rev": 0.7115384615384616,
+     "sobre": 0.075,
+     "esp": 0.6153846153846154,
+     "viola": 3
+    }
+   ],
+   "acuerdo": [
+    0.025,
+    0.2026578073089701,
+    0.24519230769230768
+   ],
+   "rev120": 0.9416666666666667,
+   "dist120": {
+    "Revisión humana": 113,
+    "Preferente": 2,
+    "Urgente": 5
+   }
+  },
+  {
+   "modelo": "potion",
+   "clf": "mlp",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.25,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.175,
+     "sobre": 0.03125,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.1510791366906475,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.13953488372093023,
+     "sobre": 0.03125,
+     "esp": 0.9259259259259259,
+     "viola": 2
+    },
+    {
+     "costo": 31.22680412371134,
+     "perdidas": 73,
+     "aReg": 57,
+     "nU": 154,
+     "rev": 0.15384615384615385,
+     "sobre": 0.075,
+     "esp": 0.6057692307692307,
+     "viola": 75
+    }
+   ],
+   "acuerdo": [
+    0.775,
+    0.840531561461794,
+    0.4567307692307692
+   ],
+   "rev120": 0.175,
+   "dist120": {
+    "Regular": 44,
+    "Revisión humana": 21,
+    "Preferente": 30,
+    "Urgente": 25
+   }
+  },
+  {
+   "modelo": "potion",
+   "clf": "hgb",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.425,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.325,
+     "sobre": 0.03125,
+     "esp": 0.8,
+     "viola": 0
+    },
+    {
+     "costo": 1.8633093525179856,
+     "perdidas": 7,
+     "aReg": 2,
+     "nU": 150,
+     "rev": 0.6445182724252492,
+     "sobre": 0.0234375,
+     "esp": 0.632996632996633,
+     "viola": 10
+    },
+    {
+     "costo": 1.9896907216494846,
+     "perdidas": 9,
+     "aReg": 1,
+     "nU": 154,
+     "rev": 0.5673076923076923,
+     "sobre": 0.125,
+     "esp": 0.5673076923076923,
+     "viola": 11
+    }
+   ],
+   "acuerdo": [
+    0.6,
+    0.2956810631229236,
+    0.33653846153846156
+   ],
+   "rev120": 0.10833333333333334,
+   "dist120": {
+    "Regular": 46,
+    "Preferente": 37,
+    "Urgente": 24,
+    "Revisión humana": 13
+   }
+  },
+  {
+   "modelo": "potion",
+   "clf": "hgb",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.225,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.125,
+     "sobre": 0.03125,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.34532374100719426,
+     "perdidas": 3,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.12292358803986711,
+     "sobre": 0.0234375,
+     "esp": 0.9461279461279462,
+     "viola": 6
+    },
+    {
+     "costo": 28.3659793814433,
+     "perdidas": 73,
+     "aReg": 50,
+     "nU": 154,
+     "rev": 0.1346153846153846,
+     "sobre": 0.125,
+     "esp": 0.6009615384615384,
+     "viola": 75
+    }
+   ],
+   "acuerdo": [
+    0.8,
+    0.8372093023255814,
+    0.46153846153846156
+   ],
+   "rev120": 0.041666666666666664,
+   "dist120": {
+    "Regular": 49,
+    "Preferente": 40,
+    "Urgente": 26,
+    "Revisión humana": 5
+   }
+  },
+  {
+   "modelo": "potion",
+   "clf": "xgboost",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.5,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.4,
+     "sobre": 0.03125,
+     "esp": 0.8,
+     "viola": 0
+    },
+    {
+     "costo": 1.1402877697841727,
+     "perdidas": 1,
+     "aReg": 1,
+     "nU": 150,
+     "rev": 0.6943521594684385,
+     "sobre": 0.015625,
+     "esp": 0.6397306397306397,
+     "viola": 4
+    },
+    {
+     "costo": 1.1804123711340206,
+     "perdidas": 1,
+     "aReg": 1,
+     "nU": 154,
+     "rev": 0.6057692307692307,
+     "sobre": 0.125,
+     "esp": 0.5528846153846154,
+     "viola": 3
+    }
+   ],
+   "acuerdo": [
+    0.525,
+    0.2823920265780731,
+    0.34615384615384615
+   ],
+   "rev120": 0.13333333333333333,
+   "dist120": {
+    "Regular": 46,
+    "Preferente": 34,
+    "Urgente": 24,
+    "Revisión humana": 16
+   }
+  },
+  {
+   "modelo": "potion",
+   "clf": "xgboost",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.225,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.125,
+     "sobre": 0.03125,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.1223021582733813,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.132890365448505,
+     "sobre": 0.015625,
+     "esp": 0.9427609427609428,
+     "viola": 3
+    },
+    {
+     "costo": 28.237113402061855,
+     "perdidas": 68,
+     "aReg": 51,
+     "nU": 154,
+     "rev": 0.12980769230769232,
+     "sobre": 0.125,
+     "esp": 0.5913461538461539,
+     "viola": 70
+    }
+   ],
+   "acuerdo": [
+    0.8,
+    0.8471760797342193,
+    0.5
+   ],
+   "rev120": 0.041666666666666664,
+   "dist120": {
+    "Regular": 49,
+    "Preferente": 40,
+    "Urgente": 26,
+    "Revisión humana": 5
+   }
+  },
+  {
+   "modelo": "potion",
+   "clf": "lightgbm",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.375,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.3,
+     "sobre": 0,
+     "esp": 0.8,
+     "viola": 0
+    },
+    {
+     "costo": 1.3093525179856116,
+     "perdidas": 5,
+     "aReg": 1,
+     "nU": 150,
+     "rev": 0.6212624584717608,
+     "sobre": 0.0234375,
+     "esp": 0.6531986531986532,
+     "viola": 8
+    },
+    {
+     "costo": 1.6804123711340206,
+     "perdidas": 6,
+     "aReg": 1,
+     "nU": 154,
+     "rev": 0.5528846153846154,
+     "sobre": 0.15,
+     "esp": 0.5913461538461539,
+     "viola": 8
+    }
+   ],
+   "acuerdo": [
+    0.625,
+    0.32558139534883723,
+    0.35096153846153844
+   ],
+   "rev120": 0.1,
+   "dist120": {
+    "Regular": 45,
+    "Preferente": 40,
+    "Urgente": 23,
+    "Revisión humana": 12
+   }
+  },
+  {
+   "modelo": "potion",
+   "clf": "lightgbm",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.175,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.1,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.34532374100719426,
+     "perdidas": 3,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.11627906976744186,
+     "sobre": 0.0234375,
+     "esp": 0.9461279461279462,
+     "viola": 6
+    },
+    {
+     "costo": 27.551546391752577,
+     "perdidas": 69,
+     "aReg": 49,
+     "nU": 154,
+     "rev": 0.12980769230769232,
+     "sobre": 0.15,
+     "esp": 0.6201923076923077,
+     "viola": 71
+    }
+   ],
+   "acuerdo": [
+    0.825,
+    0.8338870431893688,
+    0.47115384615384615
+   ],
+   "rev120": 0.03333333333333333,
+   "dist120": {
+    "Regular": 49,
+    "Preferente": 42,
+    "Urgente": 25,
+    "Revisión humana": 4
+   }
+  },
+  {
+   "modelo": "potion",
+   "clf": "svm",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.875,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.725,
+     "sobre": 0,
+     "esp": 0.475,
+     "viola": 0
+    },
+    {
+     "costo": 0.9784172661870504,
+     "perdidas": 2,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.8338870431893688,
+     "sobre": 0,
+     "esp": 0.5387205387205387,
+     "viola": 3
+    },
+    {
+     "costo": 0.9896907216494846,
+     "perdidas": 2,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.75,
+     "sobre": 0.05,
+     "esp": 0.5336538461538461,
+     "viola": 4
+    }
+   ],
+   "acuerdo": [
+    0.125,
+    0.16279069767441862,
+    0.21153846153846154
+   ],
+   "rev120": 0.8333333333333334,
+   "dist120": {
+    "Revisión humana": 100,
+    "Preferente": 17,
+    "Urgente": 3
+   }
+  },
+  {
+   "modelo": "potion",
+   "clf": "svm",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.275,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.125,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.1906474820143885,
+     "perdidas": 1,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.1461794019933555,
+     "sobre": 0,
+     "esp": 0.9292929292929293,
+     "viola": 2
+    },
+    {
+     "costo": 32.16494845360825,
+     "perdidas": 78,
+     "aReg": 58,
+     "nU": 154,
+     "rev": 0.17307692307692307,
+     "sobre": 0.05,
+     "esp": 0.6009615384615384,
+     "viola": 80
+    }
+   ],
+   "acuerdo": [
+    0.725,
+    0.8438538205980066,
+    0.4230769230769231
+   ],
+   "rev120": 0.14166666666666666,
+   "dist120": {
+    "Regular": 35,
+    "Revisión humana": 17,
+    "Preferente": 44,
+    "Urgente": 24
+   }
+  },
+  {
+   "modelo": "potion",
+   "clf": "knn",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 1,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.95,
+     "sobre": 0,
+     "esp": 0.45,
+     "viola": 0
+    },
+    {
+     "costo": 1.0503597122302157,
+     "perdidas": 2,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.8737541528239202,
+     "sobre": 0,
+     "esp": 0.4478114478114478,
+     "viola": 6
+    },
+    {
+     "costo": 0.9226804123711341,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.9038461538461539,
+     "sobre": 0,
+     "esp": 0.4230769230769231,
+     "viola": 2
+    }
+   ],
+   "acuerdo": [
+    0,
+    0.08970099667774087,
+    0.07692307692307693
+   ],
+   "rev120": 0.31666666666666665,
+   "dist120": {
+    "Regular": 36,
+    "Revisión humana": 38,
+    "Preferente": 29,
+    "Urgente": 17
+   }
+  },
+  {
+   "modelo": "potion",
+   "clf": "knn",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.2,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.15,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.21942446043165467,
+     "perdidas": 1,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.15282392026578073,
+     "sobre": 0,
+     "esp": 0.9090909090909091,
+     "viola": 3
+    },
+    {
+     "costo": 43.51546391752577,
+     "perdidas": 100,
+     "aReg": 80,
+     "nU": 154,
+     "rev": 0.20192307692307693,
+     "sobre": 0,
+     "esp": 0.5336538461538461,
+     "viola": 102
+    }
+   ],
+   "acuerdo": [
+    0.8,
+    0.813953488372093,
+    0.2980769230769231
+   ],
+   "rev120": 0.05,
+   "dist120": {
+    "Regular": 50,
+    "Preferente": 39,
+    "Urgente": 25,
+    "Revisión humana": 6
+   }
+  },
+  {
+   "modelo": "potion",
+   "clf": "rf",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 1,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 1,
+     "sobre": 0,
+     "esp": 0.7,
+     "viola": 0
+    },
+    {
+     "costo": 0.9892086330935251,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.9900332225913622,
+     "sobre": 0,
+     "esp": 0.5252525252525253,
+     "viola": 0
+    },
+    {
+     "costo": 0.9948453608247423,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.9951923076923077,
+     "sobre": 0,
+     "esp": 0.46634615384615385,
+     "viola": 0
+    }
+   ],
+   "acuerdo": [
+    0,
+    0.026578073089700997,
+    0.004807692307692308
+   ],
+   "rev120": 0.8583333333333333,
+   "dist120": {
+    "Revisión humana": 103,
+    "Urgente": 17
+   }
+  },
+  {
+   "modelo": "potion",
+   "clf": "rf",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.175,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.175,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.14028776978417265,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.17275747508305647,
+     "sobre": 0,
+     "esp": 0.9090909090909091,
+     "viola": 0
+    },
+    {
+     "costo": 43.53092783505155,
+     "perdidas": 100,
+     "aReg": 80,
+     "nU": 154,
+     "rev": 0.22596153846153846,
+     "sobre": 0,
+     "esp": 0.5,
+     "viola": 100
+    }
+   ],
+   "acuerdo": [
+    0.825,
+    0.8305647840531561,
+    0.2932692307692308
+   ],
+   "rev120": 0.16666666666666666,
+   "dist120": {
+    "Regular": 45,
+    "Revisión humana": 20,
+    "Preferente": 30,
+    "Urgente": 25
+   }
+  },
+  {
+   "modelo": "e5-small",
+   "clf": "logistica",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.9,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.8,
+     "sobre": 0.0625,
+     "esp": 0.575,
+     "viola": 0
+    },
+    {
+     "costo": 0.6438848920863309,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.5780730897009967,
+     "sobre": 0.0703125,
+     "esp": 0.5824915824915825,
+     "viola": 2
+    },
+    {
+     "costo": 0.5257731958762887,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.49038461538461536,
+     "sobre": 0.1,
+     "esp": 0.6634615384615384,
+     "viola": 1
+    }
+   ],
+   "acuerdo": [
+    0.15,
+    0.39867109634551495,
+    0.47596153846153844
+   ],
+   "rev120": 0.7833333333333333,
+   "dist120": {
+    "Revisión humana": 94,
+    "Urgente": 26
+   }
+  },
+  {
+   "modelo": "e5-small",
+   "clf": "logistica",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.25,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.15,
+     "sobre": 0.0625,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.14028776978417265,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.08305647840531562,
+     "sobre": 0.0703125,
+     "esp": 0.9124579124579124,
+     "viola": 2
+    },
+    {
+     "costo": 15.84020618556701,
+     "perdidas": 44,
+     "aReg": 27,
+     "nU": 154,
+     "rev": 0.11538461538461539,
+     "sobre": 0.1,
+     "esp": 0.5336538461538461,
+     "viola": 45
+    }
+   ],
+   "acuerdo": [
+    0.8,
+    0.8803986710963455,
+    0.6394230769230769
+   ],
+   "rev120": 0.13333333333333333,
+   "dist120": {
+    "Regular": 45,
+    "Revisión humana": 16,
+    "Urgente": 33,
+    "Preferente": 26
+   }
+  },
+  {
+   "modelo": "e5-small",
+   "clf": "mlp",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.95,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.95,
+     "sobre": 0,
+     "esp": 0.7,
+     "viola": 0
+    },
+    {
+     "costo": 0.8165467625899281,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.8039867109634552,
+     "sobre": 0.015625,
+     "esp": 0.7070707070707071,
+     "viola": 1
+    },
+    {
+     "costo": 0.7577319587628866,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.7451923076923077,
+     "sobre": 0.05,
+     "esp": 0.6923076923076923,
+     "viola": 0
+    }
+   ],
+   "acuerdo": [
+    0.05,
+    0.19933554817275748,
+    0.23557692307692307
+   ],
+   "rev120": 0.9333333333333333,
+   "dist120": {
+    "Revisión humana": 112,
+    "Urgente": 8
+   }
+  },
+  {
+   "modelo": "e5-small",
+   "clf": "mlp",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.175,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.175,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.12949640287769784,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.1362126245847176,
+     "sobre": 0.015625,
+     "esp": 0.9124579124579124,
+     "viola": 1
+    },
+    {
+     "costo": 31.02061855670103,
+     "perdidas": 75,
+     "aReg": 56,
+     "nU": 154,
+     "rev": 0.16826923076923078,
+     "sobre": 0.05,
+     "esp": 0.6153846153846154,
+     "viola": 75
+    }
+   ],
+   "acuerdo": [
+    0.825,
+    0.8538205980066446,
+    0.4519230769230769
+   ],
+   "rev120": 0.175,
+   "dist120": {
+    "Regular": 45,
+    "Revisión humana": 21,
+    "Urgente": 25,
+    "Preferente": 29
+   }
+  },
+  {
+   "modelo": "e5-small",
+   "clf": "hgb",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.35,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.325,
+     "sobre": 0,
+     "esp": 0.875,
+     "viola": 0
+    },
+    {
+     "costo": 1.2985611510791366,
+     "perdidas": 7,
+     "aReg": 1,
+     "nU": 150,
+     "rev": 0.45514950166112955,
+     "sobre": 0.0546875,
+     "esp": 0.6430976430976431,
+     "viola": 9
+    },
+    {
+     "costo": 1.9381443298969072,
+     "perdidas": 10,
+     "aReg": 1,
+     "nU": 154,
+     "rev": 0.41346153846153844,
+     "sobre": 0.15,
+     "esp": 0.5673076923076923,
+     "viola": 11
+    }
+   ],
+   "acuerdo": [
+    0.65,
+    0.48172757475083056,
+    0.47596153846153844
+   ],
+   "rev120": 0.10833333333333334,
+   "dist120": {
+    "Regular": 47,
+    "Preferente": 37,
+    "Urgente": 23,
+    "Revisión humana": 13
+   }
+  },
+  {
+   "modelo": "e5-small",
+   "clf": "hgb",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.125,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.1,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.2158273381294964,
+     "perdidas": 1,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.10631229235880399,
+     "sobre": 0.0546875,
+     "esp": 0.9259259259259259,
+     "viola": 3
+    },
+    {
+     "costo": 19.97938144329897,
+     "perdidas": 52,
+     "aReg": 35,
+     "nU": 154,
+     "rev": 0.09615384615384616,
+     "sobre": 0.15,
+     "esp": 0.6201923076923077,
+     "viola": 52
+    }
+   ],
+   "acuerdo": [
+    0.875,
+    0.8471760797342193,
+    0.5913461538461539
+   ],
+   "rev120": 0.03333333333333333,
+   "dist120": {
+    "Regular": 51,
+    "Preferente": 40,
+    "Urgente": 25,
+    "Revisión humana": 4
+   }
+  },
+  {
+   "modelo": "e5-small",
+   "clf": "xgboost",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.625,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.55,
+     "sobre": 0,
+     "esp": 0.9,
+     "viola": 0
+    },
+    {
+     "costo": 0.8165467625899281,
+     "perdidas": 3,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.5514950166112956,
+     "sobre": 0.046875,
+     "esp": 0.6565656565656566,
+     "viola": 5
+    },
+    {
+     "costo": 1.3402061855670102,
+     "perdidas": 8,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.47115384615384615,
+     "sobre": 0.1,
+     "esp": 0.5769230769230769,
+     "viola": 9
+    }
+   ],
+   "acuerdo": [
+    0.375,
+    0.4019933554817276,
+    0.4519230769230769
+   ],
+   "rev120": 0.18333333333333332,
+   "dist120": {
+    "Regular": 42,
+    "Preferente": 33,
+    "Urgente": 23,
+    "Revisión humana": 22
+   }
+  },
+  {
+   "modelo": "e5-small",
+   "clf": "xgboost",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.225,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.15,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.2805755395683453,
+     "perdidas": 2,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.10963455149501661,
+     "sobre": 0.046875,
+     "esp": 0.9124579124579124,
+     "viola": 4
+    },
+    {
+     "costo": 20.067010309278352,
+     "perdidas": 53,
+     "aReg": 35,
+     "nU": 154,
+     "rev": 0.11057692307692307,
+     "sobre": 0.1,
+     "esp": 0.6057692307692307,
+     "viola": 54
+    }
+   ],
+   "acuerdo": [
+    0.775,
+    0.8438538205980066,
+    0.5961538461538461
+   ],
+   "rev120": 0.05,
+   "dist120": {
+    "Regular": 49,
+    "Preferente": 40,
+    "Urgente": 25,
+    "Revisión humana": 6
+   }
+  },
+  {
+   "modelo": "e5-small",
+   "clf": "lightgbm",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.325,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.3,
+     "sobre": 0,
+     "esp": 0.85,
+     "viola": 0
+    },
+    {
+     "costo": 0.6007194244604317,
+     "perdidas": 1,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.4584717607973422,
+     "sobre": 0.03125,
+     "esp": 0.6397306397306397,
+     "viola": 2
+    },
+    {
+     "costo": 1.597938144329897,
+     "perdidas": 11,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.38461538461538464,
+     "sobre": 0.125,
+     "esp": 0.5913461538461539,
+     "viola": 13
+    }
+   ],
+   "acuerdo": [
+    0.675,
+    0.5149501661129569,
+    0.5048076923076923
+   ],
+   "rev120": 0.1,
+   "dist120": {
+    "Regular": 46,
+    "Preferente": 39,
+    "Urgente": 23,
+    "Revisión humana": 12
+   },
+   "ic": [
+    [
+     0.2,
+     0.475
+    ],
+    [
+     0.4258064516129032,
+     0.7806451612903227
+    ],
+    [
+     0.36597938144329895,
+     2.077319587628866
+    ]
+   ]
+  },
+  {
+   "modelo": "e5-small",
+   "clf": "lightgbm",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.125,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.1,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.11870503597122302,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.10299003322259136,
+     "sobre": 0.03125,
+     "esp": 0.9124579124579124,
+     "viola": 1
+    },
+    {
+     "costo": 18.221649484536083,
+     "perdidas": 51,
+     "aReg": 31,
+     "nU": 154,
+     "rev": 0.10096153846153846,
+     "sobre": 0.125,
+     "esp": 0.6057692307692307,
+     "viola": 52
+    }
+   ],
+   "acuerdo": [
+    0.875,
+    0.8737541528239202,
+    0.5961538461538461
+   ],
+   "rev120": 0.03333333333333333,
+   "dist120": {
+    "Regular": 51,
+    "Preferente": 40,
+    "Urgente": 25,
+    "Revisión humana": 4
+   }
+  },
+  {
+   "modelo": "e5-small",
+   "clf": "svm",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 1,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 1,
+     "sobre": 0,
+     "esp": 0.45,
+     "viola": 0
+    },
+    {
+     "costo": 0.8489208633093526,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.8272425249169435,
+     "sobre": 0.0234375,
+     "esp": 0.5387205387205387,
+     "viola": 1
+    },
+    {
+     "costo": 0.7319587628865979,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.7211538461538461,
+     "sobre": 0.05,
+     "esp": 0.5673076923076923,
+     "viola": 0
+    }
+   ],
+   "acuerdo": [
+    0,
+    0.17275747508305647,
+    0.25961538461538464
+   ],
+   "rev120": 1,
+   "dist120": {
+    "Revisión humana": 120
+   }
+  },
+  {
+   "modelo": "e5-small",
+   "clf": "svm",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.175,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.175,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.1366906474820144,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.1362126245847176,
+     "sobre": 0.0234375,
+     "esp": 0.936026936026936,
+     "viola": 1
+    },
+    {
+     "costo": 28.95360824742268,
+     "perdidas": 71,
+     "aReg": 52,
+     "nU": 154,
+     "rev": 0.16346153846153846,
+     "sobre": 0.05,
+     "esp": 0.6009615384615384,
+     "viola": 71
+    }
+   ],
+   "acuerdo": [
+    0.825,
+    0.8504983388704319,
+    0.47596153846153844
+   ],
+   "rev120": 0.175,
+   "dist120": {
+    "Regular": 45,
+    "Revisión humana": 21,
+    "Preferente": 30,
+    "Urgente": 24
+   }
+  },
+  {
+   "modelo": "e5-small",
+   "clf": "knn",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 1,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 1,
+     "sobre": 0,
+     "esp": 0.4,
+     "viola": 0
+    },
+    {
+     "costo": 1.0935251798561152,
+     "perdidas": 3,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.840531561461794,
+     "sobre": 0.015625,
+     "esp": 0.37373737373737376,
+     "viola": 5
+    },
+    {
+     "costo": 0.9020618556701031,
+     "perdidas": 1,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.7884615384615384,
+     "sobre": 0,
+     "esp": 0.4567307692307692,
+     "viola": 2
+    }
+   ],
+   "acuerdo": [
+    0,
+    0.12624584717607973,
+    0.18269230769230768
+   ],
+   "rev120": 0.3333333333333333,
+   "dist120": {
+    "Regular": 36,
+    "Revisión humana": 40,
+    "Preferente": 27,
+    "Urgente": 17
+   }
+  },
+  {
+   "modelo": "e5-small",
+   "clf": "knn",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.175,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.175,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.1510791366906475,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.1461794019933555,
+     "sobre": 0.015625,
+     "esp": 0.9090909090909091,
+     "viola": 0
+    },
+    {
+     "costo": 36.154639175257735,
+     "perdidas": 85,
+     "aReg": 66,
+     "nU": 154,
+     "rev": 0.15865384615384615,
+     "sobre": 0,
+     "esp": 0.5384615384615384,
+     "viola": 86
+    }
+   ],
+   "acuerdo": [
+    0.825,
+    0.8305647840531561,
+    0.40865384615384615
+   ],
+   "rev120": 0.058333333333333334,
+   "dist120": {
+    "Regular": 51,
+    "Preferente": 37,
+    "Urgente": 25,
+    "Revisión humana": 7
+   }
+  },
+  {
+   "modelo": "e5-small",
+   "clf": "rf",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 1,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 1,
+     "sobre": 0,
+     "esp": 0.7,
+     "viola": 0
+    },
+    {
+     "costo": 0.9748201438848921,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.9767441860465116,
+     "sobre": 0,
+     "esp": 0.5151515151515151,
+     "viola": 0
+    },
+    {
+     "costo": 0.9690721649484536,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.9711538461538461,
+     "sobre": 0,
+     "esp": 0.4855769230769231,
+     "viola": 0
+    }
+   ],
+   "acuerdo": [
+    0,
+    0.03986710963455149,
+    0.028846153846153848
+   ],
+   "rev120": 0.8583333333333333,
+   "dist120": {
+    "Revisión humana": 103,
+    "Urgente": 17
+   }
+  },
+  {
+   "modelo": "e5-small",
+   "clf": "rf",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.175,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.175,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.14028776978417265,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.17275747508305647,
+     "sobre": 0,
+     "esp": 0.9090909090909091,
+     "viola": 0
+    },
+    {
+     "costo": 43.01030927835052,
+     "perdidas": 99,
+     "aReg": 79,
+     "nU": 154,
+     "rev": 0.22115384615384615,
+     "sobre": 0,
+     "esp": 0.5,
+     "viola": 99
+    }
+   ],
+   "acuerdo": [
+    0.825,
+    0.8305647840531561,
+    0.30288461538461536
+   ],
+   "rev120": 0.16666666666666666,
+   "dist120": {
+    "Regular": 45,
+    "Revisión humana": 20,
+    "Preferente": 30,
+    "Urgente": 25
+   }
+  },
+  {
+   "modelo": "e5-base",
+   "clf": "logistica",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.9,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.85,
+     "sobre": 0.03125,
+     "esp": 0.525,
+     "viola": 0
+    },
+    {
+     "costo": 0.6798561151079137,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.6710963455149501,
+     "sobre": 0.0234375,
+     "esp": 0.6195286195286195,
+     "viola": 0
+    },
+    {
+     "costo": 0.5463917525773195,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.5384615384615384,
+     "sobre": 0.05,
+     "esp": 0.6538461538461539,
+     "viola": 0
+    }
+   ],
+   "acuerdo": [
+    0.125,
+    0.33222591362126247,
+    0.4519230769230769
+   ],
+   "rev120": 0.85,
+   "dist120": {
+    "Revisión humana": 102,
+    "Urgente": 18
+   }
+  },
+  {
+   "modelo": "e5-base",
+   "clf": "logistica",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.225,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.175,
+     "sobre": 0.03125,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.09352517985611511,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.09966777408637874,
+     "sobre": 0.0234375,
+     "esp": 0.9124579124579124,
+     "viola": 0
+    },
+    {
+     "costo": 21.685567010309278,
+     "perdidas": 53,
+     "aReg": 39,
+     "nU": 154,
+     "rev": 0.11538461538461539,
+     "sobre": 0.05,
+     "esp": 0.5192307692307693,
+     "viola": 53
+    }
+   ],
+   "acuerdo": [
+    0.8,
+    0.8903654485049833,
+    0.6201923076923077
+   ],
+   "rev120": 0.16666666666666666,
+   "dist120": {
+    "Regular": 45,
+    "Revisión humana": 20,
+    "Urgente": 27,
+    "Preferente": 28
+   }
+  },
+  {
+   "modelo": "e5-base",
+   "clf": "mlp",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.925,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.925,
+     "sobre": 0,
+     "esp": 0.625,
+     "viola": 0
+    },
+    {
+     "costo": 0.7230215827338129,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.7109634551495017,
+     "sobre": 0.0234375,
+     "esp": 0.6599326599326599,
+     "viola": 0
+    },
+    {
+     "costo": 0.6752577319587629,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.6875,
+     "sobre": 0,
+     "esp": 0.6201923076923077,
+     "viola": 0
+    }
+   ],
+   "acuerdo": [
+    0.075,
+    0.292358803986711,
+    0.3125
+   ],
+   "rev120": 0.9083333333333333,
+   "dist120": {
+    "Revisión humana": 109,
+    "Urgente": 11
+   }
+  },
+  {
+   "modelo": "e5-base",
+   "clf": "mlp",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.175,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.175,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.1079136690647482,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.11295681063122924,
+     "sobre": 0.0234375,
+     "esp": 0.9158249158249159,
+     "viola": 0
+    },
+    {
+     "costo": 30.561855670103093,
+     "perdidas": 71,
+     "aReg": 56,
+     "nU": 154,
+     "rev": 0.14903846153846154,
+     "sobre": 0,
+     "esp": 0.5625,
+     "viola": 71
+    }
+   ],
+   "acuerdo": [
+    0.825,
+    0.8770764119601329,
+    0.5096153846153846
+   ],
+   "rev120": 0.175,
+   "dist120": {
+    "Regular": 45,
+    "Revisión humana": 21,
+    "Urgente": 25,
+    "Preferente": 29
+   }
+  },
+  {
+   "modelo": "e5-base",
+   "clf": "hgb",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 2.7,
+     "perdidas": 1,
+     "aReg": 1,
+     "nU": 8,
+     "rev": 0.15,
+     "sobre": 0,
+     "esp": 0.85,
+     "viola": 0
+    },
+    {
+     "costo": 1.9712230215827338,
+     "perdidas": 7,
+     "aReg": 3,
+     "nU": 150,
+     "rev": 0.4053156146179402,
+     "sobre": 0.0859375,
+     "esp": 0.6565656565656566,
+     "viola": 7
+    },
+    {
+     "costo": 2.484536082474227,
+     "perdidas": 20,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.3798076923076923,
+     "sobre": 0.05,
+     "esp": 0.5528846153846154,
+     "viola": 21
+    }
+   ],
+   "acuerdo": [
+    0.775,
+    0.521594684385382,
+    0.4951923076923077
+   ],
+   "rev120": 0.05,
+   "dist120": {
+    "Regular": 51,
+    "Preferente": 40,
+    "Urgente": 23,
+    "Revisión humana": 6
+   }
+  },
+  {
+   "modelo": "e5-base",
+   "clf": "hgb",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.15,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.1,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.29136690647482016,
+     "perdidas": 2,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.07641196013289037,
+     "sobre": 0.0859375,
+     "esp": 0.9326599326599326,
+     "viola": 2
+    },
+    {
+     "costo": 20.221649484536083,
+     "perdidas": 63,
+     "aReg": 33,
+     "nU": 154,
+     "rev": 0.07692307692307693,
+     "sobre": 0.05,
+     "esp": 0.5817307692307693,
+     "viola": 64
+    }
+   ],
+   "acuerdo": [
+    0.85,
+    0.8837209302325582,
+    0.5913461538461539
+   ],
+   "rev120": 0.03333333333333333,
+   "dist120": {
+    "Regular": 51,
+    "Preferente": 40,
+    "Urgente": 25,
+    "Revisión humana": 4
+   }
+  },
+  {
+   "modelo": "e5-base",
+   "clf": "xgboost",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.45,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.425,
+     "sobre": 0,
+     "esp": 0.875,
+     "viola": 0
+    },
+    {
+     "costo": 1.3741007194244603,
+     "perdidas": 3,
+     "aReg": 2,
+     "nU": 150,
+     "rev": 0.5182724252491694,
+     "sobre": 0.0703125,
+     "esp": 0.6734006734006734,
+     "viola": 3
+    },
+    {
+     "costo": 1.2938144329896908,
+     "perdidas": 8,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.46634615384615385,
+     "sobre": 0.025,
+     "esp": 0.5384615384615384,
+     "viola": 8
+    }
+   ],
+   "acuerdo": [
+    0.55,
+    0.45182724252491696,
+    0.47596153846153844
+   ],
+   "rev120": 0.14166666666666666,
+   "dist120": {
+    "Regular": 48,
+    "Preferente": 34,
+    "Revisión humana": 17,
+    "Urgente": 21
+   }
+  },
+  {
+   "modelo": "e5-base",
+   "clf": "xgboost",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.2,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.175,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.21223021582733814,
+     "perdidas": 1,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.09634551495016612,
+     "sobre": 0.0703125,
+     "esp": 0.9225589225589226,
+     "viola": 1
+    },
+    {
+     "costo": 21.144329896907216,
+     "perdidas": 56,
+     "aReg": 37,
+     "nU": 154,
+     "rev": 0.09134615384615384,
+     "sobre": 0.025,
+     "esp": 0.5961538461538461,
+     "viola": 56
+    }
+   ],
+   "acuerdo": [
+    0.8,
+    0.8770764119601329,
+    0.6201923076923077
+   ],
+   "rev120": 0.058333333333333334,
+   "dist120": {
+    "Regular": 50,
+    "Preferente": 38,
+    "Urgente": 25,
+    "Revisión humana": 7
+   }
+  },
+  {
+   "modelo": "e5-base",
+   "clf": "lightgbm",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.225,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.175,
+     "sobre": 0,
+     "esp": 0.825,
+     "viola": 0
+    },
+    {
+     "costo": 1.8848920863309353,
+     "perdidas": 6,
+     "aReg": 3,
+     "nU": 150,
+     "rev": 0.4119601328903654,
+     "sobre": 0.0703125,
+     "esp": 0.6868686868686869,
+     "viola": 6
+    },
+    {
+     "costo": 2.670103092783505,
+     "perdidas": 18,
+     "aReg": 1,
+     "nU": 154,
+     "rev": 0.3894230769230769,
+     "sobre": 0.025,
+     "esp": 0.6153846153846154,
+     "viola": 19
+    }
+   ],
+   "acuerdo": [
+    0.775,
+    0.5282392026578073,
+    0.5096153846153846
+   ],
+   "rev120": 0.058333333333333334,
+   "dist120": {
+    "Regular": 49,
+    "Preferente": 40,
+    "Urgente": 24,
+    "Revisión humana": 7
+   }
+  },
+  {
+   "modelo": "e5-base",
+   "clf": "lightgbm",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.15,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.1,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.5719424460431655,
+     "perdidas": 2,
+     "aReg": 1,
+     "nU": 150,
+     "rev": 0.08970099667774087,
+     "sobre": 0.0703125,
+     "esp": 0.9427609427609428,
+     "viola": 2
+    },
+    {
+     "costo": 20.40721649484536,
+     "perdidas": 57,
+     "aReg": 35,
+     "nU": 154,
+     "rev": 0.07692307692307693,
+     "sobre": 0.025,
+     "esp": 0.6201923076923077,
+     "viola": 58
+    }
+   ],
+   "acuerdo": [
+    0.85,
+    0.8770764119601329,
+    0.6298076923076923
+   ],
+   "rev120": 0.03333333333333333,
+   "dist120": {
+    "Regular": 50,
+    "Preferente": 41,
+    "Urgente": 25,
+    "Revisión humana": 4
+   }
+  },
+  {
+   "modelo": "e5-base",
+   "clf": "svm",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.975,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.975,
+     "sobre": 0,
+     "esp": 0.45,
+     "viola": 0
+    },
+    {
+     "costo": 0.8165467625899281,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.8073089700996677,
+     "sobre": 0.015625,
+     "esp": 0.5521885521885522,
+     "viola": 0
+    },
+    {
+     "costo": 0.7061855670103093,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.7211538461538461,
+     "sobre": 0,
+     "esp": 0.5769230769230769,
+     "viola": 0
+    }
+   ],
+   "acuerdo": [
+    0.025,
+    0.19933554817275748,
+    0.27403846153846156
+   ],
+   "rev120": 0.9833333333333333,
+   "dist120": {
+    "Revisión humana": 118,
+    "Urgente": 2
+   }
+  },
+  {
+   "modelo": "e5-base",
+   "clf": "svm",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.175,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.175,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.1223021582733813,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.132890365448505,
+     "sobre": 0.015625,
+     "esp": 0.936026936026936,
+     "viola": 0
+    },
+    {
+     "costo": 28.309278350515463,
+     "perdidas": 69,
+     "aReg": 51,
+     "nU": 154,
+     "rev": 0.16346153846153846,
+     "sobre": 0,
+     "esp": 0.5865384615384616,
+     "viola": 69
+    }
+   ],
+   "acuerdo": [
+    0.825,
+    0.8604651162790697,
+    0.5
+   ],
+   "rev120": 0.175,
+   "dist120": {
+    "Regular": 45,
+    "Revisión humana": 21,
+    "Preferente": 30,
+    "Urgente": 24
+   }
+  },
+  {
+   "modelo": "e5-base",
+   "clf": "knn",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.975,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.925,
+     "sobre": 0,
+     "esp": 0.4,
+     "viola": 0
+    },
+    {
+     "costo": 1.0107913669064748,
+     "perdidas": 2,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.8438538205980066,
+     "sobre": 0.015625,
+     "esp": 0.38047138047138046,
+     "viola": 4
+    },
+    {
+     "costo": 0.8195876288659794,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.8028846153846154,
+     "sobre": 0.025,
+     "esp": 0.3894230769230769,
+     "viola": 0
+    }
+   ],
+   "acuerdo": [
+    0.025,
+    0.12956810631229235,
+    0.1778846153846154
+   ],
+   "rev120": 0.30833333333333335,
+   "dist120": {
+    "Regular": 36,
+    "Revisión humana": 37,
+    "Preferente": 30,
+    "Urgente": 17
+   }
+  },
+  {
+   "modelo": "e5-base",
+   "clf": "knn",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.2,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.15,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.20503597122302158,
+     "perdidas": 1,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.13953488372093023,
+     "sobre": 0.015625,
+     "esp": 0.9090909090909091,
+     "viola": 1
+    },
+    {
+     "costo": 35.74742268041237,
+     "perdidas": 85,
+     "aReg": 65,
+     "nU": 154,
+     "rev": 0.15384615384615385,
+     "sobre": 0.025,
+     "esp": 0.5192307692307693,
+     "viola": 85
+    }
+   ],
+   "acuerdo": [
+    0.8,
+    0.840531561461794,
+    0.4182692307692308
+   ],
+   "rev120": 0.05,
+   "dist120": {
+    "Regular": 50,
+    "Preferente": 39,
+    "Urgente": 25,
+    "Revisión humana": 6
+   }
+  },
+  {
+   "modelo": "e5-base",
+   "clf": "rf",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 1,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 1,
+     "sobre": 0,
+     "esp": 0.75,
+     "viola": 0
+    },
+    {
+     "costo": 0.9568345323741008,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.9601328903654485,
+     "sobre": 0,
+     "esp": 0.5353535353535354,
+     "viola": 0
+    },
+    {
+     "costo": 0.9639175257731959,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.9663461538461539,
+     "sobre": 0,
+     "esp": 0.47596153846153844,
+     "viola": 0
+    }
+   ],
+   "acuerdo": [
+    0,
+    0.05647840531561462,
+    0.03365384615384615
+   ],
+   "rev120": 0.8583333333333333,
+   "dist120": {
+    "Revisión humana": 103,
+    "Urgente": 17
+   }
+  },
+  {
+   "modelo": "e5-base",
+   "clf": "rf",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.175,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.175,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.1366906474820144,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.16943521594684385,
+     "sobre": 0,
+     "esp": 0.9057239057239057,
+     "viola": 0
+    },
+    {
+     "costo": 41.98453608247423,
+     "perdidas": 97,
+     "aReg": 77,
+     "nU": 154,
+     "rev": 0.22596153846153846,
+     "sobre": 0,
+     "esp": 0.4951923076923077,
+     "viola": 97
+    }
+   ],
+   "acuerdo": [
+    0.825,
+    0.8338870431893688,
+    0.3076923076923077
+   ],
+   "rev120": 0.16666666666666666,
+   "dist120": {
+    "Regular": 45,
+    "Revisión humana": 20,
+    "Preferente": 30,
+    "Urgente": 25
+   }
+  },
+  {
+   "modelo": "bge-m3",
+   "clf": "logistica",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.925,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.875,
+     "sobre": 0.03125,
+     "esp": 0.6,
+     "viola": 0
+    },
+    {
+     "costo": 0.697841726618705,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.6910299003322259,
+     "sobre": 0.015625,
+     "esp": 0.6666666666666666,
+     "viola": 1
+    },
+    {
+     "costo": 0.6443298969072165,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.6394230769230769,
+     "sobre": 0.05,
+     "esp": 0.6778846153846154,
+     "viola": 0
+    }
+   ],
+   "acuerdo": [
+    0.1,
+    0.31561461794019935,
+    0.35096153846153844
+   ],
+   "rev120": 0.9,
+   "dist120": {
+    "Revisión humana": 108,
+    "Urgente": 12
+   }
+  },
+  {
+   "modelo": "bge-m3",
+   "clf": "logistica",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.225,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.175,
+     "sobre": 0.03125,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.08992805755395683,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.10299003322259136,
+     "sobre": 0.015625,
+     "esp": 0.9225589225589226,
+     "viola": 1
+    },
+    {
+     "costo": 27.061855670103093,
+     "perdidas": 65,
+     "aReg": 49,
+     "nU": 154,
+     "rev": 0.1346153846153846,
+     "sobre": 0.05,
+     "esp": 0.5817307692307693,
+     "viola": 65
+    }
+   ],
+   "acuerdo": [
+    0.8,
+    0.893687707641196,
+    0.5432692307692307
+   ],
+   "rev120": 0.175,
+   "dist120": {
+    "Regular": 45,
+    "Revisión humana": 21,
+    "Preferente": 29,
+    "Urgente": 25
+   }
+  },
+  {
+   "modelo": "bge-m3",
+   "clf": "mlp",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.9,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.8,
+     "sobre": 0.0625,
+     "esp": 0.775,
+     "viola": 0
+    },
+    {
+     "costo": 0.6115107913669064,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.6013289036544851,
+     "sobre": 0.03125,
+     "esp": 0.7643097643097643,
+     "viola": 0
+    },
+    {
+     "costo": 0.5515463917525774,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.5096153846153846,
+     "sobre": 0.125,
+     "esp": 0.7115384615384616,
+     "viola": 0
+    }
+   ],
+   "acuerdo": [
+    0.15,
+    0.39867109634551495,
+    0.46634615384615385
+   ],
+   "rev120": 0.8166666666666667,
+   "dist120": {
+    "Revisión humana": 98,
+    "Urgente": 22
+   }
+  },
+  {
+   "modelo": "bge-m3",
+   "clf": "mlp",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.275,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.175,
+     "sobre": 0.0625,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.07913669064748201,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.08305647840531562,
+     "sobre": 0.03125,
+     "esp": 0.9326599326599326,
+     "viola": 0
+    },
+    {
+     "costo": 22.427835051546392,
+     "perdidas": 52,
+     "aReg": 41,
+     "nU": 154,
+     "rev": 0.10096153846153846,
+     "sobre": 0.125,
+     "esp": 0.6490384615384616,
+     "viola": 52
+    }
+   ],
+   "acuerdo": [
+    0.775,
+    0.9102990033222591,
+    0.625
+   ],
+   "rev120": 0.16666666666666666,
+   "dist120": {
+    "Regular": 45,
+    "Revisión humana": 20,
+    "Urgente": 28,
+    "Preferente": 27
+   }
+  },
+  {
+   "modelo": "bge-m3",
+   "clf": "hgb",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.2,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.175,
+     "sobre": 0,
+     "esp": 0.85,
+     "viola": 0
+    },
+    {
+     "costo": 1.276978417266187,
+     "perdidas": 5,
+     "aReg": 1,
+     "nU": 150,
+     "rev": 0.3853820598006645,
+     "sobre": 0.0546875,
+     "esp": 0.6936026936026936,
+     "viola": 9
+    },
+    {
+     "costo": 2.283505154639175,
+     "perdidas": 10,
+     "aReg": 2,
+     "nU": 154,
+     "rev": 0.40384615384615385,
+     "sobre": 0.025,
+     "esp": 0.6394230769230769,
+     "viola": 10
+    }
+   ],
+   "acuerdo": [
+    0.8,
+    0.5415282392026578,
+    0.5240384615384616
+   ],
+   "rev120": 0.058333333333333334,
+   "dist120": {
+    "Regular": 50,
+    "Preferente": 40,
+    "Urgente": 23,
+    "Revisión humana": 7
+   }
+  },
+  {
+   "modelo": "bge-m3",
+   "clf": "hgb",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.1,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.075,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.26258992805755393,
+     "perdidas": 2,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.07973421926910298,
+     "sobre": 0.0546875,
+     "esp": 0.9326599326599326,
+     "viola": 2
+    },
+    {
+     "costo": 23.314432989690722,
+     "perdidas": 57,
+     "aReg": 42,
+     "nU": 154,
+     "rev": 0.09615384615384616,
+     "sobre": 0.025,
+     "esp": 0.6682692307692307,
+     "viola": 57
+    }
+   ],
+   "acuerdo": [
+    0.9,
+    0.893687707641196,
+    0.6057692307692307
+   ],
+   "rev120": 0.025,
+   "dist120": {
+    "Regular": 52,
+    "Preferente": 40,
+    "Urgente": 25,
+    "Revisión humana": 3
+   }
+  },
+  {
+   "modelo": "bge-m3",
+   "clf": "xgboost",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.4,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.375,
+     "sobre": 0,
+     "esp": 0.825,
+     "viola": 0
+    },
+    {
+     "costo": 0.7985611510791367,
+     "perdidas": 3,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.5415282392026578,
+     "sobre": 0.046875,
+     "esp": 0.7205387205387206,
+     "viola": 4
+    },
+    {
+     "costo": 0.8917525773195877,
+     "perdidas": 3,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.5432692307692307,
+     "sobre": 0.05,
+     "esp": 0.6442307692307693,
+     "viola": 3
+    }
+   ],
+   "acuerdo": [
+    0.6,
+    0.4318936877076412,
+    0.41346153846153844
+   ],
+   "rev120": 0.125,
+   "dist120": {
+    "Regular": 46,
+    "Preferente": 36,
+    "Urgente": 23,
+    "Revisión humana": 15
+   }
+  },
+  {
+   "modelo": "bge-m3",
+   "clf": "xgboost",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.175,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.15,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.26618705035971224,
+     "perdidas": 2,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.10299003322259136,
+     "sobre": 0.046875,
+     "esp": 0.936026936026936,
+     "viola": 2
+    },
+    {
+     "costo": 27.164948453608247,
+     "perdidas": 66,
+     "aReg": 49,
+     "nU": 154,
+     "rev": 0.11538461538461539,
+     "sobre": 0.05,
+     "esp": 0.6298076923076923,
+     "viola": 66
+    }
+   ],
+   "acuerdo": [
+    0.825,
+    0.8737541528239202,
+    0.5384615384615384
+   ],
+   "rev120": 0.05,
+   "dist120": {
+    "Regular": 51,
+    "Preferente": 38,
+    "Urgente": 25,
+    "Revisión humana": 6
+   }
+  },
+  {
+   "modelo": "bge-m3",
+   "clf": "lightgbm",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.2,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.175,
+     "sobre": 0,
+     "esp": 0.925,
+     "viola": 0
+    },
+    {
+     "costo": 1.0683453237410072,
+     "perdidas": 4,
+     "aReg": 1,
+     "nU": 150,
+     "rev": 0.3787375415282392,
+     "sobre": 0.046875,
+     "esp": 0.7441077441077442,
+     "viola": 8
+    },
+    {
+     "costo": 2.8917525773195876,
+     "perdidas": 16,
+     "aReg": 2,
+     "nU": 154,
+     "rev": 0.3942307692307692,
+     "sobre": 0.025,
+     "esp": 0.6442307692307693,
+     "viola": 16
+    }
+   ],
+   "acuerdo": [
+    0.8,
+    0.5614617940199336,
+    0.5048076923076923
+   ],
+   "rev120": 0.058333333333333334,
+   "dist120": {
+    "Regular": 51,
+    "Preferente": 39,
+    "Urgente": 23,
+    "Revisión humana": 7
+   }
+  },
+  {
+   "modelo": "bge-m3",
+   "clf": "lightgbm",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.125,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.1,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.17985611510791366,
+     "perdidas": 1,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.08305647840531562,
+     "sobre": 0.046875,
+     "esp": 0.9427609427609428,
+     "viola": 2
+    },
+    {
+     "costo": 23.90721649484536,
+     "perdidas": 63,
+     "aReg": 42,
+     "nU": 154,
+     "rev": 0.07211538461538461,
+     "sobre": 0.025,
+     "esp": 0.6826923076923077,
+     "viola": 63
+    }
+   ],
+   "acuerdo": [
+    0.875,
+    0.8870431893687708,
+    0.6009615384615384
+   ],
+   "rev120": 0.03333333333333333,
+   "dist120": {
+    "Regular": 52,
+    "Preferente": 39,
+    "Urgente": 25,
+    "Revisión humana": 4
+   }
+  },
+  {
+   "modelo": "bge-m3",
+   "clf": "svm",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.925,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.9,
+     "sobre": 0,
+     "esp": 0.525,
+     "viola": 0
+    },
+    {
+     "costo": 0.8129496402877698,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.8039867109634552,
+     "sobre": 0.015625,
+     "esp": 0.622895622895623,
+     "viola": 0
+    },
+    {
+     "costo": 0.8247422680412371,
+     "perdidas": 1,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.7067307692307693,
+     "sobre": 0.05,
+     "esp": 0.6057692307692307,
+     "viola": 1
+    }
+   ],
+   "acuerdo": [
+    0.075,
+    0.2059800664451827,
+    0.2692307692307692
+   ],
+   "rev120": 0.925,
+   "dist120": {
+    "Revisión humana": 111,
+    "Preferente": 6,
+    "Urgente": 3
+   }
+  },
+  {
+   "modelo": "bge-m3",
+   "clf": "svm",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.2,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.175,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.11510791366906475,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.12956810631229235,
+     "sobre": 0.015625,
+     "esp": 0.9292929292929293,
+     "viola": 0
+    },
+    {
+     "costo": 28.84020618556701,
+     "perdidas": 70,
+     "aReg": 52,
+     "nU": 154,
+     "rev": 0.15384615384615385,
+     "sobre": 0.05,
+     "esp": 0.6153846153846154,
+     "viola": 70
+    }
+   ],
+   "acuerdo": [
+    0.8,
+    0.8704318936877077,
+    0.49038461538461536
+   ],
+   "rev120": 0.175,
+   "dist120": {
+    "Regular": 43,
+    "Revisión humana": 21,
+    "Preferente": 32,
+    "Urgente": 24
+   }
+  },
+  {
+   "modelo": "bge-m3",
+   "clf": "knn",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.975,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.925,
+     "sobre": 0,
+     "esp": 0.5,
+     "viola": 0
+    },
+    {
+     "costo": 0.9964028776978417,
+     "perdidas": 2,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.8205980066445183,
+     "sobre": 0.015625,
+     "esp": 0.45454545454545453,
+     "viola": 4
+    },
+    {
+     "costo": 0.9072164948453608,
+     "perdidas": 1,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.7884615384615384,
+     "sobre": 0,
+     "esp": 0.4519230769230769,
+     "viola": 2
+    }
+   ],
+   "acuerdo": [
+    0.025,
+    0.14950166112956811,
+    0.1778846153846154
+   ],
+   "rev120": 0.30833333333333335,
+   "dist120": {
+    "Regular": 36,
+    "Revisión humana": 37,
+    "Preferente": 30,
+    "Urgente": 17
+   }
+  },
+  {
+   "modelo": "bge-m3",
+   "clf": "knn",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.2,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.15,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.1474820143884892,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.14285714285714285,
+     "sobre": 0.015625,
+     "esp": 0.9158249158249159,
+     "viola": 0
+    },
+    {
+     "costo": 38.3041237113402,
+     "perdidas": 90,
+     "aReg": 70,
+     "nU": 154,
+     "rev": 0.13942307692307693,
+     "sobre": 0,
+     "esp": 0.5288461538461539,
+     "viola": 91
+    }
+   ],
+   "acuerdo": [
+    0.8,
+    0.8338870431893688,
+    0.39903846153846156
+   ],
+   "rev120": 0.05,
+   "dist120": {
+    "Regular": 50,
+    "Preferente": 39,
+    "Urgente": 25,
+    "Revisión humana": 6
+   }
+  },
+  {
+   "modelo": "bge-m3",
+   "clf": "rf",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 1,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 1,
+     "sobre": 0,
+     "esp": 0.775,
+     "viola": 0
+    },
+    {
+     "costo": 0.9424460431654677,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.946843853820598,
+     "sobre": 0,
+     "esp": 0.6026936026936027,
+     "viola": 0
+    },
+    {
+     "costo": 0.9484536082474226,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.9519230769230769,
+     "sobre": 0,
+     "esp": 0.5625,
+     "viola": 0
+    }
+   ],
+   "acuerdo": [
+    0,
+    0.06976744186046512,
+    0.04807692307692308
+   ],
+   "rev120": 0.8583333333333333,
+   "dist120": {
+    "Revisión humana": 103,
+    "Urgente": 17
+   }
+  },
+  {
+   "modelo": "bge-m3",
+   "clf": "rf",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.175,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.175,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.1366906474820144,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.16943521594684385,
+     "sobre": 0,
+     "esp": 0.9090909090909091,
+     "viola": 0
+    },
+    {
+     "costo": 41.96907216494845,
+     "perdidas": 97,
+     "aReg": 77,
+     "nU": 154,
+     "rev": 0.21153846153846154,
+     "sobre": 0,
+     "esp": 0.5,
+     "viola": 97
+    }
+   ],
+   "acuerdo": [
+    0.825,
+    0.8338870431893688,
+    0.32211538461538464
+   ],
+   "rev120": 0.16666666666666666,
+   "dist120": {
+    "Regular": 45,
+    "Revisión humana": 20,
+    "Preferente": 30,
+    "Urgente": 25
+   }
+  },
+  {
+   "modelo": "gemma2",
+   "clf": "logistica",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.875,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.875,
+     "sobre": 0,
+     "esp": 0.65,
+     "viola": 0
+    },
+    {
+     "costo": 0.6115107913669064,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.6146179401993356,
+     "sobre": 0.015625,
+     "esp": 0.7306397306397306,
+     "viola": 1
+    },
+    {
+     "costo": 0.5927835051546392,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.5336538461538461,
+     "sobre": 0.15,
+     "esp": 0.75,
+     "viola": 0
+    }
+   ],
+   "acuerdo": [
+    0.125,
+    0.38870431893687707,
+    0.4326923076923077
+   ],
+   "rev120": 0.8916666666666667,
+   "dist120": {
+    "Revisión humana": 107,
+    "Urgente": 13
+   }
+  },
+  {
+   "modelo": "gemma2",
+   "clf": "logistica",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.175,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.175,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.07553956834532374,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.08970099667774087,
+     "sobre": 0.015625,
+     "esp": 0.9158249158249159,
+     "viola": 1
+    },
+    {
+     "costo": 21.11855670103093,
+     "perdidas": 55,
+     "aReg": 37,
+     "nU": 154,
+     "rev": 0.11057692307692307,
+     "sobre": 0.15,
+     "esp": 0.5769230769230769,
+     "viola": 55
+    }
+   ],
+   "acuerdo": [
+    0.825,
+    0.9003322259136213,
+    0.5913461538461539
+   ],
+   "rev120": 0.175,
+   "dist120": {
+    "Regular": 45,
+    "Revisión humana": 21,
+    "Preferente": 30,
+    "Urgente": 24
+   },
+   "ic": [
+    [
+     0.075,
+     0.3
+    ],
+    [
+     -0.03225806451612903,
+     0.12419354838709679
+    ],
+    [
+     13.804123711340207,
+     27.97422680412371
+    ]
+   ]
+  },
+  {
+   "modelo": "gemma2",
+   "clf": "mlp",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.85,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.85,
+     "sobre": 0,
+     "esp": 0.725,
+     "viola": 0
+    },
+    {
+     "costo": 0.658273381294964,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.6611295681063123,
+     "sobre": 0.0078125,
+     "esp": 0.7609427609427609,
+     "viola": 0
+    },
+    {
+     "costo": 0.7783505154639175,
+     "perdidas": 1,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.6778846153846154,
+     "sobre": 0.025,
+     "esp": 0.7692307692307693,
+     "viola": 1
+    }
+   ],
+   "acuerdo": [
+    0.15,
+    0.34551495016611294,
+    0.3076923076923077
+   ],
+   "rev120": 0.875,
+   "dist120": {
+    "Revisión humana": 105,
+    "Urgente": 11,
+    "Preferente": 4
+   }
+  },
+  {
+   "modelo": "gemma2",
+   "clf": "mlp",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.175,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.175,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.10431654676258993,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.12624584717607973,
+     "sobre": 0.0078125,
+     "esp": 0.9225589225589226,
+     "viola": 0
+    },
+    {
+     "costo": 31.5,
+     "perdidas": 76,
+     "aReg": 57,
+     "nU": 154,
+     "rev": 0.14423076923076922,
+     "sobre": 0.025,
+     "esp": 0.6394230769230769,
+     "viola": 76
+    }
+   ],
+   "acuerdo": [
+    0.825,
+    0.8704318936877077,
+    0.4807692307692308
+   ],
+   "rev120": 0.175,
+   "dist120": {
+    "Regular": 45,
+    "Revisión humana": 21,
+    "Preferente": 30,
+    "Urgente": 24
+   }
+  },
+  {
+   "modelo": "gemma2",
+   "clf": "hgb",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.8,
+     "perdidas": 1,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.25,
+     "sobre": 0,
+     "esp": 0.9,
+     "viola": 0
+    },
+    {
+     "costo": 0.9748201438848921,
+     "perdidas": 3,
+     "aReg": 1,
+     "nU": 150,
+     "rev": 0.3023255813953488,
+     "sobre": 0.015625,
+     "esp": 0.7070707070707071,
+     "viola": 3
+    },
+    {
+     "costo": 1.7371134020618557,
+     "perdidas": 5,
+     "aReg": 2,
+     "nU": 154,
+     "rev": 0.33653846153846156,
+     "sobre": 0.1,
+     "esp": 0.7067307692307693,
+     "viola": 5
+    }
+   ],
+   "acuerdo": [
+    0.675,
+    0.6611295681063123,
+    0.6009615384615384
+   ],
+   "rev120": 0.08333333333333333,
+   "dist120": {
+    "Regular": 48,
+    "Preferente": 39,
+    "Urgente": 23,
+    "Revisión humana": 10
+   }
+  },
+  {
+   "modelo": "gemma2",
+   "clf": "hgb",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.125,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.075,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.09352517985611511,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.08305647840531562,
+     "sobre": 0.015625,
+     "esp": 0.936026936026936,
+     "viola": 0
+    },
+    {
+     "costo": 16.644329896907216,
+     "perdidas": 44,
+     "aReg": 29,
+     "nU": 154,
+     "rev": 0.08173076923076923,
+     "sobre": 0.1,
+     "esp": 0.7115384615384616,
+     "viola": 44
+    }
+   ],
+   "acuerdo": [
+    0.875,
+    0.9102990033222591,
+    0.6682692307692307
+   ],
+   "rev120": 0.025,
+   "dist120": {
+    "Regular": 51,
+    "Preferente": 41,
+    "Urgente": 25,
+    "Revisión humana": 3
+   }
+  },
+  {
+   "modelo": "gemma2",
+   "clf": "xgboost",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.5,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.475,
+     "sobre": 0,
+     "esp": 0.85,
+     "viola": 0
+    },
+    {
+     "costo": 0.7697841726618705,
+     "perdidas": 2,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.4717607973421927,
+     "sobre": 0.0078125,
+     "esp": 0.7171717171717171,
+     "viola": 2
+    },
+    {
+     "costo": 0.8814432989690721,
+     "perdidas": 4,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.4182692307692308,
+     "sobre": 0.1,
+     "esp": 0.7019230769230769,
+     "viola": 4
+    }
+   ],
+   "acuerdo": [
+    0.5,
+    0.5116279069767442,
+    0.5288461538461539
+   ],
+   "rev120": 0.15833333333333333,
+   "dist120": {
+    "Regular": 46,
+    "Preferente": 32,
+    "Urgente": 23,
+    "Revisión humana": 19
+   }
+  },
+  {
+   "modelo": "gemma2",
+   "clf": "xgboost",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.175,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.15,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.1618705035971223,
+     "perdidas": 1,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.09966777408637874,
+     "sobre": 0.0078125,
+     "esp": 0.9292929292929293,
+     "viola": 1
+    },
+    {
+     "costo": 18.932989690721648,
+     "perdidas": 46,
+     "aReg": 34,
+     "nU": 154,
+     "rev": 0.09615384615384616,
+     "sobre": 0.1,
+     "esp": 0.6923076923076923,
+     "viola": 46
+    }
+   ],
+   "acuerdo": [
+    0.825,
+    0.8903654485049833,
+    0.6442307692307693
+   ],
+   "rev120": 0.05,
+   "dist120": {
+    "Regular": 51,
+    "Preferente": 38,
+    "Urgente": 25,
+    "Revisión humana": 6
+   }
+  },
+  {
+   "modelo": "gemma2",
+   "clf": "lightgbm",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.15,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.125,
+     "sobre": 0,
+     "esp": 0.925,
+     "viola": 0
+    },
+    {
+     "costo": 1.3201438848920863,
+     "perdidas": 4,
+     "aReg": 2,
+     "nU": 150,
+     "rev": 0.26245847176079734,
+     "sobre": 0.015625,
+     "esp": 0.7508417508417509,
+     "viola": 5
+    },
+    {
+     "costo": 1.5824742268041236,
+     "perdidas": 8,
+     "aReg": 1,
+     "nU": 154,
+     "rev": 0.30288461538461536,
+     "sobre": 0.075,
+     "esp": 0.7259615384615384,
+     "viola": 8
+    }
+   ],
+   "acuerdo": [
+    0.85,
+    0.6910299003322259,
+    0.6346153846153846
+   ],
+   "rev120": 0.041666666666666664,
+   "dist120": {
+    "Regular": 52,
+    "Preferente": 39,
+    "Urgente": 24,
+    "Revisión humana": 5
+   }
+  },
+  {
+   "modelo": "gemma2",
+   "clf": "lightgbm",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.075,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.05,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.49280575539568344,
+     "perdidas": 2,
+     "aReg": 1,
+     "nU": 150,
+     "rev": 0.059800664451827246,
+     "sobre": 0.015625,
+     "esp": 0.9461279461279462,
+     "viola": 3
+    },
+    {
+     "costo": 15.783505154639176,
+     "perdidas": 44,
+     "aReg": 27,
+     "nU": 154,
+     "rev": 0.0625,
+     "sobre": 0.075,
+     "esp": 0.7163461538461539,
+     "viola": 44
+    }
+   ],
+   "acuerdo": [
+    0.925,
+    0.9169435215946844,
+    0.6971153846153846
+   ],
+   "rev120": 0.016666666666666666,
+   "dist120": {
+    "Regular": 52,
+    "Preferente": 41,
+    "Urgente": 25,
+    "Revisión humana": 2
+   }
+  },
+  {
+   "modelo": "gemma2",
+   "clf": "svm",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.975,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.975,
+     "sobre": 0,
+     "esp": 0.475,
+     "viola": 0
+    },
+    {
+     "costo": 0.802158273381295,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.7940199335548173,
+     "sobre": 0.0078125,
+     "esp": 0.6531986531986532,
+     "viola": 0
+    },
+    {
+     "costo": 0.7268041237113402,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.7259615384615384,
+     "sobre": 0.025,
+     "esp": 0.6971153846153846,
+     "viola": 0
+    }
+   ],
+   "acuerdo": [
+    0.025,
+    0.21262458471760798,
+    0.2644230769230769
+   ],
+   "rev120": 0.975,
+   "dist120": {
+    "Revisión humana": 117,
+    "Urgente": 3
+   }
+  },
+  {
+   "modelo": "gemma2",
+   "clf": "svm",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.175,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.175,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.1223021582733813,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.13953488372093023,
+     "sobre": 0.0078125,
+     "esp": 0.9427609427609428,
+     "viola": 0
+    },
+    {
+     "costo": 29.8659793814433,
+     "perdidas": 72,
+     "aReg": 54,
+     "nU": 154,
+     "rev": 0.15865384615384615,
+     "sobre": 0.025,
+     "esp": 0.6586538461538461,
+     "viola": 72
+    }
+   ],
+   "acuerdo": [
+    0.825,
+    0.8538205980066446,
+    0.4855769230769231
+   ],
+   "rev120": 0.175,
+   "dist120": {
+    "Regular": 45,
+    "Revisión humana": 21,
+    "Preferente": 30,
+    "Urgente": 24
+   }
+  },
+  {
+   "modelo": "gemma2",
+   "clf": "knn",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.975,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.9,
+     "sobre": 0,
+     "esp": 0.475,
+     "viola": 0
+    },
+    {
+     "costo": 1.0467625899280575,
+     "perdidas": 3,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.7807308970099668,
+     "sobre": 0.015625,
+     "esp": 0.4882154882154882,
+     "viola": 6
+    },
+    {
+     "costo": 0.7680412371134021,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.7548076923076923,
+     "sobre": 0,
+     "esp": 0.5192307692307693,
+     "viola": 1
+    }
+   ],
+   "acuerdo": [
+    0.025,
+    0.16611295681063123,
+    0.21153846153846154
+   ],
+   "rev120": 0.3,
+   "dist120": {
+    "Regular": 36,
+    "Revisión humana": 36,
+    "Preferente": 30,
+    "Urgente": 18
+   }
+  },
+  {
+   "modelo": "gemma2",
+   "clf": "knn",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.225,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.15,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.29856115107913667,
+     "perdidas": 2,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.132890365448505,
+     "sobre": 0.015625,
+     "esp": 0.9191919191919192,
+     "viola": 3
+    },
+    {
+     "costo": 34.108247422680414,
+     "perdidas": 81,
+     "aReg": 62,
+     "nU": 154,
+     "rev": 0.16346153846153846,
+     "sobre": 0,
+     "esp": 0.5913461538461539,
+     "viola": 82
+    }
+   ],
+   "acuerdo": [
+    0.775,
+    0.8205980066445183,
+    0.41346153846153844
+   ],
+   "rev120": 0.05,
+   "dist120": {
+    "Regular": 49,
+    "Preferente": 40,
+    "Urgente": 25,
+    "Revisión humana": 6
+   }
+  },
+  {
+   "modelo": "gemma2",
+   "clf": "rf",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.975,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.975,
+     "sobre": 0,
+     "esp": 0.8,
+     "viola": 0
+    },
+    {
+     "costo": 0.9100719424460432,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.9169435215946844,
+     "sobre": 0,
+     "esp": 0.6262626262626263,
+     "viola": 0
+    },
+    {
+     "costo": 0.9123711340206185,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.9182692307692307,
+     "sobre": 0,
+     "esp": 0.6634615384615384,
+     "viola": 0
+    }
+   ],
+   "acuerdo": [
+    0.025,
+    0.09966777408637874,
+    0.08173076923076923
+   ],
+   "rev120": 0.8,
+   "dist120": {
+    "Revisión humana": 96,
+    "Urgente": 18,
+    "Preferente": 6
+   }
+  },
+  {
+   "modelo": "gemma2",
+   "clf": "rf",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.175,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.175,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.12589928057553956,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.15946843853820597,
+     "sobre": 0,
+     "esp": 0.9057239057239057,
+     "viola": 0
+    },
+    {
+     "costo": 40.422680412371136,
+     "perdidas": 94,
+     "aReg": 74,
+     "nU": 154,
+     "rev": 0.21153846153846154,
+     "sobre": 0,
+     "esp": 0.5,
+     "viola": 94
+    }
+   ],
+   "acuerdo": [
+    0.825,
+    0.8438538205980066,
+    0.33653846153846156
+   ],
+   "rev120": 0.15833333333333333,
+   "dist120": {
+    "Regular": 45,
+    "Revisión humana": 19,
+    "Preferente": 31,
+    "Urgente": 25
+   }
+  }
+ ],
+ "destacados": [
+  {
+   "modelo": "e5-small",
+   "clf": "lightgbm",
+   "sistema": "Estudiante solo",
+   "m": [
+    {
+     "costo": 0.325,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.3,
+     "sobre": 0,
+     "esp": 0.85,
+     "viola": 0
+    },
+    {
+     "costo": 0.6007194244604317,
+     "perdidas": 1,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.4584717607973422,
+     "sobre": 0.03125,
+     "esp": 0.6397306397306397,
+     "viola": 2
+    },
+    {
+     "costo": 1.597938144329897,
+     "perdidas": 11,
+     "aReg": 0,
+     "nU": 154,
+     "rev": 0.38461538461538464,
+     "sobre": 0.125,
+     "esp": 0.5913461538461539,
+     "viola": 13
+    }
+   ],
+   "acuerdo": [
+    0.675,
+    0.5149501661129569,
+    0.5048076923076923
+   ],
+   "rev120": 0.1,
+   "dist120": {
+    "Regular": 46,
+    "Preferente": 39,
+    "Urgente": 23,
+    "Revisión humana": 12
+   },
+   "ic": [
+    [
+     0.2,
+     0.475
+    ],
+    [
+     0.4258064516129032,
+     0.7806451612903227
+    ],
+    [
+     0.36597938144329895,
+     2.077319587628866
+    ]
+   ]
+  },
+  {
+   "modelo": "gemma2",
+   "clf": "logistica",
+   "sistema": "Embudo con estudiante",
+   "m": [
+    {
+     "costo": 0.175,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 8,
+     "rev": 0.175,
+     "sobre": 0,
+     "esp": 0.975,
+     "viola": 0
+    },
+    {
+     "costo": 0.07553956834532374,
+     "perdidas": 0,
+     "aReg": 0,
+     "nU": 150,
+     "rev": 0.08970099667774087,
+     "sobre": 0.015625,
+     "esp": 0.9158249158249159,
+     "viola": 1
+    },
+    {
+     "costo": 21.11855670103093,
+     "perdidas": 55,
+     "aReg": 37,
+     "nU": 154,
+     "rev": 0.11057692307692307,
+     "sobre": 0.15,
+     "esp": 0.5769230769230769,
+     "viola": 55
+    }
+   ],
+   "acuerdo": [
+    0.825,
+    0.9003322259136213,
+    0.5913461538461539
+   ],
+   "rev120": 0.175,
+   "dist120": {
+    "Regular": 45,
+    "Revisión humana": 21,
+    "Preferente": 30,
+    "Urgente": 24
+   },
+   "ic": [
+    [
+     0.075,
+     0.3
+    ],
+    [
+     -0.03225806451612903,
+     0.12419354838709679
+    ],
+    [
+     13.804123711340207,
+     27.97422680412371
+    ]
+   ]
+  }
+ ]
+}

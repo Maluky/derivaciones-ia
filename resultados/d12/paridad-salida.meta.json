@@ -1,0 +1,6 @@
+{
+ "modelo": "google/medgemma-2-E4B-it",
+ "prompt_sha256": "7b7e495bd063928c35637e2f9181f4f2aa55b3fb870a8186f08f4f12f8bb021f",
+ "n": 10,
+ "segundos": 7.0
+}

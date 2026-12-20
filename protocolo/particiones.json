@@ -1,0 +1,63 @@
+{
+  "_que_es": "Particiones para los modelos caros (LoRA, GRPO): 5 pliegues estratificados por urgencia. Los modelos baratos usan dejar-una-afuera (40 particiones). Congelado antes de entrenar.",
+  "semilla": 20261216,
+  "pliegues": [
+    [
+      "DER-006",
+      "DER-024",
+      "DER-033",
+      "DER-042",
+      "DER-047",
+      "DER-074",
+      "DER-089",
+      "DER-100"
+    ],
+    [
+      "DER-036",
+      "DER-050",
+      "DER-052",
+      "DER-060",
+      "DER-103",
+      "DER-113",
+      "DER-117",
+      "DER-120"
+    ],
+    [
+      "DER-018",
+      "DER-027",
+      "DER-028",
+      "DER-040",
+      "DER-046",
+      "DER-058",
+      "DER-081",
+      "DER-085"
+    ],
+    [
+      "DER-004",
+      "DER-021",
+      "DER-059",
+      "DER-082",
+      "DER-087",
+      "DER-096",
+      "DER-109",
+      "DER-114"
+    ],
+    [
+      "DER-007",
+      "DER-014",
+      "DER-015",
+      "DER-038",
+      "DER-057",
+      "DER-065",
+      "DER-106",
+      "DER-119"
+    ]
+  ],
+  "urgentes_por_pliegue": [
+    2,
+    2,
+    2,
+    1,
+    1
+  ]
+}
